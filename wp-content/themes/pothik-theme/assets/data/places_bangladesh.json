@@ -1,0 +1,1016 @@
+[
+  {
+    "slug": "coxs-bazar",
+    "name_en": "Cox's Bazar Sea Beach",
+    "name_bn": "কক্সবাজার সমুদ্র সৈকত",
+    "district_en": "Cox's Bazar",
+    "district_bn": "কক্সবাজার",
+    "division_en": "Chattogram",
+    "division_bn": "চট্টগ্রাম",
+    "category": "Beach & Marine",
+    "lat": 21.4272,
+    "lon": 91.9702,
+    "image_file": "images/coxs-bazar.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1590603740183-980e7f6920eb?w=1200&q=80",
+    "what_is_special_en": "The world's longest unbroken natural sandy sea beach stretching 120 km along the Bay of Bengal, famous for golden sunsets, Marine Drive, Himchari waterfalls, and Inani coral beach.",
+    "what_is_special_bn": "বঙ্গোপসাগরের তীরে অবস্থিত বিশ্বের দীর্ঘতম অবিচ্ছিন্ন প্রাকৃতিক বালুকাময় সমুদ্র সৈকত (১২০ কিমি), যা সোনালী সূর্যাস্ত, মেরিন ড্রাইভ, হিমছড়ি ঝর্ণা এবং ইনানী প্রবাল সৈকতের জন্য বিখ্যাত।",
+    "why_special_en": "Unlike fragmented beaches elsewhere, you can drive 80 km along Marine Drive with lush green hills on one side and turquoise ocean waves on the other.",
+    "why_special_bn": "একপাশে সবুজ পাহাড় আর অন্যপাশে নীল সমুদ্রের ঢেউ রেখে ৮০ কিলোমিটার মেরিন ড্রাইভ ধরে ভ্রমণের অভিজ্ঞতা পৃথিবীতে বিরল।",
+    "history_en": "Named after Captain Hiram Cox, an officer of the British East India Company appointed in 1799 to rehabilitate Arakanese refugees. Originally known as Panowa ('Yellow Flower'), Cox's Bazar grew into Bangladesh's premier coastal hub.",
+    "history_bn": "১৭৯৯ সালে আরাকান শরণার্থীদের পুনর্বাসনের দায়িত্বে নিযুক্ত ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানির কর্মকর্তা ক্যাপ্টেন হিরাম কক্সের নামানুসারে এর নামকরণ হয়। প্রাচীনকালে এর নাম ছিল 'পানোয়া' বা হলুদ ফুল।",
+    "best_time_en": "November to March",
+    "best_time_bn": "নভেম্বর থেকে মার্চ",
+    "routes": {
+      "bus_en": "Direct AC/Non-AC buses (Green Line, Hanif, Shyamoli, Soudia) depart from Dhaka (Sayedabad/Fakirapool/Gabtoli) taking 9-10 hours. Fare: 900 - 2,200 BDT.",
+      "bus_bn": "ঢাকা (সায়েদাবাদ/ফকিরাপুল/গাবতলী) থেকে সরাসরি এসি ও নন-এসি বাস (গ্রিন লাইন, হানিফ, শ্যামলী, সৌদিয়া) চলাচল করে। সময়: ৯-১০ ঘণ্টা। ভাড়া: ৯০০ - ২,২০০ টাকা।",
+      "train_en": "Direct Cox's Bazar Express & Parjatak Express run from Kamalapur Railway Station (Dhaka) to Cox's Bazar Iconic Rail Station in ~8.5 hours. Fare: 695 - 2,380 BDT.",
+      "train_bn": "ঢাকার কমলাপুর রেলওয়ে স্টেশন থেকে কক্সবাজার এক্সপ্রেস ও পর্যটক এক্সপ্রেস সরাসরি কক্সবাজার আইকনিক স্টেশনে যায়। সময়: প্রায় ৮.৫ ঘণ্টা। ভাড়া: ৬৯৫ - ২,৩৮০ টাকা।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 4500,
+        "standard_bdt": 8500,
+        "luxury_bdt": 18000,
+        "note_en": "Per person (incl. bus/train, 1 night hotel, meals, local auto)",
+        "note_bn": "জনপ্রতি (যাতায়াত, ১ রাত হোটেল, খাবার ও লোকাল অটো ভাড়াসহ)"
+      },
+      {
+        "days": 3,
+        "budget_bdt": 6500,
+        "standard_bdt": 13000,
+        "luxury_bdt": 28000,
+        "note_en": "Per person (incl. Marine Drive, Inani, Himchari, 2 nights stay)",
+        "note_bn": "জনপ্রতি (মেরিন ড্রাইভ, ইনানী, হিমছড়ি ও ২ রাত থাকা-খাওয়াসহ)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Arrival & Sugandha-Laboni Sunset",
+        "title_bn": "আগমন ও সুগন্ধা-লাবণী পয়েন্টে সূর্যাস্ত",
+        "plan_en": "Morning arrival, hotel check-in, afternoon beach walk at Laboni Point, sunset at Sugandha Beach, and Burmese Market visit.",
+        "plan_bn": "সকালে পৌঁছে হোটেলে চেক-ইন, বিকেলে লাবণী ও সুগন্ধা বিচে সূর্যাস্ত উপভোগ এবং সন্ধ্যায় বার্মিজ মার্কেট ভ্রমণ।"
+      },
+      {
+        "day": 2,
+        "title_en": "Marine Drive, Himchari & Inani",
+        "title_bn": "মেরিন ড্রাইভ, হিমছড়ি ও ইনানী বিচ",
+        "plan_en": "Hire a Chander Gari/open jeep along Marine Drive, visit Himchari National Park waterfall, Patuartek, and Inani coral stones.",
+        "plan_bn": "খোলা জিপ বা চান্দের গাড়িতে মেরিন ড্রাইভ ধরে হিমছড়ি ঝর্ণা, পাটুয়ারটেক ও ইনানী প্রবাল সৈকত ভ্রমণ।"
+      },
+      {
+        "day": 3,
+        "title_en": "Moheshkhali Island & Departure",
+        "title_bn": "মহেশখালী দ্বীপ ভ্রমণ ও ফেরা",
+        "plan_en": "Morning speedboat to Moheshkhali (Adinath Temple & Rakhine village), afternoon shopping for dry fish (Shutki), evening return.",
+        "plan_bn": "সকালে স্পিডবোটে মহেশখালী দ্বীপ ও আদিনাথ মন্দির দর্শন, বিকেলে শুঁটকি মার্কেটে কেনাকাটা ও রাতে ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "sundarbans",
+    "name_en": "The Sundarbans Mangrove Forest",
+    "name_bn": "সুন্দরবন ম্যানগ্রোভ বন",
+    "district_en": "Khulna / Bagerhat",
+    "district_bn": "খুলনা / বাগেরহাট",
+    "division_en": "Khulna",
+    "division_bn": "খুলনা",
+    "category": "Wildlife & Forest",
+    "lat": 22.02,
+    "lon": 89.53,
+    "image_file": "images/sundarbans.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1623944889288-cd147dbb517c?w=1200&q=80",
+    "what_is_special_en": "The world's largest contiguous tidal halophytic mangrove forest and a UNESCO World Heritage Site, home to the Royal Bengal Tiger, spotted deer, estuarine crocodiles, and Sundari trees.",
+    "what_is_special_bn": "বিশ্বের বৃহত্তম অখণ্ড ম্যানগ্রোভ বন এবং ইউনেস্কো বিশ্ব ঐতিহ্যবাহী স্থান, যা রয়েল বেঙ্গল টাইগার, চিত্রা হরিণ, লোনাপানির কুমির এবং সুন্দরী গাছের আবাসস্থল।",
+    "why_special_en": "Navigating silent tidal creeks on a wooden cruiser while watching wildlife emerge along pneumatophore-lined riverbanks offers an unmatched wilderness experience.",
+    "why_special_bn": "জোয়ার-ভাটার সরু খাল দিয়ে লঞ্চে চড়ে শ্বাসমূলযুক্ত নদীর তীরে বন্যপ্রাণী দেখার অভিজ্ঞতা সম্পূর্ণ অনন্য।",
+    "history_en": "Historically managed since the Mughal era, the Sundarbans became the world's first mangrove forest placed under scientific management in 1875 by the British Forest Department. Inscribed as a UNESCO World Heritage Site in 1997.",
+    "history_bn": "মুঘল আমল থেকেই এর ঐতিহাসিক গুরুত্ব ছিল। ১৮৭৫ সালে ব্রিটিশ বন বিভাগ বিশ্বের প্রথম ম্যানগ্রোভ বন হিসেবে একে বৈজ্ঞানিক ব্যবস্থাপনার আওতায় আনে এবং ১৯৯৭ সালে ইউনেস্কো বিশ্ব ঐতিহ্যের স্বীকৃতি দেয়।",
+    "best_time_en": "November to February",
+    "best_time_bn": "নভেম্বর থেকে ফেব্রুয়ারি",
+    "routes": {
+      "bus_en": "Via Padma Bridge from Dhaka (Gulistan/Gabtoli) to Khulna or Mongla in 4.5-5 hours (Hanif, Tungipara Express, Sohagh). Fare: 650 - 1,300 BDT.",
+      "bus_bn": "পদ্মা সেতু হয়ে ঢাকা থেকে খুলনা বা মোংলায় যেতে সময় লাগে ৪.৫-৫ ঘণ্টা। ভাড়া: ৬৫০ - ১,৩০০ টাকা।",
+      "train_en": "Sundarban Express or Chitra Express from Dhaka Kamalapur to Khulna Railway Station (~7.5 hours), then board tourist vessel from Khulna Jailkhana Ghat.",
+      "train_bn": "ঢাকা কমলাপুর থেকে সুন্দরবন এক্সপ্রেস বা চিত্রা এক্সপ্রেসে খুলনা স্টেশনে নেমে জেলখানা ঘাট থেকে ট্যুরিস্ট লঞ্চে উঠতে হয়।"
+    },
+    "cost_packages": [
+      {
+        "days": 1,
+        "budget_bdt": 2500,
+        "standard_bdt": 4500,
+        "luxury_bdt": 8000,
+        "note_en": "Karamjal & Harbaria day trip from Mongla/Khulna",
+        "note_bn": "মোংলা/খুলনা থেকে করমজল ও হারবাড়িয়া ডে ট্রিপ"
+      },
+      {
+        "days": 3,
+        "budget_bdt": 7500,
+        "standard_bdt": 12500,
+        "luxury_bdt": 22000,
+        "note_en": "3D/2N Deep Forest Cruiser Package (Kotka, Kochikhali, Dublar Char)",
+        "note_bn": "৩ দিন ২ রাত গভীর বনে ক্রুজার প্যাকেজ (কটকা, কচিখালী, দুবলার চর)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Embarkation & Harbaria Eco-Tourism",
+        "title_bn": "যাত্রা শুরু ও হারবাড়িয়া ইকো-ট্যুরিজম",
+        "plan_en": "Board vessel at Khulna/Mongla early morning, cruise through Pashur River, explore Harbaria wooden trail and watchtower.",
+        "plan_bn": "ভোরে খুলনা বা মোংলা থেকে জাহাজে যাত্রা শুরু, পশুর নদী হয়ে হারবাড়িয়া ফুট ট্রেইল ও ওয়াচ টাওয়ার ভ্রমণ।"
+      },
+      {
+        "day": 2,
+        "title_en": "Kotka Jamtola Beach & Silent Canal",
+        "title_bn": "কটকা জামতলা বিচ ও সাইলেন্ট ক্যানেল",
+        "plan_en": "Early morning wooden boat ride in silent creeks, walk through Kotka wildlife sanctuary to Jamtola sea beach, afternoon Kachikhali.",
+        "plan_bn": "খুব ভোরে ছোট নৌকায় খাল ভ্রমণ, কটকা অভয়ারণ্য ও জামতলা সমুদ্র সৈকত এবং বিকেলে কচিখালী দর্শন।"
+      },
+      {
+        "day": 3,
+        "title_en": "Karamjal Wildlife Center & Return",
+        "title_bn": "করমজল বন্যপ্রাণী কেন্দ্র ও প্রত্যাবর্তন",
+        "plan_en": "Visit Karamjal crocodile & deer breeding center, walk the elevated canopy trail, and return to Khulna by evening.",
+        "plan_bn": "করমজল কুমির ও হরিণ প্রজনন কেন্দ্র ঘুরে সন্ধ্যার মধ্যে খুলনায় ফিরে আসা।"
+      }
+    ]
+  },
+  {
+    "slug": "sajek-valley",
+    "name_en": "Sajek Valley",
+    "name_bn": "সাজেক ভ্যালি",
+    "district_en": "Rangamati",
+    "district_bn": "রাঙ্গামাটি",
+    "division_en": "Chattogram",
+    "division_bn": "চট্টগ্রাম",
+    "category": "Hills & Clouds",
+    "lat": 23.3818,
+    "lon": 92.2938,
+    "image_file": "images/sajek-valley.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=1200&q=80",
+    "what_is_special_en": "Known as the 'Queen of Hills' and 'Roof of Rangamati' at 1,800 feet above sea level, where cotton-like clouds drift directly through wooden resorts and Konglak Para.",
+    "what_is_special_bn": "সমুদ্রপৃষ্ঠ থেকে ১,৮০০ ফুট উচ্চতায় অবস্থিত 'পাহাড়ের রানী' খ্যাত সাজেক, যেখানে তুলার মতো মেঘ রিসোর্ট ও কংলাক পাড়ার ভেতর দিয়ে ভেসে বেড়ায়।",
+    "why_special_en": "You experience sunrise above a sea of clouds at Konglak Hill, vibrant indigenous Lusai and Tripura hospitality, and star-filled night skies.",
+    "why_special_bn": "কংলাক পাহাড় থেকে মেঘের সমুদ্রের ওপর সূর্যোদয় এবং আদিবাসী লুসাই ও ত্রিপুরা জনগোষ্ঠীর আতিথেয়তা একে অনন্য করে তুলেছে।",
+    "history_en": "Inhabited primarily by Lusai, Pankhoa, and Tripura indigenous communities, Sajek remained largely inaccessible until the Bangladesh Army constructed the scenic Baghaihat–Sajek mountain road in the early 2010s.",
+    "history_bn": "মূলত লুসাই, পাংখোয়া ও ত্রিপুরা জনগোষ্ঠীর আবাসস্থল সাজেক দুর্গম ছিল; ২০১০-এর দশকের শুরুতে বাংলাদেশ সেনাবাহিনী বাঘাইহাট-সাজেক সড়ক নির্মাণের পর এটি পর্যটকদের জন্য উন্মুক্ত হয়।",
+    "best_time_en": "August to February (Monsoon-Autumn for dense clouds, Winter for crisp views)",
+    "best_time_bn": "আগস্ট থেকে ফেব্রুয়ারি (মেঘের জন্য বর্ষা-শরৎ এবং পরিষ্কার দৃশ্যের জন্য শীতকাল সেরা)",
+    "routes": {
+      "bus_en": "Night bus from Dhaka to Khagrachhari (Shanti Paribahan, Hanif, Saintmartin) in 7-8 hours (850 - 1,600 BDT), followed by Chander Gari (4x4 Jeep) with army escort from Dighinala.",
+      "bus_bn": "ঢাকা থেকে রাতের বাসে খাগড়াছড়ি (৭-৮ ঘণ্টা, ভাড়া ৮৫০-১,৬০০ টাকা), এরপর দীঘিনালা থেকে আর্মি এসকর্টসহ চান্দের গাড়িতে সাজেক।",
+      "train_en": "No direct train. Take train from Dhaka to Chattogram or Feni, then bus to Khagrachhari and Chander Gari to Sajek.",
+      "train_bn": "সরাসরি ট্রেন নেই। ঢাকা থেকে ট্রেনে চট্টগ্রাম বা ফেনী নেমে বাসে খাগড়াছড়ি এবং সেখান থেকে চান্দের গাড়িতে যেতে হয়।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 4800,
+        "standard_bdt": 7500,
+        "luxury_bdt": 14000,
+        "note_en": "Per person in a group of 6-8 (incl. night bus, Chander Gari, 1 night cottage, meals)",
+        "note_bn": "৬-৮ জনের গ্রুপে জনপ্রতি (বাস, চান্দের গাড়ি, ১ রাত কটেজ ও খাবারসহ)"
+      },
+      {
+        "days": 3,
+        "budget_bdt": 6500,
+        "standard_bdt": 10500,
+        "luxury_bdt": 19000,
+        "note_en": "Incl. Sajek 2 nights + Khagrachhari Alutila Cave & Risang Waterfall",
+        "note_bn": "সাজেকে ২ রাত + খাগড়াছড়ির আলুটিলা গুহা ও রিসাং ঝর্ণাসহ"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Scenic Chander Gari Ride & Helipad Sunset",
+        "title_bn": "চান্দের গাড়িতে যাত্রা ও হেলিপ্যাডে সূর্যাস্ত",
+        "plan_en": "Morning arrival in Khagrachhari, breakfast, join 10:30 AM army escort from Baghaihat, check into Ruilui Para resort, sunset at Helipad.",
+        "plan_bn": "সকালে খাগড়াছড়ি পৌঁছে সকাল ১০:৩০-এর এসকর্টে সাজেক যাত্রা, রুইলুই পাড়ায় চেক-ইন এবং বিকেলে হেলিপ্যাডে সূর্যাস্ত।"
+      },
+      {
+        "day": 2,
+        "title_en": "Konglak Hill Clouds & Alutila Cave",
+        "title_bn": "কংলাক পাহাড়ে মেঘ দর্শন ও আলুটিলা গুহা",
+        "plan_en": "Pre-dawn hike to Konglak Para peak for cloud sunrise, depart on 10:30 AM escort, visit Risang Waterfall & Alutila Mystery Cave before night bus.",
+        "plan_bn": "ভোরে কংলাক পাহাড়ে মেঘের ওপর সূর্যোদয় দেখে ১০:৩০-এর এসকর্টে ফিরে রিসাং ঝর্ণা ও আলুটিলা গুহা ঘুরে রাতের বাসে ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "saint-martins-island",
+    "name_en": "Saint Martin's Island",
+    "name_bn": "সেন্টমার্টিন দ্বীপ",
+    "district_en": "Cox's Bazar",
+    "district_bn": "কক্সবাজার",
+    "division_en": "Chattogram",
+    "division_bn": "চট্টগ্রাম",
+    "category": "Coral Island",
+    "lat": 20.627,
+    "lon": 92.323,
+    "image_file": "images/saint-martins-island.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80",
+    "what_is_special_en": "Bangladesh's only coral-bearing tropical island ('Narikel Jinjira'), surrounded by crystal-clear turquoise waters, coconut groves, and Chhera Dwip.",
+    "what_is_special_bn": "বাংলাদেশের একমাত্র প্রবাল দ্বীপ ('নারিকেল জিঞ্জিরা'), যা স্বচ্ছ নীল জলরাশি, সারি সারি নারিকেল গাছ এবং ছেঁড়া দ্বীপের জন্য বিখ্যাত।",
+    "why_special_en": "You can cycle around the entire island, walk across coral reefs at low tide to Chhera Dwip, and enjoy fresh grilled red snapper by the ocean.",
+    "why_special_bn": "পুরো দ্বীপ সাইকেলে ঘুরে দেখা যায়, ভাটার সময় প্রবালের ওপর দিয়ে হেঁটে ছেঁড়া দ্বীপে যাওয়া যায় এবং তাজা সামুদ্রিক মাছের বারবিকিউ উপভোগ করা যায়।",
+    "history_en": "Arab sailors settled here centuries ago calling it 'Jazira'. Later local inhabitants named it 'Narikel Jinjira' (Coconut Island), while British surveyors named it Saint Martin's Island after Deputy Commissioner Martin.",
+    "history_bn": "শতাব্দী আগে আরব বণিকরা এর নাম দেন 'জাজিরা'। পরবর্তীতে স্থানীয়রা একে 'নারিকেল জিঞ্জিরা' এবং ব্রিটিশ আমলে ডেপুটি কমিশনার মার্টিনের নামানুসারে সেন্টমার্টিন নামকরণ করা হয়।",
+    "best_time_en": "November to February (Ship permits required under eco-tourism rules)",
+    "best_time_bn": "নভেম্বর থেকে ফেব্রুয়ারি (সরকারি ট্রাভেল পাস সংগ্রহ বাধ্যতামূলক)",
+    "routes": {
+      "bus_en": "Bus from Dhaka to Cox's Bazar or Teknaf (10-11 hours, 1,000 - 2,400 BDT), followed by tourist cruise ship (Keari Sindbad, Bay Cruiser, Karnafuli Express) taking 2-5 hours.",
+      "bus_bn": "ঢাকা থেকে বাসে কক্সবাজার বা টেকনাফ (১০-১১ ঘণ্টা, ভাড়া ১,০০০-২,৪০০ টাকা), এরপর কক্সবাজার বা ইনানী ঘাট থেকে ট্যুরিস্ট জাহাজে দ্বীপে যেতে হয়।",
+      "train_en": "Train from Dhaka to Cox's Bazar, then morning tourist ship directly from Cox's Bazar BIWTA Ghat.",
+      "train_bn": "ঢাকা থেকে ট্রেনে কক্সবাজার নেমে সকালের ট্যুরিস্ট জাহাজে সরাসরি সেন্টমার্টিন যাওয়া যায়।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 6500,
+        "standard_bdt": 10500,
+        "luxury_bdt": 19000,
+        "note_en": "Per person (incl. bus, round-trip ship ticket, 1 night resort, seafood meals)",
+        "note_bn": "জনপ্রতি (বাস, জাহাজের রিটার্ন টিকিট, ১ রাত রিসোর্ট ও খাবারসহ)"
+      },
+      {
+        "days": 3,
+        "budget_bdt": 8500,
+        "standard_bdt": 14500,
+        "luxury_bdt": 26000,
+        "note_en": "Per person (2 nights on island + Chhera Dwip boat & cycling)",
+        "note_bn": "জনপ্রতি (দ্বীপে ২ রাত অবস্থান + ছেঁড়া দ্বীপ ট্রলার ও সাইক্লিংসহ)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Bay of Bengal Cruise & West Beach Sunset",
+        "title_bn": "জাহাজ ভ্রমণ ও পশ্চিম বিচে সূর্যাস্ত",
+        "plan_en": "Morning cruise ship across the Bay of Bengal, afternoon arrival, check into beachside cottage, sunset at West Beach.",
+        "plan_bn": "সকালে জাহাজে সমুদ্রযাত্রা, দুপুরে দ্বীপে পৌঁছে রিসোর্টে চেক-ইন এবং বিকেলে পশ্চিম সৈকতে সূর্যাস্ত ও রাতের বারবিকিউ।"
+      },
+      {
+        "day": 2,
+        "title_en": "Chhera Dwip & Island Cycling",
+        "title_bn": "ছেঁড়া দ্বীপ ও সাইক্লিং",
+        "plan_en": "Early morning trawler/cycle to Chhera Dwip, explore crystal tide pools, afternoon Humayun Ahmed's Somudro Bilash, return ship next day.",
+        "plan_bn": "ভোরে ট্রলার বা সাইকেলে ছেঁড়া দ্বীপ ভ্রমণ, নীল জলে স্নান, বিকেলে হুমায়ূন আহমেদের সমুদ্র বিলাস দেখা।"
+      }
+    ]
+  },
+  {
+    "slug": "srimangal",
+    "name_en": "Srimangal Tea Capital & Lawachara",
+    "name_bn": "শ্রীমঙ্গল চা বাগান ও লাউয়াছড়া",
+    "district_en": "Moulvibazar",
+    "district_bn": "মৌলভীবাজার",
+    "division_en": "Sylhet",
+    "division_bn": "সিলেট",
+    "category": "Tea Gardens & Rainforest",
+    "lat": 24.3065,
+    "lon": 91.7296,
+    "image_file": "images/srimangal.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1582650625119-3a31f8fa2699?w=1200&q=80",
+    "what_is_special_en": "The Tea Capital of Bangladesh featuring rolling emerald tea estates, Lawachara Tropical Rainforest (home to rare Hoolock Gibbons), Baikka Beel wetland, and Madhabpur Lake.",
+    "what_is_special_bn": "বাংলাদেশের চায়ের রাজধানী খ্যাত শ্রীমঙ্গলে রয়েছে সবুজ চা বাগানের গালিচা, বিরল উল্লুকের আবাসস্থল লাউয়াছড়া রেইনফরেস্ট, বাইক্কা বিল এবং মাধবপুর লেক।",
+    "why_special_en": "Combines peaceful cycling through misty tea gardens with rainforest wildlife spotting and tasting the famous Seven-Layer Tea.",
+    "why_special_bn": "কুয়াশাচ্ছন্ন চা বাগানের ভেতর দিয়ে সাইক্লিং, রেইনফরেস্ট ট্রেকিং এবং বিখ্যাত সাত রঙের চা পানের অনন্য অভিজ্ঞতা।",
+    "history_en": "Commercial tea cultivation in the region began in the mid-19th century under British planters, transforming Sylhet and Srimangal into one of the world's premier tea-producing belts.",
+    "history_bn": "উনবিংশ শতাব্দীর মাঝামাঝি ব্রিটিশ চা চাষীদের হাত ধরে এখানে বাণিজ্যিক চা চাষ শুরু হয়, যা শ্রীমঙ্গলকে বিশ্বের অন্যতম প্রধান চা উৎপাদনকারী অঞ্চলে পরিণত করে।",
+    "best_time_en": "October to April (Monsoon also offers lush green tea leaves)",
+    "best_time_bn": "অক্টোবর থেকে এপ্রিল (বর্ষায় চা বাগান সবচেয়ে সবুজ থাকে)",
+    "routes": {
+      "bus_en": "Direct buses (Hanif, Ena, Shyamoli) from Dhaka (Sayedabad/Mohakhali) to Srimangal in 4-4.5 hours. Fare: 550 - 1,100 BDT.",
+      "bus_bn": "ঢাকা (সায়েদাবাদ/মহাখালী) থেকে হানিফ, এনা ও শ্যামলী বাসে ৪-৪.৫ ঘণ্টায় শ্রীমঙ্গল পৌঁছানো যায়। ভাড়া: ৫৫০ - ১,১০০ টাকা।",
+      "train_en": "Parabat, Jayantika, Upaban, or Kalni Express from Dhaka Kamalapur directly to Srimangal Railway Station (~4.5 hours). Fare: 275 - 950 BDT.",
+      "train_bn": "ঢাকা কমলাপুর থেকে পারাবত, জয়ন্তিকা, উপবন বা কালনী এক্সপ্রেস ট্রেনে সরাসরি শ্রীমঙ্গল স্টেশনে নামা যায়। ভাড়া: ২৭৫ - ৯৫০ টাকা।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 3200,
+        "standard_bdt": 6000,
+        "luxury_bdt": 14000,
+        "note_en": "Per person (incl. train/bus, 1 night eco-resort, CNG reserve, meals)",
+        "note_bn": "জনপ্রতি (ট্রেন/বাস, ১ রাত ইকো-রিসোর্ট, সিএনজি রিজার্ভ ও খাবারসহ)"
+      },
+      {
+        "days": 3,
+        "budget_bdt": 4800,
+        "standard_bdt": 9000,
+        "luxury_bdt": 21000,
+        "note_en": "Incl. Hum Hum Waterfall trek + Baikka Beel + Tea estates",
+        "note_bn": "হামহাম জলপ্রপাত ট্রেকিং + বাইক্কা বিল + চা বাগানসহ"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Lawachara Rainforest & Madhabpur Lake",
+        "title_bn": "লাউয়াছড়া রেইনফরেস্ট ও মাধবপুর লেক",
+        "plan_en": "Morning train arrival, trek inside Lawachara National Park, visit Khasia Punji, afternoon walk around lotus-filled Madhabpur Lake, evening 7-layer tea.",
+        "plan_bn": "সকালে ট্রেনে পৌঁছে লাউয়াছড়া জাতীয় উদ্যানে ট্রেকিং ও খাসিয়া পুঞ্জি দর্শন, বিকেলে মাধবপুর লেক এবং সন্ধ্যায় সাত রঙের চা।"
+      },
+      {
+        "day": 2,
+        "title_en": "Baikka Beel Bird Sanctuary & Tea Gardens",
+        "title_bn": "বাইক্কা বিল ও চা বাগান ভ্রমণ",
+        "plan_en": "Morning boat ride at Baikka Beel wetland, cycle through Finlay & BTRI tea estates, afternoon Baddhyabhumi 71, evening return train.",
+        "plan_bn": "সকালে বাইক্কা বিলে নৌকা ভ্রমণ ও পাখি দেখা, দুপুরে চা বাগানে সাইক্লিং ও বধ্যভূমি ৭১ ঘুরে রাতের ট্রেনে ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "tanguar-haor",
+    "name_en": "Tanguar Haor & Niladri Lake",
+    "name_bn": "টাঙ্গুয়ার হাওর ও নীলাদ্রি লেক",
+    "district_en": "Sunamganj",
+    "district_bn": "সুনামগঞ্জ",
+    "division_en": "Sylhet",
+    "division_bn": "সিলেট",
+    "category": "Wetland & Houseboat",
+    "lat": 25.1511,
+    "lon": 91.0772,
+    "image_file": "images/tanguar-haor.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&q=80",
+    "what_is_special_en": "A vast Ramsar-listed freshwater wetland ecosystem at the foothills of India's Meghalaya hills, famous for luxury houseboat cruises, submerged Koroch trees, and turquoise Niladri Lake.",
+    "what_is_special_bn": "মেঘালয় পাহাড়ের পাদদেশে অবস্থিত রামসার সাইটভুক্ত বিশাল মিঠাপানির জলাভূমি, যা বিলাসবহুল হাউজবোট ভ্রমণ, হিজল-করচ বন এবং নীল জলের নীলাদ্রি লেকের জন্য বিখ্যাত।",
+    "why_special_en": "Sleeping on a wooden houseboat under the Meghalaya hills while waking up to misty mountain reflections on mirror-like water is magical.",
+    "why_special_bn": "মেঘালয় পাহাড়ের কোলে হাউজবোটে রাত কাটানো এবং সকালে আয়নার মতো স্বচ্ছ জলে পাহাড়ের প্রতিবিম্ব দেখার অভিজ্ঞতা অসাধারণ।",
+    "history_en": "Declared an Ecologically Critical Area in 1999 and designated Bangladesh's second Ramsar Wetland of International Importance in 2000, supporting over 200 migratory bird species and 140 fish species.",
+    "history_bn": "১৯৯৯ সালে এটি প্রতিবেশগত সংকটাপন্ন এলাকা এবং ২০০০ সালে বাংলাদেশের দ্বিতীয় 'রামসার সাইট' হিসেবে আন্তর্জাতিক স্বীকৃতি লাভ করে।",
+    "best_time_en": "June to October (Monsoon for full water & houseboats); December to February (Migratory birds)",
+    "best_time_bn": "জুন থেকে অক্টোবর (হাউজবোট ও ভরা বর্ষার সৌন্দর্যের জন্য) এবং ডিসেম্বর-ফেব্রুয়ারি (অতিথি পাখির জন্য)",
+    "routes": {
+      "bus_en": "Direct night buses (Ena, Hanif, Shyamoli, Mamun) from Dhaka to Sunamganj in 6-7 hours (750 - 1,400 BDT), then CNG/Laguna to Tahirpur Ghat.",
+      "bus_bn": "ঢাকা থেকে সরাসরি রাতের বাসে সুনামগঞ্জ (৬-৭ ঘণ্টা, ভাড়া ৭৫০-১,৪০০ টাকা), এরপর লেগুনা বা সিএনজিতে তাহিরপুর ঘাট।",
+      "train_en": "Train from Dhaka to Sylhet, then bus/microbus (2 hours) to Sunamganj and Tahirpur.",
+      "train_bn": "ঢাকা থেকে ট্রেনে সিলেট নেমে বাস বা মাইক্রোবাসে সুনামগঞ্জ হয়ে তাহিরপুর যেতে হয়।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 4200,
+        "standard_bdt": 7500,
+        "luxury_bdt": 13500,
+        "note_en": "2D/1N Houseboat package from Sunamganj/Tahirpur (incl. all meals on boat)",
+        "note_bn": "সুনামগঞ্জ/তাহিরপুর থেকে ২ দিন ১ রাত হাউজবোট প্যাকেজ (বোটে সব খাবারসহ)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Houseboat Cruise, Watchtower & Niladri Lake",
+        "title_bn": "হাউজবোট যাত্রা, ওয়াচ টাওয়ার ও নীলাদ্রি লেক",
+        "plan_en": "Board houseboat at Tahirpur morning, swim near Tanguar Watchtower & Koroch forest, anchor at Takerghat to explore Niladri Lake & Lakmachhara.",
+        "plan_bn": "সকালে তাহিরপুর ঘাট থেকে হাউজবোটে যাত্রা, ওয়াচ টাওয়ারে গোসল, বিকেলে টেকেরঘাটে নীলাদ্রি লেক ও লাকমাছড়া ভ্রমণ।"
+      },
+      {
+        "day": 2,
+        "title_en": "Barikka Tila, Shimul Bagan & Jadukata River",
+        "title_bn": "বারিক্কা টিলা, শিমুল বাগান ও জাদুকাটা নদী",
+        "plan_en": "Sunrise over Meghalaya hills, visit Shimul Bagan, Barikka Tila viewpoint, and crystal-clear Jadukata River before returning to Sunamganj for night bus.",
+        "plan_bn": "সকালে শিমুল বাগান, বারিক্কা টিলা ও জাদুকাটা নদী ঘুরে বিকেলে সুনামগঞ্জ ফিরে রাতের বাসে ঢাকা যাত্রা।"
+      }
+    ]
+  },
+  {
+    "slug": "sylhet-jaflong-ratargul",
+    "name_en": "Sylhet (Jaflong, Ratargul & Bichanakandi)",
+    "name_bn": "সিলেট (জাফলং, রাতারগুল ও বিছনাকান্দি)",
+    "district_en": "Sylhet",
+    "district_bn": "সিলেট",
+    "division_en": "Sylhet",
+    "division_bn": "সিলেট",
+    "category": "Rivers & Hills",
+    "lat": 25.1634,
+    "lon": 92.0175,
+    "image_file": "images/sylhet-jaflong.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80",
+    "what_is_special_en": "Home to Ratargul (Bangladesh's only freshwater swamp forest), Jaflong's rolling stone beds beneath Dawki Bridge, Sada Pathor in Bholaganj, and Bichanakandi.",
+    "what_is_special_bn": "দেশের একমাত্র মিঠাপানির জলাবন রাতারগুল, ডাউকি ব্রিজের নিচে জাফলংয়ের পাথুরে নদী, ভোলাগঞ্জের সাদাপাথর এবং বিছনাকান্দির অপূর্ব মিলনমেলা।",
+    "why_special_en": "Crystal mountain streams flowing over white boulders from the Khasi hills meet lush submerged swamp forests within short driving distances.",
+    "why_special_bn": "খাসিয়া পাহাড় থেকে নেমে আসা স্বচ্ছ জলধারা, সাদা পাথর এবং জলের নিচে ডুবে থাকা সবুজ বন একই সাথে উপভোগ করা যায়।",
+    "history_en": "Historically the spiritual center of Bengal following Hazrat Shah Jalal's arrival in 1303 AD, Sylhet is renowned for its Sufi shrines, Manipuri heritage, and pristine borderland rivers.",
+    "history_bn": "১৩০৩ খ্রিস্টাব্দে হযরত শাহজালাল (রহ.)-এর আগমনের পর থেকে সিলেট আধ্যাত্মিক রাজধানী হিসেবে পরিচিত; পাশাপাশি মণিপুরী সংস্কৃতি ও প্রাকৃতিক সৌন্দর্যে সমৃদ্ধ।",
+    "best_time_en": "June to November (Monsoon & Post-Monsoon for full waterfalls & swamp water)",
+    "best_time_bn": "জুন থেকে নভেম্বর (ঝর্ণা ও জলাবনে ভরা পানির জন্য বর্ষা ও শরৎ সেরা)",
+    "routes": {
+      "bus_en": "Frequent AC/Non-AC buses (Green Line, Ena, London Express, Hanif) from Dhaka in 5-6 hours. Fare: 650 - 1,500 BDT.",
+      "bus_bn": "ঢাকা থেকে গ্রিন লাইন, এনা, লন্ডন এক্সপ্রেস ও হানিফ বাসে ৫-৬ ঘণ্টায় সিলেট যাওয়া যায়। ভাড়া: ৬৫০ - ১,৫০০ টাকা।",
+      "train_en": "Parabat, Jayantika, Upaban, or Kalni Express from Dhaka Kamalapur to Sylhet (~6 hours). Fare: 375 - 1,288 BDT.",
+      "train_bn": "ঢাকা কমলাপুর থেকে পারাবত, জয়ন্তিকা, উপবন ও কালনী এক্সপ্রেস ট্রেনে প্রায় ৬ ঘণ্টায় সিলেট পৌঁছানো যায়।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 3500,
+        "standard_bdt": 6500,
+        "luxury_bdt": 14000,
+        "note_en": "Per person in group of 4 (incl. transport, 1 night hotel, boat & CNG)",
+        "note_bn": "৪ জনের গ্রুপে জনপ্রতি (যাতায়াত, ১ রাত হোটেল, নৌকা ও সিএনজি ভাড়াসহ)"
+      },
+      {
+        "days": 3,
+        "budget_bdt": 5200,
+        "standard_bdt": 9500,
+        "luxury_bdt": 20000,
+        "note_en": "Covers Ratargul, Sada Pathor, Jaflong, Lalakhal & Shah Jalal Mazar",
+        "note_bn": "রাতারগুল, সাদাপাথর, জাফলং, লালাখাল ও শাহজালাল মাজারসহ"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Ratargul Swamp Forest & Bholaganj Sada Pathor",
+        "title_bn": "রাতারগুল জলাবন ও ভোলাগঞ্জ সাদাপাথর",
+        "plan_en": "Morning country boat tour inside Ratargul Swamp Forest, afternoon boat trip to Bholaganj Sada Pathor zero point, evening Zindabazar dinner.",
+        "plan_bn": "সকালে ডিঙি নৌকায় রাতারগুল জলাবন ভ্রমণ, বিকেলে ভোলাগঞ্জ সাদাপাথর ও সন্ধ্যায় জিন্দাবাজারে ঐতিহ্যবাহী খাবার।"
+      },
+      {
+        "day": 2,
+        "title_en": "Jaflong, Sangrampunji Waterfall & Lalakhal",
+        "title_bn": "জাফলং, সংগ্রামপুঞ্জি ঝর্ণা ও লালাখাল",
+        "plan_en": "Visit Jaflong Zero Point, Piyain River, Sangrampunji Waterfall, and turquoise waters of Lalakhal before night train/bus.",
+        "plan_bn": "জাফলং জিরো পয়েন্ট, পিয়াইন নদী, সংগ্রামপুঞ্জি ঝর্ণা ও নীল জলের লালাখাল ঘুরে রাতের বাস বা ট্রেনে ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "bandarban",
+    "name_en": "Bandarban (Nilgiri, Boga Lake & Nafakhum)",
+    "name_bn": "বান্দরবান (নীলগিরি, বগালেক ও নাফাখুম)",
+    "district_en": "Bandarban",
+    "district_bn": "বান্দরবান",
+    "division_en": "Chattogram",
+    "division_bn": "চট্টগ্রাম",
+    "category": "Adventure & Mountains",
+    "lat": 22.1953,
+    "lon": 92.2184,
+    "image_file": "images/bandarban.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&q=80",
+    "what_is_special_en": "Home to Bangladesh's highest peaks (Keokradong, Tajingdong), high-altitude natural Boga Lake, Sangu River, Nilgiri cloud resort, and the dramatic cascades of Nafakhum & Amiakhum.",
+    "what_is_special_bn": "দেশের সর্বোচ্চ পর্বতশৃঙ্গ (কেওক্রাডং, তাজিংডং), পাহাড়ের চূড়ায় প্রাকৃতিক বগালেক, সাঙ্গু নদী, নীলগিরি এবং নাফাখুম-আমিয়াখুম জলপ্রপাতের জন্য বিখ্যাত।",
+    "why_special_en": "The ultimate adventure and trekking destination in Bangladesh, blending dramatic mountain ridges with Marma, Bawm, and Mro indigenous cultures.",
+    "why_special_bn": "বাংলাদেশের অ্যাডভেঞ্চার ও ট্রেকিংয়ের সেরা গন্তব্য, যেখানে সুউচ্চ পাহাড়ের সাথে মারমা, বম ও ম্রো সংস্কৃতির মেলবন্ধন ঘটেছে।",
+    "history_en": "Historically ruled by the Bohmong Circle Chiefs, Bandarban's Marma name 'Rwa-daw-mro' evolved into Bandarban, preserving centuries-old Buddhist temples like Buddha Dhatu Jadi.",
+    "history_bn": "ঐতিহাসিকভাবে বোমাং সার্কেল চিফদের শাসনাধীন এই অঞ্চলটি মারমা ভাষায় 'রোয়া-দ-ম্রো' নামে পরিচিত ছিল, যেখানে স্বর্ণমন্দিরসহ বহু প্রাচীন বৌদ্ধ ঐতিহ্য রয়েছে।",
+    "best_time_en": "October to March (Winter trekking); July to September (Waterfalls at full flow)",
+    "best_time_bn": "অক্টোবর থেকে মার্চ (ট্রেকিংয়ের জন্য) এবং জুলাই-সেপ্টেম্বর (ঝর্ণার ভরা যৌবনের জন্য)",
+    "routes": {
+      "bus_en": "Direct night buses (Hanif, Shyamoli, Saudia, Saintmartin) from Dhaka to Bandarban town in 8-9 hours. Fare: 900 - 1,800 BDT.",
+      "bus_bn": "ঢাকা থেকে সরাসরি রাতের বাসে বান্দরবান শহরে যেতে সময় লাগে ৮-৯ ঘণ্টা। ভাড়া: ৯০০ - ১,৮০০ টাকা।",
+      "train_en": "Train from Dhaka to Chattogram, then Purabi/Purbani bus from Baddarhat/Dampara to Bandarban (2.5 hours).",
+      "train_bn": "ঢাকা থেকে ট্রেনে চট্টগ্রাম নেমে বদ্দারহাট বা দামপাড়া থেকে পূরবী/পূর্বাণী বাসে ২.৫ ঘণ্টায় বান্দরবান যাওয়া যায়।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 4200,
+        "standard_bdt": 7500,
+        "luxury_bdt": 15000,
+        "note_en": "Nilgiri, Nilachal, Chimbuk & Meghla (Chander Gari + 1 night hotel)",
+        "note_bn": "নীলগিরি, নীলাচল, চিম্বুক ও মেঘলা (চান্দের গাড়ি + ১ রাত হোটেল)"
+      },
+      {
+        "days": 3,
+        "budget_bdt": 6500,
+        "standard_bdt": 10000,
+        "luxury_bdt": 18000,
+        "note_en": "Ruma–Boga Lake–Keokradong or Thanchi–Nafakhum adventure trek",
+        "note_bn": "রুমা-বগালেক-কেওক্রাডং অথবা থানচি-নাফাখুম অ্যাডভেঞ্চার ট্রেকিং"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Nilgiri, Chimbuk & Nilachal Sunset",
+        "title_bn": "নীলগিরি, চিম্বুক ও নীলাচলে সূর্যাস্ত",
+        "plan_en": "Morning Chander Gari to Chimbuk Hill, Shoilo Propat, and Nilgiri peak; afternoon sunset from Nilachal viewpoint.",
+        "plan_bn": "সকালে চান্দের গাড়িতে শৈলপ্রপাত, চিম্বুক পাহাড় ও নীলগিরি ভ্রমণ; বিকেলে নীলাচল থেকে সূর্যাস্ত উপভোগ।"
+      },
+      {
+        "day": 2,
+        "title_en": "Meghla, Golden Temple & Sangu River",
+        "title_bn": "মেঘলা, স্বর্ণমন্দির ও সাঙ্গু নদী",
+        "plan_en": "Visit Buddha Dhatu Jadi (Golden Temple), Meghla hanging bridges, and boat ride on Sangu River before night bus.",
+        "plan_bn": "বুদ্ধ ধাতু জাদি (স্বর্ণমন্দির), মেঘলা পর্যটন কেন্দ্রের ঝুলন্ত সেতু ও সাঙ্গু নদীতে নৌকা ভ্রমণ করে রাতের বাসে ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "rangamati-kaptai",
+    "name_en": "Rangamati & Kaptai Lake",
+    "name_bn": "রাঙ্গামাটি ও কাপ্তাই লেক",
+    "district_en": "Rangamati",
+    "district_bn": "রাঙ্গামাটি",
+    "division_en": "Chattogram",
+    "division_bn": "চট্টগ্রাম",
+    "category": "Lake & Culture",
+    "lat": 22.6533,
+    "lon": 92.1789,
+    "image_file": "images/rangamati-kaptai.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&q=80",
+    "what_is_special_en": "The 'Lake City of Bangladesh' centered around sprawling Kaptai Lake, iconic Hanging Bridge (Jhulonto Bridge), Shuvolong Waterfall, Polwel Park, and Rajbana Vihara.",
+    "what_is_special_bn": "বিশাল কাপ্তাই লেক, ঐতিহ্যবাহী ঝুলন্ত সেতু, শুভলং ঝর্ণা, পলওয়েল পার্ক এবং রাজবন বিহার নিয়ে গঠিত বাংলাদেশের 'লেক সিটি' রাঙ্গামাটি।",
+    "why_special_en": "Cruising across turquoise lake channels flanked by green hills while exploring Chakma royal heritage and indigenous handloom markets.",
+    "why_special_bn": "সবুজ পাহাড়ে ঘেরা কাপ্তাই লেকের স্বচ্ছ নীল জলে নৌভ্রমণ এবং চাকমা রাজবাড়ি ও আদিবাসী তাঁতশিল্প দেখার দারুণ সুযোগ।",
+    "history_en": "Seat of the Chakma Circle Raja, Rangamati's landscape transformed in 1962 when the Kaptai Dam created Bangladesh's largest man-made lake (11,000 sq km).",
+    "history_bn": "চাকমা সার্কেল রাজার আবাসস্থল রাঙ্গামাটির ভূপ্রকৃতি ১৯৬২ সালে কাপ্তাই বাঁধ নির্মাণের পর বাংলাদেশের বৃহত্তম কৃত্রিম হ্রদে (১১,০০০ বর্গকিমি) রূপ নেয়।",
+    "best_time_en": "September to March",
+    "best_time_bn": "সেপ্টেম্বর থেকে মার্চ",
+    "routes": {
+      "bus_en": "Direct night buses (Hanif, Shyamoli, Soudia, Saintmartin) from Dhaka to Rangamati in 7.5-8.5 hours. Fare: 850 - 1,600 BDT.",
+      "bus_bn": "ঢাকা থেকে সরাসরি রাতের বাসে রাঙ্গামাটি যেতে সময় লাগে ৭.৫-৮.৫ ঘণ্টা। ভাড়া: ৮৫০ - ১,৬০০ টাকা।",
+      "train_en": "Train from Dhaka to Chattogram, then bus from Oxygen Mor/Muradpur to Rangamati (2 hours).",
+      "train_bn": "ঢাকা থেকে ট্রেনে চট্টগ্রাম নেমে অক্সিজেন মোড় থেকে ২ ঘণ্টার বাসে রাঙ্গামাটি যাওয়া যায়।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 3600,
+        "standard_bdt": 6500,
+        "luxury_bdt": 13000,
+        "note_en": "Per person in group of 4 (incl. bus, 1 night lakeside hotel, boat reserve)",
+        "note_bn": "৪ জনের গ্রুপে জনপ্রতি (বাস, ১ রাত লেকভিউ হোটেল ও ট্রলার রিজার্ভসহ)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Kaptai Lake Boat Cruise & Shuvolong Waterfall",
+        "title_bn": "কাপ্তাই লেক নৌভ্রমণ ও শুভলং ঝর্ণা",
+        "plan_en": "Reserve a wooden engine boat to Shuvolong Waterfall, Peda Ting Ting island lunch, Chakma Rajbari, and Rajbana Vihara.",
+        "plan_bn": "ইঞ্জিন বোটে শুভলং ঝর্ণা, পেদা টিং টিং দ্বীপে দুপুরের খাবার, চাকমা রাজবাড়ি ও রাজবন বিহার ভ্রমণ।"
+      },
+      {
+        "day": 2,
+        "title_en": "Hanging Bridge, Polwel Park & Kaptai Kayak",
+        "title_bn": "ঝুলন্ত সেতু, পলওয়েল পার্ক ও কাপ্তাই কায়াকিং",
+        "plan_en": "Morning walk on Rangamati Hanging Bridge, visit Polwel Park, and afternoon kayaking on Kaptai Lake before night bus.",
+        "plan_bn": "সকালে ঝুলন্ত সেতু ও পলওয়েল পার্ক ঘুরে বিকেলে কাপ্তাই লেকে কায়াকিং করে রাতের বাসে ঢাকা ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "kuakata",
+    "name_en": "Kuakata Sea Beach (Sagar Kanya)",
+    "name_bn": "কুয়াকাটা সমুদ্র সৈকত (সাগরকন্যা)",
+    "district_en": "Patuakhali",
+    "district_bn": "পটুয়াখালী",
+    "division_en": "Barishal",
+    "division_bn": "বরিশাল",
+    "category": "Beach & Sunrise-Sunset",
+    "lat": 21.8167,
+    "lon": 90.1167,
+    "image_file": "images/kuakata.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1200&q=80",
+    "what_is_special_en": "Known as 'Sagar Kanya' (Daughter of the Sea), Kuakata is one of the rare beaches in the world offering unobstructed views of both sunrise and sunset over the Bay of Bengal.",
+    "what_is_special_bn": "'সাগরকন্যা' খ্যাত কুয়াকাটা বিশ্বের বিরল সমুদ্র সৈকতগুলোর একটি, যেখান থেকে একই সাথে সূর্যোদয় ও সূর্যাস্ত দেখা যায়।",
+    "why_special_en": "Features Gangamati Reserved Forest, Red Crab Island (Lal Kankrar Char), Fatrar Char mangrove forest, and a 200-year-old Rakhine well.",
+    "why_special_bn": "গঙ্গামতির জঙ্গল, লাল কাঁকড়ার চর, ফাতরার চর ম্যানগ্রোভ বন এবং ২০০ বছরের পুরনো রাখাইন কূপ একে বিশেষ করে তুলেছে।",
+    "history_en": "Named after 'Kua' (well) dug by Rakhine settlers in the late 18th century after being driven out of Arakan, establishing a thriving coastal community.",
+    "history_bn": "অষ্টাদশ শতাব্দীর শেষভাগে আরাকান থেকে বিতাড়িত রাখাইন জনগোষ্ঠী মিঠাপানির জন্য এখানে যে 'কুয়া' খনন করেছিল, তা থেকেই কুয়াকাটা নামের উৎপত্তি।",
+    "best_time_en": "October to March",
+    "best_time_bn": "অক্টোবর থেকে মার্চ",
+    "routes": {
+      "bus_en": "Direct buses via Padma Bridge from Dhaka (Sayedabad/Gabtoli) to Kuakata in 6-7 hours (Sakura, Hanif, Green Line). Fare: 800 - 1,600 BDT.",
+      "bus_bn": "পদ্মা সেতু হয়ে ঢাকা থেকে সরাসরি বাসে মাত্র ৬-৭ ঘণ্টায় কুয়াকাটা পৌঁছানো যায়। ভাড়া: ৮০০ - ১,৬০০ টাকা।",
+      "train_en": "No direct train. Overnight luxury launch from Dhaka Sadarghat to Barishal/Patuakhali + 2-hour bus ride is also a scenic option.",
+      "train_bn": "সরাসরি ট্রেন নেই। তবে ঢাকা সদরঘাট থেকে বিলাসবহুল লঞ্চে বরিশাল/পটুয়াখালী হয়ে ২ ঘণ্টার বাসে যাওয়া যায়।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 3800,
+        "standard_bdt": 7000,
+        "luxury_bdt": 14000,
+        "note_en": "Per person (incl. Padma Bridge bus, 1 night hotel, motorbike beach tour)",
+        "note_bn": "জনপ্রতি (পদ্মা সেতুর বাস, ১ রাত হোটেল ও বিচ বাইক ট্যুরসহ)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Fatrar Char Mangrove & Zero Point Sunset",
+        "title_bn": "ফাতরার চর ও জিরো পয়েন্টে সূর্যাস্ত",
+        "plan_en": "Morning boat trip to Fatrar Char, afternoon visit to Kerani Para Rakhine village & 200-year-old Kua, sunset at Zero Point.",
+        "plan_bn": "সকালে ট্রলারে ফাতরার চর, বিকেলে রাখাইন পল্লী ও প্রাচীন কুয়া দর্শন এবং জিরো পয়েন্টে সূর্যাস্ত।"
+      },
+      {
+        "day": 2,
+        "title_en": "Gangamati Sunrise & Red Crab Island",
+        "title_bn": "গঙ্গামতির চরে সূর্যোদয় ও লাল কাঁকড়ার চর",
+        "plan_en": "Pre-dawn bike ride along the beach to Gangamati Forest for sunrise and Red Crab Island, afternoon Lebur Char, night bus back.",
+        "plan_bn": "ভোরে সমুদ্র সৈকত ধরে গঙ্গামতির চরে সূর্যোদয় ও লাল কাঁকড়ার চর দেখা, বিকেলে লেবুর চর ঘুরে রাতের বাসে ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "paharpur-mahasthangarh",
+    "name_en": "Paharpur Buddhist Vihara & Mahasthangarh",
+    "name_bn": "পাহাড়পুর বৌদ্ধ বিহার ও মহাস্থানগড়",
+    "district_en": "Naogaon / Bogura",
+    "district_bn": "নওগাঁ / বগুড়া",
+    "division_en": "Rajshahi",
+    "division_bn": "রাজশাহী",
+    "category": "Archaeology & Heritage",
+    "lat": 25.0311,
+    "lon": 88.9769,
+    "image_file": "images/paharpur-vihara.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1599661046289-e31897846e41?w=1200&q=80",
+    "what_is_special_en": "Somapura Mahavihara in Paharpur is the largest ancient Buddhist monastery south of the Himalayas (UNESCO World Heritage), paired with 3rd-century BC Mahasthangarh.",
+    "what_is_special_bn": "পাহাড়পুরের সোমপুর মহাবিহার হিমালয়ের দক্ষিণে বৃহত্তম প্রাচীন বৌদ্ধ বিহার (ইউনেস্কো বিশ্ব ঐতিহ্য) এবং মহাস্থানগড় খ্রিস্টপূর্ব ৩য় শতাব্দীর প্রাচীন নগরী।",
+    "why_special_en": "Walk through 1,200-year-old terracotta-adorned Pala dynasty courtyards and the ancient fortified capital of Pundranagara.",
+    "why_special_bn": "১,২০০ বছরের পুরনো পাল আমলের টেরাকোটা খচিত বিহার এবং প্রাচীন পুণ্ড্রনগরের দুর্গনগরী দেখার অনন্য সুযোগ।",
+    "history_en": "Built by Pala Emperor Dharmapala in the late 8th century AD, Somapura Mahavihara was a premier intellectual center for Buddhists, Jains, and Hindus; Mahasthangarh dates back to the Mauryan Empire.",
+    "history_bn": "অষ্টম শতাব্দীর শেষভাগে পাল সম্রাট ধর্মপাল সোমপুর মহাবিহার নির্মাণ করেন। অন্যদিকে মহাস্থানগড় মৌর্য সাম্রাজ্যের আমল থেকেই পুণ্ড্রবর্ধনের রাজধানী ছিল।",
+    "best_time_en": "October to March",
+    "best_time_bn": "অক্টোবর থেকে মার্চ",
+    "routes": {
+      "bus_en": "Buses from Dhaka (Gabtoli/Kallyanpur) to Bogura (4.5 hours, 550-1,100 BDT) or Jaipurhat/Naogaon (6 hours), then local auto/CNG.",
+      "bus_bn": "ঢাকা (গাবতলী/কল্যাণপুর) থেকে বাসে বগুড়া (৪.৫ ঘণ্টা, ভাড়া ৫৫০-১,১০০ টাকা) বা জয়পুরহাট/নওগাঁ নেমে অটোতে যাওয়া যায়।",
+      "train_en": "Rangpur Express, Lalmoni Express, or Nilsagar Express from Dhaka to Santahar or Jaipurhat Station, then 20-min auto to Paharpur.",
+      "train_bn": "ঢাকা থেকে রংপুর এক্সপ্রেস, লালমনি বা নীলসাগর এক্সপ্রেসে সান্তাহার বা জয়পুরহাট নেমে ২০ মিনিটের অটোতে পাহাড়পুর।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 3000,
+        "standard_bdt": 5500,
+        "luxury_bdt": 11000,
+        "note_en": "Covers Mahasthangarh, Behula Lakshindar Basor Ghor & Paharpur Vihara",
+        "note_bn": "মহাস্থানগড়, বেহুলার বাসর ঘর ও পাহাড়পুর বৌদ্ধ বিহারসহ"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Mahasthangarh Citadel & Behula's Basor Ghor",
+        "title_bn": "মহাস্থানগড় দুর্গ ও বেহুলার বাসর ঘর",
+        "plan_en": "Arrive in Bogura, explore Mahasthangarh ramparts, Govinda Bhita, museum, Gokul Medh (Behula's Basor Ghor), and taste Bogura's famous Doi.",
+        "plan_bn": "বগুড়ায় পৌঁছে মহাস্থানগড় দুর্গ, গোবিন্দ ভিটা, জাদুঘর, গোকুল মেধ (বেহুলার বাসর ঘর) ভ্রমণ এবং বগুড়ার বিখ্যাত দই আস্বাদন।"
+      },
+      {
+        "day": 2,
+        "title_en": "Somapura Mahavihara (Paharpur)",
+        "title_bn": "সোমপুর মহাবিহার (পাহাড়পুর)",
+        "plan_en": "Morning travel to Paharpur, explore the central cruciform shrine, 177 monastic cells, terracotta plaques, and site museum before evening train.",
+        "plan_bn": "সকালে পাহাড়পুর গিয়ে কেন্দ্রীয় মন্দির, ১৭৭টি ভিক্ষুকক্ষ, টেরাকোটা ফলক ও জাদুঘর ঘুরে সন্ধ্যার ট্রেনে ঢাকা ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "sixty-dome-mosque",
+    "name_en": "Sixty Dome Mosque (Shat Gambuj Masjid)",
+    "name_bn": "ষাট গম্বুজ মসজিদ",
+    "district_en": "Bagerhat",
+    "district_bn": "বাগেরহাট",
+    "division_en": "Khulna",
+    "division_bn": "খুলনা",
+    "category": "Islamic Heritage & UNESCO",
+    "lat": 22.6744,
+    "lon": 89.7419,
+    "image_file": "images/sixty-dome-mosque.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=1200&q=80",
+    "what_is_special_en": "The largest historic Sultanate-era mosque in Bangladesh and a UNESCO World Heritage Site, featuring 77 low squat domes and 60 stone pillars in the Historic Mosque City of Bagerhat.",
+    "what_is_special_bn": "সুলতানি আমলের বাংলাদেশের বৃহত্তম ঐতিহাসিক মসজিদ এবং ইউনেস্কো বিশ্ব ঐতিহ্যবাহী স্থান, যাতে ৭৭টি গম্বুজ ও ৬০টি পাথরের স্তম্ভ রয়েছে।",
+    "why_special_en": "A masterpiece of 15th-century Khan Jahan Ali terracotta architecture surrounded by tranquil Ghora Dighi and nearby Nine Dome & Singair mosques.",
+    "why_special_bn": "পঞ্চদশ শতাব্দীর খান জাহান আলী স্থাপত্যশৈলীর অনন্য নিদর্শন, যার পাশে ঐতিহাসিক ঘোড়াদিঘি এবং নয়গম্বুজ মসজিদ অবস্থিত।",
+    "history_en": "Built in the 1450s by warrior-saint Ulugh Khan Jahan, who founded the mint town of Khalifatabad in the Sundarbans periphery. Inscribed by UNESCO in 1985.",
+    "history_bn": "১৪৫০-এর দশকে সুফি সাধক ও শাসক উলুঘ খান জাহান সুন্দরবনের পাদদেশে 'খলিফাতাবাদ' নগরী প্রতিষ্ঠা করে এই মসজিদ নির্মাণ করেন। ১৯৮৫ সালে এটি ইউনেস্কো স্বীকৃতি পায়।",
+    "best_time_en": "October to March",
+    "best_time_bn": "অক্টোবর থেকে মার্চ",
+    "routes": {
+      "bus_en": "Direct buses via Padma Bridge from Dhaka (Gulistan/Sayedabad) to Bagerhat in 4.5 hours (Tungipara Express, Sohagh, Hanif). Fare: 600 - 1,100 BDT.",
+      "bus_bn": "পদ্মা সেতু হয়ে ঢাকা থেকে সরাসরি বাসে মাত্র ৪.৫ ঘণ্টায় বাগেরহাট পৌঁছানো যায়। ভাড়া: ৬০০ - ১,১০০ টাকা।",
+      "train_en": "Train from Dhaka to Khulna, then 45-min bus/CNG to Bagerhat.",
+      "train_bn": "ঢাকা থেকে ট্রেনে খুলনা নেমে ৪৫ মিনিটের বাস বা সিএনজিতে বাগেরহাট যাওয়া যায়।"
+    },
+    "cost_packages": [
+      {
+        "days": 1,
+        "budget_bdt": 1800,
+        "standard_bdt": 3200,
+        "luxury_bdt": 6000,
+        "note_en": "Easy day trip from Dhaka via Padma Bridge (incl. bus, entry, auto, lunch)",
+        "note_bn": "পদ্মা সেতু দিয়ে ঢাকা থেকে ১ দিনের চমৎকার ডে ট্রিপ"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Mosque City of Bagerhat Heritage Trail",
+        "title_bn": "বাগেরহাট মসজিদ নগরী হেরিটেজ ট্রেইল",
+        "plan_en": "Morning bus via Padma Bridge, visit Sixty Dome Mosque, Bagerhat Museum, Nine Dome Mosque, Khan Jahan Ali's Tomb & Thakur Dighi, return by evening.",
+        "plan_bn": "সকালে পদ্মা সেতু হয়ে বাগেরহাট পৌঁছে ষাট গম্বুজ মসজিদ, জাদুঘর, নয়গম্বুজ মসজিদ ও খান জাহান আলীর মাজার ঘুরে সন্ধ্যায় ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "sonargaon-panam-city",
+    "name_en": "Panam City & Sonargaon Folk Art Museum",
+    "name_bn": "পানাম নগর ও সোনারগাঁও লোকশিল্প জাদুঘর",
+    "district_en": "Narayanganj",
+    "district_bn": "নারায়ণগঞ্জ",
+    "division_en": "Dhaka",
+    "division_bn": "ঢাকা",
+    "category": "Historic Town & Architecture",
+    "lat": 23.6442,
+    "lon": 90.5986,
+    "image_file": "images/panam-city.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=1200&q=80",
+    "what_is_special_en": "A hauntingly atmospheric 19th-century abandoned merchant street lined with 52 Indo-Saracenic mansions, adjacent to the Bangladesh Folk Arts & Crafts Foundation.",
+    "what_is_special_bn": "৫২টি ইন্দো-সারাসেনিক স্থাপত্যশৈলীর প্রাচীন বণিক ভবনে ঘেরা ঐতিহাসিক পানাম নগর এবং পাশেই অবস্থিত বাংলাদেশ লোক ও কারুশিল্প ফাউন্ডেশন।",
+    "why_special_en": "Only 1 hour from Dhaka, offering photography-rich heritage architecture, Sardar Bari palace, and historic Goaldi Mosque.",
+    "why_special_bn": "ঢাকা থেকে মাত্র ১ ঘণ্টার দূরত্বে ফটোগ্রাফি ও ইতিহাসপ্রেমীদের জন্য সেরা গন্তব্য, যেখানে বড় সরদার বাড়ি ও গোয়ালদী মসজিদ রয়েছে।",
+    "history_en": "Sonargaon was the medieval capital of Bengal under Isa Khan and the center of world-famous Muslin trade; Panam Nagar flourished in the late 19th century as a hub for wealthy Hindu cloth merchants.",
+    "history_bn": "ঈসা খাঁর আমলে সোনারগাঁও ছিল বাংলার রাজধানী এবং বিশ্ববিখ্যাত মসলিন কাপড়ের কেন্দ্র; উনবিংশ শতাব্দীর শেষে ধনী বণিকদের হাত ধরে পানাম নগর গড়ে ওঠে।",
+    "best_time_en": "Year-round (October to March is most pleasant)",
+    "best_time_bn": "সারা বছর (অক্টোবর থেকে মার্চ সবচেয়ে আরামদায়ক)",
+    "routes": {
+      "bus_en": "Take Borak, Doyel, or Swadesh bus from Gulistan (Dhaka) to Mograpara Chowrasta in 1 hour (50-80 BDT), then 10-min auto-rickshaw to Panam City.",
+      "bus_bn": "ঢাকার গুলিস্তান থেকে বোরাক, দোয়েল বা স্বদেশ বাসে ১ ঘণ্টায় মোগড়াপাড়া চৌরাস্তা (ভাড়া ৫০-৮০ টাকা), এরপর ১০ মিনিটের অটোতে পানাম নগর।",
+      "train_en": "Local commuter train to Narayanganj, then bus/auto to Sonargaon.",
+      "train_bn": "কমিউটার ট্রেনে নারায়ণগঞ্জ নেমে বাস বা অটোতে সোনারগাঁও যাওয়া যায়।"
+    },
+    "cost_packages": [
+      {
+        "days": 1,
+        "budget_bdt": 800,
+        "standard_bdt": 1800,
+        "luxury_bdt": 4000,
+        "note_en": "Half-day or full-day trip from Dhaka (incl. transport, tickets, meals)",
+        "note_bn": "ঢাকা থেকে হাফ-ডে বা ফুল-ডে ট্রিপ (যাতায়াত, টিকিট ও খাবারসহ)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Panam Nagar, Sardar Bari & Goaldi Mosque",
+        "title_bn": "পানাম নগর, বড় সরদার বাড়ি ও গোয়ালদী মসজিদ",
+        "plan_en": "Morning walk along Panam City's 52 historic buildings, visit Sardar Bari & Folk Art Museum, afternoon Goaldi Mosque (1519 AD) and Meghna riverfront.",
+        "plan_bn": "সকালে পানাম নগরের ৫২টি প্রাচীন ভবন ও বড় সরদার বাড়ি জাদুঘর দর্শন, বিকেলে ১৫১৯ সালে নির্মিত গোয়ালদী মসজিদ ও মেঘনা ঘাট ভ্রমণ।"
+      }
+    ]
+  },
+  {
+    "slug": "lalbagh-fort-ahsan-manzil",
+    "name_en": "Lalbagh Fort & Ahsan Manzil (Old Dhaka)",
+    "name_bn": "লালবাগ কেল্লা ও আহসান মঞ্জিল (পুরান ঢাকা)",
+    "district_en": "Dhaka",
+    "district_bn": "ঢাকা",
+    "division_en": "Dhaka",
+    "division_bn": "ঢাকা",
+    "category": "Mughal & Nawabi Heritage",
+    "lat": 23.7189,
+    "lon": 90.3881,
+    "image_file": "images/lalbagh-fort.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?w=1200&q=80",
+    "what_is_special_en": "17th-century Mughal fort complex housing the Tomb of Pari Bibi and Diwan-i-Aam, paired with the iconic Pink Palace (Ahsan Manzil) on the Buriganga River.",
+    "what_is_special_bn": "সপ্তদশ শতাব্দীর মুঘল স্থাপত্য লালবাগ কেল্লা (পরী বিবির মাজার ও দরবার হল) এবং বুড়িগঙ্গার তীরে অবস্থিত গোলাপি প্রাসাদ আহসান মঞ্জিল।",
+    "why_special_en": "A rich cultural walk through Old Dhaka's Mughal and Nawabi history, complete with world-famous Haji Biriyani and Bakarkhani.",
+    "why_special_bn": "পুরান ঢাকার মুঘল ও নবাবী ইতিহাস জানার পাশাপাশি ঐতিহ্যবাহী হাজীর বিরিয়ানি ও বাকরখানি আস্বাদনের সেরা সুযোগ।",
+    "history_en": "Lalbagh Fort was begun in 1678 by Prince Muhammad Azam (son of Aurangzeb) and continued by Subahdar Shaista Khan; Ahsan Manzil was built in 1872 as the residential palace of the Dhaka Nawab Family.",
+    "history_bn": "১৬৭৮ সালে সম্রাট আওরঙ্গজেবের পুত্র শাহজাদা আজম লালবাগ কেল্লা নির্মাণ শুরু করেন এবং সুবেদার শায়েস্তা খাঁ এর কাজ এগিয়ে নেন। ১৮৭২ সালে ঢাকার নবাব পরিবার আহসান মঞ্জিল নির্মাণ করে।",
+    "best_time_en": "October to March (Closed Sundays for Lalbagh/Ahsan Manzil; check weekly schedule)",
+    "best_time_bn": "অক্টোবর থেকে মার্চ (সাপ্তাহিক বন্ধের দিন চেক করে যাওয়া ভালো)",
+    "routes": {
+      "bus_en": "Accessible from anywhere in Dhaka via Metro Rail (TSC/Secretariat station) followed by a short rickshaw ride through Old Dhaka.",
+      "bus_bn": "ঢাকার যেকোনো প্রান্ত থেকে মেট্রোরেলে টিএসসি বা সচিবালয় স্টেশনে নেমে রিকশায় সহজেই যাওয়া যায়।",
+      "train_en": "Arrive at Kamalapur Railway Station, then 20-min rickshaw/CNG to Old Dhaka.",
+      "train_bn": "কমলাপুর রেলওয়ে স্টেশনে নেমে ২০ মিনিটের রিকশা বা সিএনজিতে পুরান ঢাকা।"
+    },
+    "cost_packages": [
+      {
+        "days": 1,
+        "budget_bdt": 700,
+        "standard_bdt": 1500,
+        "luxury_bdt": 3500,
+        "note_en": "Old Dhaka heritage & food walk (incl. rickshaw, entry fees, Haji Biriyani)",
+        "note_bn": "পুরান ঢাকা হেরিটেজ ও ফুড ওয়াক (রিকশা, টিকিট ও হাজীর বিরিয়ানিসহ)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Old Dhaka Royal Heritage & Culinary Walk",
+        "title_bn": "পুরান ঢাকা রাজকীয় ঐতিহ্য ও ফুড ট্যুর",
+        "plan_en": "Morning visit to Lalbagh Fort, lunch at Haji Biriyani (Nazirabazar), afternoon tour of Ahsan Manzil & Sadarghat riverfront, evening Armenian Church.",
+        "plan_bn": "সকালে লালবাগ কেল্লা ভ্রমণ, দুপুরে নাজিরাবাজারে হাজীর বিরিয়ানি, বিকেলে আহসান মঞ্জিল ও সদরঘাট এবং সন্ধ্যায় আর্মেনিয়ান চার্চ।"
+      }
+    ]
+  },
+  {
+    "slug": "kantajew-temple-ramsagar",
+    "name_en": "Kantajew Temple & Ramsagar National Park",
+    "name_bn": "কান্তজিউ মন্দির ও রামসাগর জাতীয় উদ্যান",
+    "district_en": "Dinajpur",
+    "district_bn": "দিনাজপুর",
+    "division_en": "Rangpur",
+    "division_bn": "রংপুর",
+    "category": "Terracotta Temple & History",
+    "lat": 25.7889,
+    "lon": 88.6653,
+    "image_file": "images/kantajew-temple.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1200&q=80",
+    "what_is_special_en": "An 18th-century Navaratna (nine-spired) Hindu temple covered top-to-bottom in over 15,000 intricate terracotta plaques depicting epics and Mughal life, alongside historic Ramsagar.",
+    "what_is_special_bn": "অষ্টাদশ শতাব্দীর নবরত্ন মন্দির, যার প্রতিটি ইঞ্চি ১৫,০০০-এর বেশি সূক্ষ্ম টেরাকোটা ফলকে সজ্জিত; সাথে রয়েছে ঐতিহাসিক রামসাগর দিঘি।",
+    "why_special_en": "Widely regarded as the finest terracotta architecture in Bengal, paired with Bangladesh's largest man-made ancient reservoir.",
+    "why_special_bn": "বাংলার শ্রেষ্ঠ টেরাকোটা স্থাপত্যশিল্প এবং দেশের বৃহত্তম প্রাচীন মানবসৃষ্ট দিঘি রামসাগর একই ভ্রমণে দেখা যায়।",
+    "history_en": "Commissioned by Maharaja Pran Nath in 1704 and completed by his son Raja Ramnath in 1752; Raja Ramnath also excavated Ramsagar tank in the 1750s to relieve local famine.",
+    "history_bn": "১৭০৪ সালে মহারাজা প্রাণনাথ মন্দিরটির নির্মাণ শুরু করেন এবং ১৭৫২ সালে তাঁর পুত্র রাজা রামনাথ এটি সম্পন্ন করেন; দুর্ভিক্ষ মোকাবিলায় তিনি রামসাগর দিঘি খনন করেন।",
+    "best_time_en": "October to March (Rash Mela festival in November is iconic)",
+    "best_time_bn": "অক্টোবর থেকে মার্চ (নভেম্বরে রাস মেলা অত্যন্ত আকর্ষণীয়)",
+    "routes": {
+      "bus_en": "Direct night buses (Hanif, Nabil, Shyamoli) from Dhaka (Gabtoli/Kallyanpur) to Dinajpur in 7-8 hours. Fare: 850 - 1,600 BDT.",
+      "bus_bn": "ঢাকা (গাবতলী/কল্যাণপুর) থেকে হানিফ, নাবিল ও শ্যামলী বাসে ৭-৮ ঘণ্টায় দিনাজপুর যাওয়া যায়। ভাড়া: ৮৫০ - ১,৬০০ টাকা।",
+      "train_en": "Ekota Express, Drutajan Express, or Panchagarh Express from Dhaka Kamalapur to Dinajpur Railway Station (~8 hours). Fare: 465 - 1,599 BDT.",
+      "train_bn": "ঢাকা কমলাপুর থেকে একতা, দ্রুতযান বা পঞ্চগড় এক্সপ্রেস ট্রেনে সরাসরি দিনাজপুর স্টেশনে নামা যায়।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 3400,
+        "standard_bdt": 6200,
+        "luxury_bdt": 12000,
+        "note_en": "Covers Kantajew Temple, Nayabad Mosque, Ramsagar & Dinajpur Rajbari",
+        "note_bn": "কান্তজিউ মন্দির, নয়াবাদ মসজিদ, রামসাগর ও দিনাজপুর রাজবাড়িসহ"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Kantajew Temple & Nayabad Mosque",
+        "title_bn": "কান্তজিউ মন্দির ও নয়াবাদ মসজিদ",
+        "plan_en": "Morning arrival in Dinajpur, auto to Kantajew Temple to admire terracotta panels, cross Dhepa River to historic Nayabad Mosque, afternoon Dinajpur Rajbari.",
+        "plan_bn": "সকালে দিনাজপুর পৌঁছে কান্তজিউ মন্দিরের টেরাকোটা শিল্প ও ঢেপা নদীর ওপারে নয়াবাদ মসজিদ দর্শন, বিকেলে দিনাজপুর রাজবাড়ি।"
+      },
+      {
+        "day": 2,
+        "title_en": "Ramsagar National Park & Kataribhog Feast",
+        "title_bn": "রামসাগর জাতীয় উদ্যান ও কাটারিভোগ ভোজ",
+        "plan_en": "Morning walk around Ramsagar reservoir & mini zoo, lunch with famous Dinajpur Kataribhog rice & Papad, evening return train.",
+        "plan_bn": "সকালে রামসাগর দিঘির চারপাশে ভ্রমণ, দুপুরে দিনাজপুরের বিখ্যাত কাটারিভোগ চালের ভাত ও পাঁপড় খেয়ে রাতের ট্রেনে ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "tetulia-panchagarh",
+    "name_en": "Tetulia & Kanchenjunga Viewpoint",
+    "name_bn": "তেঁতুলিয়া ও কাঞ্চনজঙ্ঘা ভিউপয়েন্ট",
+    "district_en": "Panchagarh",
+    "district_bn": "পঞ্চগড়",
+    "division_en": "Rangpur",
+    "division_bn": "রংপুর",
+    "category": "Himalayan View & Tea",
+    "lat": 26.4833,
+    "lon": 88.35,
+    "image_file": "images/tetulia-panchagarh.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200&q=80",
+    "what_is_special_en": "Bangladesh's northernmost tip at Banglabandha Zero Point, famous for clear autumn views of snow-capped Mount Kanchenjunga and flatland organic tea gardens.",
+    "what_is_special_bn": "বাংলাদেশের সর্বউত্তরের প্রান্ত বাংলাবান্ধা জিরো পয়েন্ট, যেখান থেকে শরৎকালে তুষারশুভ্র কাঞ্চনজঙ্ঘা পর্বত এবং সমতল ভূমির চা বাগান দেখা যায়।",
+    "why_special_en": "The only place in Bangladesh where you can see the world's third-highest Himalayan peak without leaving the country, alongside Mahananda River.",
+    "why_special_bn": "দেশের ভেতরে থেকেই বিশ্বের তৃতীয় সর্বোচ্চ পর্বতশৃঙ্গ কাঞ্চনজঙ্ঘা দেখার একমাত্র স্থান, সাথে রয়েছে সীমান্তবর্তী মহানন্দা নদী।",
+    "history_en": "Historically part of the ancient Pundravardhana and Koch Bihar kingdoms; Banglabandha Land Port connects Bangladesh with India, Nepal, and Bhutan.",
+    "history_bn": "প্রাচীন পুণ্ড্রবর্ধন ও কোচবিহার রাজ্যের অংশ ছিল এই অঞ্চল; বাংলাবান্ধা স্থলবন্দর বাংলাদেশকে ভারত, নেপাল ও ভুটানের সাথে যুক্ত করেছে।",
+    "best_time_en": "Mid-October to November (Best visibility for Kanchenjunga)",
+    "best_time_bn": "অক্টোবরের মাঝামাঝি থেকে নভেম্বর (কাঞ্চনজঙ্ঘা দেখার সেরা সময়)",
+    "routes": {
+      "bus_en": "Direct night buses (Hanif, Nabil, Shyamoli) from Dhaka to Tetulia/Panchagarh in 9-10 hours. Fare: 1,000 - 1,900 BDT.",
+      "bus_bn": "ঢাকা থেকে হানিফ, নাবিল ও শ্যামলী বাসে ৯-১০ ঘণ্টায় সরাসরি তেঁতুলিয়া যাওয়া যায়। ভাড়া: ১,০০০ - ১,৯০০ টাকা।",
+      "train_en": "Panchagarh Express, Ekota, or Drutajan Express from Dhaka Kamalapur to Bir Muktijoddha Sirajul Islam Railway Station (Panchagarh), then 45-min bus/auto to Tetulia.",
+      "train_bn": "ঢাকা কমলাপুর থেকে পঞ্চগড় এক্সপ্রেস, একতা বা দ্রুতযান ট্রেনে পঞ্চগড় নেমে ৪৫ মিনিটের বাসে তেঁতুলিয়া।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 3800,
+        "standard_bdt": 6800,
+        "luxury_bdt": 13000,
+        "note_en": "Per person (incl. train/bus, 1 night Tetulia hotel, auto reserve to Banglabandha)",
+        "note_bn": "জনপ্রতি (ট্রেন/বাস, ১ রাত তেঁতুলিয়া হোটেল ও বাংলাবান্ধা অটো রিজার্ভসহ)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Kanchenjunga Sunrise & Banglabandha Zero Point",
+        "title_bn": "কাঞ্চনজঙ্ঘা দর্শন ও বাংলাবান্ধা জিরো পয়েন্ট",
+        "plan_en": "Early morning Kanchenjunga view from Tetulia Dak Bungalow & Mahananda riverbank, visit Banglabandha Zero Point & Kazi & Kazi Tea Estate.",
+        "plan_bn": "খুব ভোরে তেঁতুলিয়া ডাকবাংলো ও মহানন্দা নদীর তীর থেকে কাঞ্চনজঙ্ঘা দর্শন, এরপর বাংলাবান্ধা জিরো পয়েন্ট ও সমতলের চা বাগান।"
+      },
+      {
+        "day": 2,
+        "title_en": "Rocks Museum & Bhitargarh Fort City",
+        "title_bn": "রকস মিউজিয়াম ও ভিতরগড় দুর্গনগরী",
+        "plan_en": "Visit Panchagarh Rocks Museum, ancient Bhitargarh archaeological fort city, and Maharaja Dighi before night train/bus back.",
+        "plan_bn": "পঞ্চগড় রকস মিউজিয়াম, প্রাচীন ভিতরগড় দুর্গনগরী ও মহারাজার দিঘি ঘুরে রাতের ট্রেন বা বাসে ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "nikli-haor-kishoreganj",
+    "name_en": "Nikli Haor & All-Weather Road",
+    "name_bn": "নিকলী হাওর ও অল-ওয়েদার সড়ক",
+    "district_en": "Kishoreganj",
+    "district_bn": "কিশোরগঞ্জ",
+    "division_en": "Dhaka",
+    "division_bn": "ঢাকা",
+    "category": "Wetland & Day Trip",
+    "lat": 24.3167,
+    "lon": 90.9333,
+    "image_file": "images/nikli-haor.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200&q=80",
+    "what_is_special_en": "The closest vast monsoon wetland escape from Dhaka, featuring endless water horizons, Chhatirchar submerged swamp forest, and the iconic Mithamain All-Weather Road.",
+    "what_is_special_bn": "ঢাকার সবচেয়ে কাছের বিশাল হাওর অঞ্চল, যেখানে দিগন্তবিস্তৃত জলরাশি, ছাতিরচর জলাবন এবং মিঠামইনের বিখ্যাত অল-ওয়েদার সড়ক রয়েছে।",
+    "why_special_en": "Ideal 1-day getaway from Dhaka/Gazipur combining wooden boat cruises, fresh haor fish meals, and scenic road drives through open water.",
+    "why_special_bn": "ঢাকা বা গাজীপুর থেকে মাত্র ১ দিনেই নৌভ্রমণ, তাজা হাওরের মাছের ভোজ এবং পানির বুক চিরে চলে যাওয়া সড়কে ভ্রমণের সেরা জায়গা।",
+    "history_en": "Part of the historic Bhati region ruled by Isa Khan (whose Jangalbari Fort lies nearby in Kishoreganj), transformed into a modern road-connected wetland after the 29.7 km Itna-Mithamain-Austagram highway opened in 2020.",
+    "history_bn": "বারো ভূঁইয়া প্রধান ঈসা খাঁর ভাটি অঞ্চলের অংশ এই হাওর; ২০২০ সালে ২৯.৭ কিমি ইটনা-মিঠামইন-অষ্টগ্রাম অল-ওয়েদার সড়ক উদ্বোধনের পর এটি দারুণ জনপ্রিয় হয়ে ওঠে।",
+    "best_time_en": "July to October (Full monsoon water)",
+    "best_time_bn": "জুলাই থেকে অক্টোবর (ভরা বর্ষায় হাওরের আসল সৌন্দর্য দেখা যায়)",
+    "routes": {
+      "bus_en": "Bus from Dhaka (Mohakhali/Sayedabad) to Kishoreganj/Katiadi (3 hours, 250-350 BDT), then CNG directly to Nikli Beribadh Ghat.",
+      "bus_bn": "ঢাকা (মহাখালী/সায়েদাবাদ) থেকে বাসে কিশোরগঞ্জ বা কটিয়াদী (৩ ঘণ্টা, ভাড়া ২৫০-৩৫০ টাকা), এরপর সিএনজিতে নিকলী বেড়িবাঁধ ঘাট।",
+      "train_en": "Egarosindhur Provati or Kishoreganj Express from Dhaka Kamalapur to Gachihata or Kishoreganj Station (~3 hours, 135-320 BDT), then 30-min CNG to Nikli.",
+      "train_bn": "ঢাকা কমলাপুর থেকে এগারোসিন্দুর প্রভাতী বা কিশোরগঞ্জ এক্সপ্রেসে গচিহাটা বা কিশোরগঞ্জ স্টেশনে নেমে ৩০ মিনিটের সিএনজিতে নিকলী ঘাট।"
+    },
+    "cost_packages": [
+      {
+        "days": 1,
+        "budget_bdt": 1400,
+        "standard_bdt": 2400,
+        "luxury_bdt": 4500,
+        "note_en": "Per person in group of 6 (incl. train/bus, full-day engine boat, fresh fish lunch)",
+        "note_bn": "৬ জনের গ্রুপে জনপ্রতি (ট্রেন/বাস, সারাদিনের ট্রলার রিজার্ভ ও হাওরের মাছের খাবারসহ)"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Nikli Boat Cruise, Chhatirchar & Mithamain Road",
+        "title_bn": "নিকলী নৌভ্রমণ, ছাতিরচর ও মিঠামইন সড়ক",
+        "plan_en": "Morning train to Gachihata, board engine boat at Nikli Ghat, visit Chhatirchar swamp trees, lunch at Mithamain, ride along the All-Weather Road, return by evening train.",
+        "plan_bn": "সকালে ট্রেনে গচিহাটা নেমে নিকলী ঘাট থেকে ট্রলারে ছাতিরচর ভ্রমণ, মিঠামইনে দুপুরের খাবার ও অল-ওয়েদার সড়ক ঘুরে সন্ধ্যার ট্রেনে ফেরা।"
+      }
+    ]
+  },
+  {
+    "slug": "lalon-shah-mazar-kushtia",
+    "name_en": "Lalon Shah Akhra & Shilaidaha Kuthibari",
+    "name_bn": "লালন শাহের আখড়া ও শিলাইদহ কুঠিবাড়ি",
+    "district_en": "Kushtia",
+    "district_bn": "কুষ্টিয়া",
+    "division_en": "Khulna",
+    "division_bn": "খুলনা",
+    "category": "Music, Literature & Culture",
+    "lat": 23.8961,
+    "lon": 89.1519,
+    "image_file": "images/kushtia-lalon-kuthibari.jpg",
+    "unsplash_query": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&q=80",
+    "what_is_special_en": "The cultural capital of Bangladesh, uniting the spiritual Baul shrine of Fakir Lalon Shah in Cheuriya with Rabindranath Tagore's riverside manor at Shilaidaha Kuthibari.",
+    "what_is_special_bn": "বাংলাদেশের সাংস্কৃতিক রাজধানী কুষ্টিয়ায় রয়েছে ছেঁউড়িয়ায় বাউল সম্রাট ফকির লালন শাহের আখড়া এবং পদ্মার তীরে বিশ্বকবি রবীন্দ্রনাথ ঠাকুরের শিলাইদহ কুঠিবাড়ি।",
+    "why_special_en": "Listen to live soulful Baul ektara music at Lalon Akhra, walk through the rooms where Tagore translated Gitanjali, and see the historic Hardinge Bridge.",
+    "why_special_bn": "লালন আখড়ায় একতারার সুরে বাউল গান শোনা, যে কুঠিবাড়িতে বসে রবীন্দ্রনাথ গীতাঞ্জলি অনুবাদ করেছিলেন তা দেখা এবং ঐতিহাসিক হার্ডিঞ্জ ব্রিজ দর্শন।",
+    "history_en": "Fakir Lalon Shah (1774–1890) founded his humanist Baul ashram in Cheuriya; nearby, Rabindranath Tagore managed his family estate at Shilaidaha (1891–1901), composing Sonar Tari and translating Gitanjali.",
+    "history_bn": "ফকির লালন শাহ (১৭৭৪-১৮৯০) ছেঁউড়িয়ায় তাঁর মানবতাবাদী বাউল আখড়া প্রতিষ্ঠা করেন; অন্যদিকে ১৮৯১-১৯০১ সালে রবীন্দ্রনাথ ঠাকুর শিলাইদহ কুঠিবাড়িতে অবস্থান করে 'সোনার তরী' ও 'গীতাঞ্জলি' রচনা করেন।",
+    "best_time_en": "October to March (Lalon Smaran Utsav in March & Dol Purnima are unforgettable)",
+    "best_time_bn": "অক্টোবর থেকে মার্চ (মার্চে লালন স্মরণোৎসব ও দোল পূর্ণিমা উৎসব অনন্য)",
+    "routes": {
+      "bus_en": "Direct buses via Padma Bridge or Jamuna Bridge from Dhaka (Gabtoli/Kallyanpur) to Kushtia in 4.5-5.5 hours (SB Super Deluxe, Hanif, Shyamoli). Fare: 600 - 1,100 BDT.",
+      "bus_bn": "ঢাকা (গাবতলী/কল্যাণপুর) থেকে এসবি সুপার ডিলাক্স, হানিফ ও শ্যামলী বাসে ৪.৫-৫.৫ ঘণ্টায় কুষ্টিয়া পৌঁছানো যায়। ভাড়া: ৬০০ - ১,১০০ টাকা।",
+      "train_en": "Sundarban Express, Chitra Express, or Benapole Express from Dhaka Kamalapur to Poradaha/Bheramara/Kushtia Court (~5 hours). Fare: 340 - 1,150 BDT.",
+      "train_bn": "ঢাকা কমলাপুর থেকে সুন্দরবন, চিত্রা বা বেনাপোল এক্সপ্রেস ট্রেনে পোড়াদহ, ভেড়ামারা বা কুষ্টিয়া কোর্ট স্টেশনে নামা যায়।"
+    },
+    "cost_packages": [
+      {
+        "days": 2,
+        "budget_bdt": 2800,
+        "standard_bdt": 5000,
+        "luxury_bdt": 9500,
+        "note_en": "Covers Lalon Akhra, Shilaidaha Kuthibari, Hardinge Bridge & Kushtia Kulfi",
+        "note_bn": "লালন আখড়া, শিলাইদহ কুঠিবাড়ি, হার্ডিঞ্জ ব্রিজ ও কুষ্টিয়ার বিখ্যাত কুলফি মালাইসহ"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title_en": "Shilaidaha Kuthibari & Lalon Shah Akhra",
+        "title_bn": "শিলাইদহ কুঠিবাড়ি ও লালন শাহের আখড়া",
+        "plan_en": "Morning visit to Rabindranath Tagore's Shilaidaha Kuthibari, afternoon at Lalon Shah Akhra in Cheuriya for live Baul songs, taste Kushtia Kulfi Malai.",
+        "plan_bn": "সকালে শিলাইদহ কুঠিবাড়ি দর্শন, বিকেলে ছেঁউড়িয়ায় লালন শাহের আখড়ায় বাউল গান শোনা এবং কুষ্টিয়ার বিখ্যাত কুলফি মালাই ও তিলের খাজা খাওয়া।"
+      },
+      {
+        "day": 2,
+        "title_en": "Hardinge Bridge, Lalon Shah Bridge & Return",
+        "title_bn": "হার্ডিঞ্জ ব্রিজ ও লালন শাহ সেতু দর্শন",
+        "plan_en": "Morning trip to Paksey to view the 1915 steel-truss Hardinge Bridge over the Padma River, visit Mir Mosharraf Hossain's residence, evening return.",
+        "plan_bn": "সকালে পাকশীতে পদ্মা নদীর ওপর ১৯১৫ সালে নির্মিত ঐতিহাসিক হার্ডিঞ্জ ব্রিজ ও মীর মশাররফ হোসেনের বাস্তুভিটা ঘুরে সন্ধ্যায় ফেরা।"
+      }
+    ]
+  }
+]

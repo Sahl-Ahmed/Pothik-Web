@@ -1,0 +1,5122 @@
+{
+  "Dhaka": {
+    "district_id": 1,
+    "name_en": "Dhaka",
+    "name_bn": "ঢাকা",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 396.1,
+        "est_drive_hours": 8.8
+      },
+      "sundarbans": {
+        "road_km": 279.8,
+        "est_drive_hours": 6.2
+      },
+      "sajek-valley": {
+        "road_km": 252.8,
+        "est_drive_hours": 5.6
+      },
+      "saint-martins-island": {
+        "road_km": 518.3,
+        "est_drive_hours": 11.5
+      },
+      "srimangal": {
+        "road_km": 185.2,
+        "est_drive_hours": 4.1
+      },
+      "tanguar-haor": {
+        "road_km": 209.4,
+        "est_drive_hours": 4.7
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 283.4,
+        "est_drive_hours": 6.3
+      },
+      "bandarban": {
+        "road_km": 329.9,
+        "est_drive_hours": 7.3
+      },
+      "rangamati-kaptai": {
+        "road_km": 283.7,
+        "est_drive_hours": 6.3
+      },
+      "kuakata": {
+        "road_km": 286.4,
+        "est_drive_hours": 6.4
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 254.6,
+        "est_drive_hours": 5.7
+      },
+      "sixty-dome-mosque": {
+        "road_km": 183.9,
+        "est_drive_hours": 4.1
+      },
+      "sonargaon-panam-city": {
+        "road_km": 33.9,
+        "est_drive_hours": 0.8
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 13.4,
+        "est_drive_hours": 0.3
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 360.9,
+        "est_drive_hours": 8.0
+      },
+      "tetulia-panchagarh": {
+        "road_km": 464.0,
+        "est_drive_hours": 10.3
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 98.9,
+        "est_drive_hours": 2.2
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 164.5,
+        "est_drive_hours": 3.7
+      }
+    }
+  },
+  "Faridpur": {
+    "district_id": 2,
+    "name_en": "Faridpur",
+    "name_bn": "ফরিদপুর",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 417.7,
+        "est_drive_hours": 9.3
+      },
+      "sundarbans": {
+        "road_km": 229.6,
+        "est_drive_hours": 5.1
+      },
+      "sajek-valley": {
+        "road_km": 321.5,
+        "est_drive_hours": 7.1
+      },
+      "saint-martins-island": {
+        "road_km": 535.5,
+        "est_drive_hours": 11.9
+      },
+      "srimangal": {
+        "road_km": 264.8,
+        "est_drive_hours": 5.9
+      },
+      "tanguar-haor": {
+        "road_km": 271.8,
+        "est_drive_hours": 6.0
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 358.5,
+        "est_drive_hours": 8.0
+      },
+      "bandarban": {
+        "road_km": 370.6,
+        "est_drive_hours": 8.2
+      },
+      "rangamati-kaptai": {
+        "road_km": 334.5,
+        "est_drive_hours": 7.4
+      },
+      "kuakata": {
+        "road_km": 257.3,
+        "est_drive_hours": 5.7
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 231.7,
+        "est_drive_hours": 5.1
+      },
+      "sixty-dome-mosque": {
+        "road_km": 133.4,
+        "est_drive_hours": 3.0
+      },
+      "sonargaon-panam-city": {
+        "road_km": 98.7,
+        "est_drive_hours": 2.2
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 72.8,
+        "est_drive_hours": 1.6
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 345.9,
+        "est_drive_hours": 7.7
+      },
+      "tetulia-panchagarh": {
+        "road_km": 452.4,
+        "est_drive_hours": 10.1
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 174.1,
+        "est_drive_hours": 3.9
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 99.0,
+        "est_drive_hours": 2.2
+      }
+    }
+  },
+  "Gazipur": {
+    "district_id": 3,
+    "name_en": "Gazipur",
+    "name_bn": "গাজীপুর",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 418.8,
+        "est_drive_hours": 9.3
+      },
+      "sundarbans": {
+        "road_km": 305.6,
+        "est_drive_hours": 6.8
+      },
+      "sajek-valley": {
+        "road_km": 258.9,
+        "est_drive_hours": 5.8
+      },
+      "saint-martins-island": {
+        "road_km": 541.4,
+        "est_drive_hours": 12.0
+      },
+      "srimangal": {
+        "road_km": 174.7,
+        "est_drive_hours": 3.9
+      },
+      "tanguar-haor": {
+        "road_km": 183.9,
+        "est_drive_hours": 4.1
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 264.0,
+        "est_drive_hours": 5.9
+      },
+      "bandarban": {
+        "road_km": 348.1,
+        "est_drive_hours": 7.7
+      },
+      "rangamati-kaptai": {
+        "road_km": 298.9,
+        "est_drive_hours": 6.6
+      },
+      "kuakata": {
+        "road_km": 313.7,
+        "est_drive_hours": 7.0
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 238.1,
+        "est_drive_hours": 5.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 209.1,
+        "est_drive_hours": 4.6
+      },
+      "sonargaon-panam-city": {
+        "road_km": 55.7,
+        "est_drive_hours": 1.2
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 40.6,
+        "est_drive_hours": 0.9
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 341.1,
+        "est_drive_hours": 7.6
+      },
+      "tetulia-panchagarh": {
+        "road_km": 442.9,
+        "est_drive_hours": 9.8
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 79.6,
+        "est_drive_hours": 1.8
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 166.5,
+        "est_drive_hours": 3.7
+      }
+    }
+  },
+  "Gopalganj": {
+    "district_id": 4,
+    "name_en": "Gopalganj",
+    "name_bn": "গোপালগঞ্জ",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 360.8,
+        "est_drive_hours": 8.0
+      },
+      "sundarbans": {
+        "road_km": 145.5,
+        "est_drive_hours": 3.2
+      },
+      "sajek-valley": {
+        "road_km": 327.2,
+        "est_drive_hours": 7.3
+      },
+      "saint-martins-island": {
+        "road_km": 472.6,
+        "est_drive_hours": 10.5
+      },
+      "srimangal": {
+        "road_km": 309.6,
+        "est_drive_hours": 6.9
+      },
+      "tanguar-haor": {
+        "road_km": 346.0,
+        "est_drive_hours": 7.7
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 418.8,
+        "est_drive_hours": 9.3
+      },
+      "bandarban": {
+        "road_km": 334.7,
+        "est_drive_hours": 7.4
+      },
+      "rangamati-kaptai": {
+        "road_km": 312.6,
+        "est_drive_hours": 6.9
+      },
+      "kuakata": {
+        "road_km": 173.4,
+        "est_drive_hours": 3.9
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 308.8,
+        "est_drive_hours": 6.9
+      },
+      "sixty-dome-mosque": {
+        "road_km": 48.4,
+        "est_drive_hours": 1.1
+      },
+      "sonargaon-panam-city": {
+        "road_km": 135.8,
+        "est_drive_hours": 3.0
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 125.3,
+        "est_drive_hours": 2.8
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 423.8,
+        "est_drive_hours": 9.4
+      },
+      "tetulia-panchagarh": {
+        "road_km": 530.6,
+        "est_drive_hours": 11.8
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 235.9,
+        "est_drive_hours": 5.2
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 154.4,
+        "est_drive_hours": 3.4
+      }
+    }
+  },
+  "Kishoreganj": {
+    "district_id": 5,
+    "name_en": "Kishoreganj",
+    "name_bn": "কিশোরগঞ্জ",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 457.1,
+        "est_drive_hours": 10.2
+      },
+      "sundarbans": {
+        "road_km": 381.7,
+        "est_drive_hours": 8.5
+      },
+      "sajek-valley": {
+        "road_km": 248.7,
+        "est_drive_hours": 5.5
+      },
+      "saint-martins-island": {
+        "road_km": 580.2,
+        "est_drive_hours": 12.9
+      },
+      "srimangal": {
+        "road_km": 125.1,
+        "est_drive_hours": 2.8
+      },
+      "tanguar-haor": {
+        "road_km": 107.8,
+        "est_drive_hours": 2.4
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 190.2,
+        "est_drive_hours": 4.2
+      },
+      "bandarban": {
+        "road_km": 371.5,
+        "est_drive_hours": 8.3
+      },
+      "rangamati-kaptai": {
+        "road_km": 313.8,
+        "est_drive_hours": 7.0
+      },
+      "kuakata": {
+        "road_km": 383.9,
+        "est_drive_hours": 8.5
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 247.1,
+        "est_drive_hours": 5.5
+      },
+      "sixty-dome-mosque": {
+        "road_km": 285.9,
+        "est_drive_hours": 6.4
+      },
+      "sonargaon-panam-city": {
+        "road_km": 116.3,
+        "est_drive_hours": 2.6
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 115.0,
+        "est_drive_hours": 2.6
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 332.6,
+        "est_drive_hours": 7.4
+      },
+      "tetulia-panchagarh": {
+        "road_km": 425.9,
+        "est_drive_hours": 9.5
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 27.3,
+        "est_drive_hours": 0.6
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 225.0,
+        "est_drive_hours": 5.0
+      }
+    }
+  },
+  "Madaripur": {
+    "district_id": 6,
+    "name_en": "Madaripur",
+    "name_bn": "মাদারীপুর",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 340.7,
+        "est_drive_hours": 7.6
+      },
+      "sundarbans": {
+        "road_km": 184.5,
+        "est_drive_hours": 4.1
+      },
+      "sajek-valley": {
+        "road_km": 276.8,
+        "est_drive_hours": 6.2
+      },
+      "saint-martins-island": {
+        "road_km": 458.0,
+        "est_drive_hours": 10.2
+      },
+      "srimangal": {
+        "road_km": 258.2,
+        "est_drive_hours": 5.7
+      },
+      "tanguar-haor": {
+        "road_km": 305.4,
+        "est_drive_hours": 6.8
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 370.5,
+        "est_drive_hours": 8.2
+      },
+      "bandarban": {
+        "road_km": 300.0,
+        "est_drive_hours": 6.7
+      },
+      "rangamati-kaptai": {
+        "road_km": 270.7,
+        "est_drive_hours": 6.0
+      },
+      "kuakata": {
+        "road_km": 192.0,
+        "est_drive_hours": 4.3
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 308.9,
+        "est_drive_hours": 6.9
+      },
+      "sixty-dome-mosque": {
+        "road_km": 91.1,
+        "est_drive_hours": 2.0
+      },
+      "sonargaon-panam-city": {
+        "road_km": 86.7,
+        "est_drive_hours": 1.9
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 83.1,
+        "est_drive_hours": 1.8
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 422.6,
+        "est_drive_hours": 9.4
+      },
+      "tetulia-panchagarh": {
+        "road_km": 528.8,
+        "est_drive_hours": 11.8
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 190.5,
+        "est_drive_hours": 4.2
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 170.9,
+        "est_drive_hours": 3.8
+      }
+    }
+  },
+  "Manikganj": {
+    "district_id": 7,
+    "name_en": "Manikganj",
+    "name_bn": "মানিকগঞ্জ",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 432.4,
+        "est_drive_hours": 9.6
+      },
+      "sundarbans": {
+        "road_km": 269.3,
+        "est_drive_hours": 6.0
+      },
+      "sajek-valley": {
+        "road_km": 306.8,
+        "est_drive_hours": 6.8
+      },
+      "saint-martins-island": {
+        "road_km": 552.8,
+        "est_drive_hours": 12.3
+      },
+      "srimangal": {
+        "road_km": 233.4,
+        "est_drive_hours": 5.2
+      },
+      "tanguar-haor": {
+        "road_km": 230.5,
+        "est_drive_hours": 5.1
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 320.3,
+        "est_drive_hours": 7.1
+      },
+      "bandarban": {
+        "road_km": 375.0,
+        "est_drive_hours": 8.3
+      },
+      "rangamati-kaptai": {
+        "road_km": 332.8,
+        "est_drive_hours": 7.4
+      },
+      "kuakata": {
+        "road_km": 291.5,
+        "est_drive_hours": 6.5
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 212.8,
+        "est_drive_hours": 4.7
+      },
+      "sixty-dome-mosque": {
+        "road_km": 172.3,
+        "est_drive_hours": 3.8
+      },
+      "sonargaon-panam-city": {
+        "road_km": 83.9,
+        "est_drive_hours": 1.9
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 54.4,
+        "est_drive_hours": 1.2
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 324.0,
+        "est_drive_hours": 7.2
+      },
+      "tetulia-panchagarh": {
+        "road_km": 429.4,
+        "est_drive_hours": 9.5
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 137.4,
+        "est_drive_hours": 3.1
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 110.5,
+        "est_drive_hours": 2.5
+      }
+    }
+  },
+  "Munshiganj": {
+    "district_id": 8,
+    "name_en": "Munshiganj",
+    "name_bn": "মুন্সীগঞ্জ",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 355.6,
+        "est_drive_hours": 7.9
+      },
+      "sundarbans": {
+        "road_km": 253.3,
+        "est_drive_hours": 5.6
+      },
+      "sajek-valley": {
+        "road_km": 231.3,
+        "est_drive_hours": 5.1
+      },
+      "saint-martins-island": {
+        "road_km": 477.5,
+        "est_drive_hours": 10.6
+      },
+      "srimangal": {
+        "road_km": 190.2,
+        "est_drive_hours": 4.2
+      },
+      "tanguar-haor": {
+        "road_km": 239.7,
+        "est_drive_hours": 5.3
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 300.7,
+        "est_drive_hours": 6.7
+      },
+      "bandarban": {
+        "road_km": 292.8,
+        "est_drive_hours": 6.5
+      },
+      "rangamati-kaptai": {
+        "road_km": 250.2,
+        "est_drive_hours": 5.6
+      },
+      "kuakata": {
+        "road_km": 251.5,
+        "est_drive_hours": 5.6
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 292.5,
+        "est_drive_hours": 6.5
+      },
+      "sixty-dome-mosque": {
+        "road_km": 161.0,
+        "est_drive_hours": 3.6
+      },
+      "sonargaon-panam-city": {
+        "road_km": 17.0,
+        "est_drive_hours": 0.4
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 31.3,
+        "est_drive_hours": 0.7
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 400.6,
+        "est_drive_hours": 8.9
+      },
+      "tetulia-panchagarh": {
+        "road_km": 504.3,
+        "est_drive_hours": 11.2
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 122.1,
+        "est_drive_hours": 2.7
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 186.6,
+        "est_drive_hours": 4.1
+      }
+    }
+  },
+  "Narayanganj": {
+    "district_id": 9,
+    "name_en": "Narayanganj",
+    "name_bn": "নারায়ণগঞ্জ",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 367.6,
+        "est_drive_hours": 8.2
+      },
+      "sundarbans": {
+        "road_km": 261.3,
+        "est_drive_hours": 5.8
+      },
+      "sajek-valley": {
+        "road_km": 236.6,
+        "est_drive_hours": 5.3
+      },
+      "saint-martins-island": {
+        "road_km": 489.6,
+        "est_drive_hours": 10.9
+      },
+      "srimangal": {
+        "road_km": 187.1,
+        "est_drive_hours": 4.2
+      },
+      "tanguar-haor": {
+        "road_km": 229.9,
+        "est_drive_hours": 5.1
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 294.5,
+        "est_drive_hours": 6.5
+      },
+      "bandarban": {
+        "road_km": 303.5,
+        "est_drive_hours": 6.7
+      },
+      "rangamati-kaptai": {
+        "road_km": 259.5,
+        "est_drive_hours": 5.8
+      },
+      "kuakata": {
+        "road_km": 262.1,
+        "est_drive_hours": 5.8
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 281.3,
+        "est_drive_hours": 6.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 167.6,
+        "est_drive_hours": 3.7
+      },
+      "sonargaon-panam-city": {
+        "road_km": 13.2,
+        "est_drive_hours": 0.3
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 19.9,
+        "est_drive_hours": 0.4
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 388.9,
+        "est_drive_hours": 8.6
+      },
+      "tetulia-panchagarh": {
+        "road_km": 492.4,
+        "est_drive_hours": 10.9
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 113.6,
+        "est_drive_hours": 2.5
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 179.8,
+        "est_drive_hours": 4.0
+      }
+    }
+  },
+  "Narsingdi": {
+    "district_id": 10,
+    "name_en": "Narsingdi",
+    "name_bn": "নরসিংদী",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 392.8,
+        "est_drive_hours": 8.7
+      },
+      "sundarbans": {
+        "road_km": 313.4,
+        "est_drive_hours": 7.0
+      },
+      "sajek-valley": {
+        "road_km": 220.2,
+        "est_drive_hours": 4.9
+      },
+      "saint-martins-island": {
+        "road_km": 515.9,
+        "est_drive_hours": 11.5
+      },
+      "srimangal": {
+        "road_km": 142.1,
+        "est_drive_hours": 3.2
+      },
+      "tanguar-haor": {
+        "road_km": 179.7,
+        "est_drive_hours": 4.0
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 243.2,
+        "est_drive_hours": 5.4
+      },
+      "bandarban": {
+        "road_km": 316.0,
+        "est_drive_hours": 7.0
+      },
+      "rangamati-kaptai": {
+        "road_km": 264.1,
+        "est_drive_hours": 5.9
+      },
+      "kuakata": {
+        "road_km": 311.2,
+        "est_drive_hours": 6.9
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 274.2,
+        "est_drive_hours": 6.1
+      },
+      "sixty-dome-mosque": {
+        "road_km": 219.6,
+        "est_drive_hours": 4.9
+      },
+      "sonargaon-panam-city": {
+        "road_km": 43.7,
+        "est_drive_hours": 1.0
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 52.3,
+        "est_drive_hours": 1.2
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 374.1,
+        "est_drive_hours": 8.3
+      },
+      "tetulia-panchagarh": {
+        "road_km": 473.9,
+        "est_drive_hours": 10.5
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 61.6,
+        "est_drive_hours": 1.4
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 203.5,
+        "est_drive_hours": 4.5
+      }
+    }
+  },
+  "Rajbari": {
+    "district_id": 11,
+    "name_en": "Rajbari",
+    "name_bn": "রাজবাড়ী",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 451.0,
+        "est_drive_hours": 10.0
+      },
+      "sundarbans": {
+        "road_km": 247.7,
+        "est_drive_hours": 5.5
+      },
+      "sajek-valley": {
+        "road_km": 349.7,
+        "est_drive_hours": 7.8
+      },
+      "saint-martins-island": {
+        "road_km": 568.4,
+        "est_drive_hours": 12.6
+      },
+      "srimangal": {
+        "road_km": 282.1,
+        "est_drive_hours": 6.3
+      },
+      "tanguar-haor": {
+        "road_km": 271.7,
+        "est_drive_hours": 6.0
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 366.8,
+        "est_drive_hours": 8.2
+      },
+      "bandarban": {
+        "road_km": 403.9,
+        "est_drive_hours": 9.0
+      },
+      "rangamati-kaptai": {
+        "road_km": 366.9,
+        "est_drive_hours": 8.2
+      },
+      "kuakata": {
+        "road_km": 283.1,
+        "est_drive_hours": 6.3
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 200.9,
+        "est_drive_hours": 4.5
+      },
+      "sixty-dome-mosque": {
+        "road_km": 154.7,
+        "est_drive_hours": 3.4
+      },
+      "sonargaon-panam-city": {
+        "road_km": 125.4,
+        "est_drive_hours": 2.8
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 97.0,
+        "est_drive_hours": 2.2
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 315.6,
+        "est_drive_hours": 7.0
+      },
+      "tetulia-panchagarh": {
+        "road_km": 422.3,
+        "est_drive_hours": 9.4
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 185.5,
+        "est_drive_hours": 4.1
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 67.1,
+        "est_drive_hours": 1.5
+      }
+    }
+  },
+  "Shariatpur": {
+    "district_id": 12,
+    "name_en": "Shariatpur",
+    "name_bn": "শরীয়তপুর",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 328.0,
+        "est_drive_hours": 7.3
+      },
+      "sundarbans": {
+        "road_km": 210.7,
+        "est_drive_hours": 4.7
+      },
+      "sajek-valley": {
+        "road_km": 243.8,
+        "est_drive_hours": 5.4
+      },
+      "saint-martins-island": {
+        "road_km": 448.0,
+        "est_drive_hours": 10.0
+      },
+      "srimangal": {
+        "road_km": 226.7,
+        "est_drive_hours": 5.0
+      },
+      "tanguar-haor": {
+        "road_km": 284.2,
+        "est_drive_hours": 6.3
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 342.0,
+        "est_drive_hours": 7.6
+      },
+      "bandarban": {
+        "road_km": 277.6,
+        "est_drive_hours": 6.2
+      },
+      "rangamati-kaptai": {
+        "road_km": 243.5,
+        "est_drive_hours": 5.4
+      },
+      "kuakata": {
+        "road_km": 207.2,
+        "est_drive_hours": 4.6
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 317.3,
+        "est_drive_hours": 7.1
+      },
+      "sixty-dome-mosque": {
+        "road_km": 121.6,
+        "est_drive_hours": 2.7
+      },
+      "sonargaon-panam-city": {
+        "road_km": 61.1,
+        "est_drive_hours": 1.4
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 68.1,
+        "est_drive_hours": 1.5
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 428.8,
+        "est_drive_hours": 9.5
+      },
+      "tetulia-panchagarh": {
+        "road_km": 534.1,
+        "est_drive_hours": 11.9
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 166.1,
+        "est_drive_hours": 3.7
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 191.5,
+        "est_drive_hours": 4.3
+      }
+    }
+  },
+  "Tangail": {
+    "district_id": 13,
+    "name_en": "Tangail",
+    "name_bn": "টাঙ্গাইল",
+    "division": "Dhaka",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 483.8,
+        "est_drive_hours": 10.8
+      },
+      "sundarbans": {
+        "road_km": 321.6,
+        "est_drive_hours": 7.1
+      },
+      "sajek-valley": {
+        "road_km": 333.3,
+        "est_drive_hours": 7.4
+      },
+      "saint-martins-island": {
+        "road_km": 605.2,
+        "est_drive_hours": 13.4
+      },
+      "srimangal": {
+        "road_km": 235.3,
+        "est_drive_hours": 5.2
+      },
+      "tanguar-haor": {
+        "road_km": 197.3,
+        "est_drive_hours": 4.4
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 301.1,
+        "est_drive_hours": 6.7
+      },
+      "bandarban": {
+        "road_km": 419.8,
+        "est_drive_hours": 9.3
+      },
+      "rangamati-kaptai": {
+        "road_km": 372.8,
+        "est_drive_hours": 8.3
+      },
+      "kuakata": {
+        "road_km": 347.5,
+        "est_drive_hours": 7.7
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 164.6,
+        "est_drive_hours": 3.7
+      },
+      "sixty-dome-mosque": {
+        "road_km": 225.6,
+        "est_drive_hours": 5.0
+      },
+      "sonargaon-panam-city": {
+        "road_km": 123.8,
+        "est_drive_hours": 2.8
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 97.5,
+        "est_drive_hours": 2.2
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 271.9,
+        "est_drive_hours": 6.0
+      },
+      "tetulia-panchagarh": {
+        "road_km": 376.2,
+        "est_drive_hours": 8.4
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 132.2,
+        "est_drive_hours": 2.9
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 111.5,
+        "est_drive_hours": 2.5
+      }
+    }
+  },
+  "Bandarban": {
+    "district_id": 14,
+    "name_en": "Bandarban",
+    "name_bn": "বান্দরবান",
+    "division": "Chattogram",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 114.1,
+        "est_drive_hours": 2.5
+      },
+      "sundarbans": {
+        "road_km": 355.4,
+        "est_drive_hours": 7.9
+      },
+      "sajek-valley": {
+        "road_km": 169.2,
+        "est_drive_hours": 3.8
+      },
+      "saint-martins-island": {
+        "road_km": 223.6,
+        "est_drive_hours": 5.0
+      },
+      "srimangal": {
+        "road_km": 307.2,
+        "est_drive_hours": 6.8
+      },
+      "tanguar-haor": {
+        "road_km": 446.2,
+        "est_drive_hours": 9.9
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 423.3,
+        "est_drive_hours": 9.4
+      },
+      "bandarban": {
+        "road_km": 0.0,
+        "est_drive_hours": 0.0
+      },
+      "rangamati-kaptai": {
+        "road_km": 65.4,
+        "est_drive_hours": 1.5
+      },
+      "kuakata": {
+        "road_km": 282.5,
+        "est_drive_hours": 6.3
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 584.4,
+        "est_drive_hours": 13.0
+      },
+      "sixty-dome-mosque": {
+        "road_km": 332.9,
+        "est_drive_hours": 7.4
+      },
+      "sonargaon-panam-city": {
+        "road_km": 296.0,
+        "est_drive_hours": 6.6
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 323.4,
+        "est_drive_hours": 7.2
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 689.2,
+        "est_drive_hours": 15.3
+      },
+      "tetulia-panchagarh": {
+        "road_km": 789.9,
+        "est_drive_hours": 17.6
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 345.5,
+        "est_drive_hours": 7.7
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 468.9,
+        "est_drive_hours": 10.4
+      }
+    }
+  },
+  "Brahmanbaria": {
+    "district_id": 15,
+    "name_en": "Brahmanbaria",
+    "name_bn": "ব্রাহ্মণবাড়িয়া",
+    "division": "Chattogram",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 377.3,
+        "est_drive_hours": 8.4
+      },
+      "sundarbans": {
+        "road_km": 344.9,
+        "est_drive_hours": 7.7
+      },
+      "sajek-valley": {
+        "road_km": 174.5,
+        "est_drive_hours": 3.9
+      },
+      "saint-martins-island": {
+        "road_km": 500.1,
+        "est_drive_hours": 11.1
+      },
+      "srimangal": {
+        "road_km": 94.4,
+        "est_drive_hours": 2.1
+      },
+      "tanguar-haor": {
+        "road_km": 170.0,
+        "est_drive_hours": 3.8
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 207.9,
+        "est_drive_hours": 4.6
+      },
+      "bandarban": {
+        "road_km": 289.6,
+        "est_drive_hours": 6.4
+      },
+      "rangamati-kaptai": {
+        "road_km": 232.1,
+        "est_drive_hours": 5.2
+      },
+      "kuakata": {
+        "road_km": 331.4,
+        "est_drive_hours": 7.4
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 316.0,
+        "est_drive_hours": 7.0
+      },
+      "sixty-dome-mosque": {
+        "road_km": 255.7,
+        "est_drive_hours": 5.7
+      },
+      "sonargaon-panam-city": {
+        "road_km": 80.3,
+        "est_drive_hours": 1.8
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 100.1,
+        "est_drive_hours": 2.2
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 409.6,
+        "est_drive_hours": 9.1
+      },
+      "tetulia-panchagarh": {
+        "road_km": 505.7,
+        "est_drive_hours": 11.2
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 56.2,
+        "est_drive_hours": 1.2
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 255.1,
+        "est_drive_hours": 5.7
+      }
+    }
+  },
+  "Chandpur": {
+    "district_id": 16,
+    "name_en": "Chandpur",
+    "name_bn": "চাঁদপুর",
+    "division": "Chattogram",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 308.7,
+        "est_drive_hours": 6.9
+      },
+      "sundarbans": {
+        "road_km": 228.7,
+        "est_drive_hours": 5.1
+      },
+      "sajek-valley": {
+        "road_km": 213.1,
+        "est_drive_hours": 4.7
+      },
+      "saint-martins-island": {
+        "road_km": 430.3,
+        "est_drive_hours": 9.6
+      },
+      "srimangal": {
+        "road_km": 205.8,
+        "est_drive_hours": 4.6
+      },
+      "tanguar-haor": {
+        "road_km": 278.0,
+        "est_drive_hours": 6.2
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 325.6,
+        "est_drive_hours": 7.2
+      },
+      "bandarban": {
+        "road_km": 251.2,
+        "est_drive_hours": 5.6
+      },
+      "rangamati-kaptai": {
+        "road_km": 214.1,
+        "est_drive_hours": 4.8
+      },
+      "kuakata": {
+        "road_km": 214.4,
+        "est_drive_hours": 4.8
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 337.5,
+        "est_drive_hours": 7.5
+      },
+      "sixty-dome-mosque": {
+        "road_km": 145.5,
+        "est_drive_hours": 3.2
+      },
+      "sonargaon-panam-city": {
+        "road_km": 59.2,
+        "est_drive_hours": 1.3
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 78.4,
+        "est_drive_hours": 1.7
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 447.0,
+        "est_drive_hours": 9.9
+      },
+      "tetulia-panchagarh": {
+        "road_km": 551.2,
+        "est_drive_hours": 12.2
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 157.9,
+        "est_drive_hours": 3.5
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 219.5,
+        "est_drive_hours": 4.9
+      }
+    }
+  },
+  "Chattogram": {
+    "district_id": 17,
+    "name_en": "Chattogram",
+    "name_bn": "চট্টগ্রাম",
+    "division": "Chattogram",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 134.6,
+        "est_drive_hours": 3.0
+      },
+      "sundarbans": {
+        "road_km": 300.8,
+        "est_drive_hours": 6.7
+      },
+      "sajek-valley": {
+        "road_km": 160.5,
+        "est_drive_hours": 3.6
+      },
+      "saint-martins-island": {
+        "road_km": 256.4,
+        "est_drive_hours": 5.7
+      },
+      "srimangal": {
+        "road_km": 277.6,
+        "est_drive_hours": 6.2
+      },
+      "tanguar-haor": {
+        "road_km": 408.2,
+        "est_drive_hours": 9.1
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 400.6,
+        "est_drive_hours": 8.9
+      },
+      "bandarban": {
+        "road_km": 61.8,
+        "est_drive_hours": 1.4
+      },
+      "rangamati-kaptai": {
+        "road_km": 67.0,
+        "est_drive_hours": 1.5
+      },
+      "kuakata": {
+        "road_km": 232.8,
+        "est_drive_hours": 5.2
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 527.8,
+        "est_drive_hours": 11.7
+      },
+      "sixty-dome-mosque": {
+        "road_km": 272.2,
+        "est_drive_hours": 6.0
+      },
+      "sonargaon-panam-city": {
+        "road_km": 240.1,
+        "est_drive_hours": 5.3
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 266.4,
+        "est_drive_hours": 5.9
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 634.6,
+        "est_drive_hours": 14.1
+      },
+      "tetulia-panchagarh": {
+        "road_km": 736.7,
+        "est_drive_hours": 16.4
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 300.2,
+        "est_drive_hours": 6.7
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 408.2,
+        "est_drive_hours": 9.1
+      }
+    }
+  },
+  "Cumilla": {
+    "district_id": 18,
+    "name_en": "Cumilla",
+    "name_bn": "কুমিল্লা",
+    "division": "Chattogram",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 307.5,
+        "est_drive_hours": 6.8
+      },
+      "sundarbans": {
+        "road_km": 298.3,
+        "est_drive_hours": 6.6
+      },
+      "sajek-valley": {
+        "road_km": 145.8,
+        "est_drive_hours": 3.2
+      },
+      "saint-martins-island": {
+        "road_km": 430.5,
+        "est_drive_hours": 9.6
+      },
+      "srimangal": {
+        "road_km": 140.0,
+        "est_drive_hours": 3.1
+      },
+      "tanguar-haor": {
+        "road_km": 241.0,
+        "est_drive_hours": 5.4
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 265.5,
+        "est_drive_hours": 5.9
+      },
+      "bandarban": {
+        "road_km": 225.7,
+        "est_drive_hours": 5.0
+      },
+      "rangamati-kaptai": {
+        "road_km": 174.0,
+        "est_drive_hours": 3.9
+      },
+      "kuakata": {
+        "road_km": 272.6,
+        "est_drive_hours": 6.1
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 363.0,
+        "est_drive_hours": 8.1
+      },
+      "sixty-dome-mosque": {
+        "road_km": 219.2,
+        "est_drive_hours": 4.9
+      },
+      "sonargaon-panam-city": {
+        "road_km": 80.3,
+        "est_drive_hours": 1.8
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 109.7,
+        "est_drive_hours": 2.4
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 464.5,
+        "est_drive_hours": 10.3
+      },
+      "tetulia-panchagarh": {
+        "road_km": 564.3,
+        "est_drive_hours": 12.5
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 126.0,
+        "est_drive_hours": 2.8
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 271.6,
+        "est_drive_hours": 6.0
+      }
+    }
+  },
+  "Cox's Bazar": {
+    "district_id": 19,
+    "name_en": "Cox's Bazar",
+    "name_bn": "কক্সবাজার",
+    "division": "Chattogram",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 4.7,
+        "est_drive_hours": 0.1
+      },
+      "sundarbans": {
+        "road_km": 338.0,
+        "est_drive_hours": 7.5
+      },
+      "sajek-valley": {
+        "road_km": 280.8,
+        "est_drive_hours": 6.2
+      },
+      "saint-martins-island": {
+        "road_km": 121.4,
+        "est_drive_hours": 2.7
+      },
+      "srimangal": {
+        "road_km": 411.4,
+        "est_drive_hours": 9.1
+      },
+      "tanguar-haor": {
+        "road_km": 543.7,
+        "est_drive_hours": 12.1
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 531.8,
+        "est_drive_hours": 11.8
+      },
+      "bandarban": {
+        "road_km": 112.9,
+        "est_drive_hours": 2.5
+      },
+      "rangamati-kaptai": {
+        "road_km": 176.0,
+        "est_drive_hours": 3.9
+      },
+      "kuakata": {
+        "road_km": 256.0,
+        "est_drive_hours": 5.7
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 648.0,
+        "est_drive_hours": 14.4
+      },
+      "sixty-dome-mosque": {
+        "road_km": 347.4,
+        "est_drive_hours": 7.7
+      },
+      "sonargaon-panam-city": {
+        "road_km": 365.8,
+        "est_drive_hours": 8.1
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 389.3,
+        "est_drive_hours": 8.7
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 758.3,
+        "est_drive_hours": 16.9
+      },
+      "tetulia-panchagarh": {
+        "road_km": 862.4,
+        "est_drive_hours": 19.2
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 434.6,
+        "est_drive_hours": 9.7
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 513.8,
+        "est_drive_hours": 11.4
+      }
+    }
+  },
+  "Feni": {
+    "district_id": 20,
+    "name_en": "Feni",
+    "name_bn": "ফেনী",
+    "division": "Chattogram",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 238.4,
+        "est_drive_hours": 5.3
+      },
+      "sundarbans": {
+        "road_km": 283.5,
+        "est_drive_hours": 6.3
+      },
+      "sajek-valley": {
+        "road_km": 128.3,
+        "est_drive_hours": 2.9
+      },
+      "saint-martins-island": {
+        "road_km": 361.3,
+        "est_drive_hours": 8.0
+      },
+      "srimangal": {
+        "road_km": 188.7,
+        "est_drive_hours": 4.2
+      },
+      "tanguar-haor": {
+        "road_km": 306.7,
+        "est_drive_hours": 6.8
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 316.1,
+        "est_drive_hours": 7.0
+      },
+      "bandarban": {
+        "road_km": 159.0,
+        "est_drive_hours": 3.5
+      },
+      "rangamati-kaptai": {
+        "road_km": 114.7,
+        "est_drive_hours": 2.5
+      },
+      "kuakata": {
+        "road_km": 239.9,
+        "est_drive_hours": 5.3
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 425.8,
+        "est_drive_hours": 9.5
+      },
+      "sixty-dome-mosque": {
+        "road_km": 222.5,
+        "est_drive_hours": 4.9
+      },
+      "sonargaon-panam-city": {
+        "road_km": 137.5,
+        "est_drive_hours": 3.1
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 165.6,
+        "est_drive_hours": 3.7
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 530.2,
+        "est_drive_hours": 11.8
+      },
+      "tetulia-panchagarh": {
+        "road_km": 631.4,
+        "est_drive_hours": 14.0
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 194.8,
+        "est_drive_hours": 4.3
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 318.9,
+        "est_drive_hours": 7.1
+      }
+    }
+  },
+  "Khagrachhari": {
+    "district_id": 21,
+    "name_en": "Khagrachhari",
+    "name_bn": "খাগড়াছড়ি",
+    "division": "Chattogram",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 240.8,
+        "est_drive_hours": 5.4
+      },
+      "sundarbans": {
+        "road_km": 358.5,
+        "est_drive_hours": 8.0
+      },
+      "sajek-valley": {
+        "road_km": 55.0,
+        "est_drive_hours": 1.2
+      },
+      "saint-martins-island": {
+        "road_km": 357.5,
+        "est_drive_hours": 7.9
+      },
+      "srimangal": {
+        "road_km": 172.2,
+        "est_drive_hours": 3.8
+      },
+      "tanguar-haor": {
+        "road_km": 312.3,
+        "est_drive_hours": 6.9
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 291.0,
+        "est_drive_hours": 6.5
+      },
+      "bandarban": {
+        "road_km": 135.0,
+        "est_drive_hours": 3.0
+      },
+      "rangamati-kaptai": {
+        "road_km": 71.0,
+        "est_drive_hours": 1.6
+      },
+      "kuakata": {
+        "road_km": 307.8,
+        "est_drive_hours": 6.8
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 476.2,
+        "est_drive_hours": 10.6
+      },
+      "sixty-dome-mosque": {
+        "road_km": 300.8,
+        "est_drive_hours": 6.7
+      },
+      "sonargaon-panam-city": {
+        "road_km": 195.9,
+        "est_drive_hours": 4.4
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 225.3,
+        "est_drive_hours": 5.0
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 573.8,
+        "est_drive_hours": 12.8
+      },
+      "tetulia-panchagarh": {
+        "road_km": 670.6,
+        "est_drive_hours": 14.9
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 218.7,
+        "est_drive_hours": 4.9
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 385.9,
+        "est_drive_hours": 8.6
+      }
+    }
+  },
+  "Lakshmipur": {
+    "district_id": 22,
+    "name_en": "Lakshmipur",
+    "name_bn": "লক্ষ্মীপুর",
+    "division": "Chattogram",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 262.0,
+        "est_drive_hours": 5.8
+      },
+      "sundarbans": {
+        "road_km": 216.7,
+        "est_drive_hours": 4.8
+      },
+      "sajek-valley": {
+        "road_km": 200.1,
+        "est_drive_hours": 4.4
+      },
+      "saint-martins-island": {
+        "road_km": 383.4,
+        "est_drive_hours": 8.5
+      },
+      "srimangal": {
+        "road_km": 226.1,
+        "est_drive_hours": 5.0
+      },
+      "tanguar-haor": {
+        "road_km": 315.8,
+        "est_drive_hours": 7.0
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 351.1,
+        "est_drive_hours": 7.8
+      },
+      "bandarban": {
+        "road_km": 209.9,
+        "est_drive_hours": 4.7
+      },
+      "rangamati-kaptai": {
+        "road_km": 180.3,
+        "est_drive_hours": 4.0
+      },
+      "kuakata": {
+        "road_km": 186.5,
+        "est_drive_hours": 4.1
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 383.6,
+        "est_drive_hours": 8.5
+      },
+      "sixty-dome-mosque": {
+        "road_km": 149.2,
+        "est_drive_hours": 3.3
+      },
+      "sonargaon-panam-city": {
+        "road_km": 104.8,
+        "est_drive_hours": 2.3
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 125.4,
+        "est_drive_hours": 2.8
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 493.6,
+        "est_drive_hours": 11.0
+      },
+      "tetulia-panchagarh": {
+        "road_km": 598.1,
+        "est_drive_hours": 13.3
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 196.0,
+        "est_drive_hours": 4.4
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 259.0,
+        "est_drive_hours": 5.8
+      }
+    }
+  },
+  "Noakhali": {
+    "district_id": 23,
+    "name_en": "Noakhali",
+    "name_bn": "নোয়াখালী",
+    "division": "Chattogram",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 235.2,
+        "est_drive_hours": 5.2
+      },
+      "sundarbans": {
+        "road_km": 239.3,
+        "est_drive_hours": 5.3
+      },
+      "sajek-valley": {
+        "road_km": 172.5,
+        "est_drive_hours": 3.8
+      },
+      "saint-martins-island": {
+        "road_km": 357.8,
+        "est_drive_hours": 8.0
+      },
+      "srimangal": {
+        "road_km": 220.4,
+        "est_drive_hours": 4.9
+      },
+      "tanguar-haor": {
+        "road_km": 324.7,
+        "est_drive_hours": 7.2
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 347.6,
+        "est_drive_hours": 7.7
+      },
+      "bandarban": {
+        "road_km": 175.6,
+        "est_drive_hours": 3.9
+      },
+      "rangamati-kaptai": {
+        "road_km": 145.0,
+        "est_drive_hours": 3.2
+      },
+      "kuakata": {
+        "road_km": 198.0,
+        "est_drive_hours": 4.4
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 413.3,
+        "est_drive_hours": 9.2
+      },
+      "sixty-dome-mosque": {
+        "road_km": 180.3,
+        "est_drive_hours": 4.0
+      },
+      "sonargaon-panam-city": {
+        "road_km": 128.2,
+        "est_drive_hours": 2.8
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 152.5,
+        "est_drive_hours": 3.4
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 521.8,
+        "est_drive_hours": 11.6
+      },
+      "tetulia-panchagarh": {
+        "road_km": 625.2,
+        "est_drive_hours": 13.9
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 207.1,
+        "est_drive_hours": 4.6
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 293.4,
+        "est_drive_hours": 6.5
+      }
+    }
+  },
+  "Rangamati": {
+    "district_id": 24,
+    "name_en": "Rangamati",
+    "name_bn": "রাঙ্গামাটি",
+    "division": "Chattogram",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 190.7,
+        "est_drive_hours": 4.2
+      },
+      "sundarbans": {
+        "road_km": 378.2,
+        "est_drive_hours": 8.4
+      },
+      "sajek-valley": {
+        "road_km": 92.4,
+        "est_drive_hours": 2.1
+      },
+      "saint-martins-island": {
+        "road_km": 299.7,
+        "est_drive_hours": 6.7
+      },
+      "srimangal": {
+        "road_km": 236.0,
+        "est_drive_hours": 5.2
+      },
+      "tanguar-haor": {
+        "road_km": 379.1,
+        "est_drive_hours": 8.4
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 347.9,
+        "est_drive_hours": 7.7
+      },
+      "bandarban": {
+        "road_km": 77.2,
+        "est_drive_hours": 1.7
+      },
+      "rangamati-kaptai": {
+        "road_km": 19.3,
+        "est_drive_hours": 0.4
+      },
+      "kuakata": {
+        "road_km": 315.5,
+        "est_drive_hours": 7.0
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 542.1,
+        "est_drive_hours": 12.0
+      },
+      "sixty-dome-mosque": {
+        "road_km": 335.8,
+        "est_drive_hours": 7.5
+      },
+      "sonargaon-panam-city": {
+        "road_km": 257.5,
+        "est_drive_hours": 5.7
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 286.6,
+        "est_drive_hours": 6.4
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 641.4,
+        "est_drive_hours": 14.3
+      },
+      "tetulia-panchagarh": {
+        "road_km": 738.9,
+        "est_drive_hours": 16.4
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 287.4,
+        "est_drive_hours": 6.4
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 443.4,
+        "est_drive_hours": 9.9
+      }
+    }
+  },
+  "Bogura": {
+    "district_id": 25,
+    "name_en": "Bogura",
+    "name_bn": "বগুড়া",
+    "division": "Rajshahi",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 593.3,
+        "est_drive_hours": 13.2
+      },
+      "sundarbans": {
+        "road_km": 402.8,
+        "est_drive_hours": 9.0
+      },
+      "sajek-valley": {
+        "road_km": 432.4,
+        "est_drive_hours": 9.6
+      },
+      "saint-martins-island": {
+        "road_km": 714.2,
+        "est_drive_hours": 15.9
+      },
+      "srimangal": {
+        "road_km": 314.0,
+        "est_drive_hours": 7.0
+      },
+      "tanguar-haor": {
+        "road_km": 223.5,
+        "est_drive_hours": 5.0
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 343.5,
+        "est_drive_hours": 7.6
+      },
+      "bandarban": {
+        "road_km": 529.0,
+        "est_drive_hours": 11.8
+      },
+      "rangamati-kaptai": {
+        "road_km": 480.2,
+        "est_drive_hours": 10.7
+      },
+      "kuakata": {
+        "road_km": 441.9,
+        "est_drive_hours": 9.8
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 58.0,
+        "est_drive_hours": 1.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 312.8,
+        "est_drive_hours": 7.0
+      },
+      "sonargaon-panam-city": {
+        "road_km": 233.2,
+        "est_drive_hours": 5.2
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 207.3,
+        "est_drive_hours": 4.6
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 162.4,
+        "est_drive_hours": 3.6
+      },
+      "tetulia-panchagarh": {
+        "road_km": 267.7,
+        "est_drive_hours": 5.9
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 215.0,
+        "est_drive_hours": 4.8
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 138.4,
+        "est_drive_hours": 3.1
+      }
+    }
+  },
+  "Joypurhat": {
+    "district_id": 26,
+    "name_en": "Joypurhat",
+    "name_bn": "জয়পুরহাট",
+    "division": "Rajshahi",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 649.0,
+        "est_drive_hours": 14.4
+      },
+      "sundarbans": {
+        "road_km": 442.9,
+        "est_drive_hours": 9.8
+      },
+      "sajek-valley": {
+        "road_km": 489.7,
+        "est_drive_hours": 10.9
+      },
+      "saint-martins-island": {
+        "road_km": 769.4,
+        "est_drive_hours": 17.1
+      },
+      "srimangal": {
+        "road_km": 367.6,
+        "est_drive_hours": 8.2
+      },
+      "tanguar-haor": {
+        "road_km": 264.9,
+        "est_drive_hours": 5.9
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 386.0,
+        "est_drive_hours": 8.6
+      },
+      "bandarban": {
+        "road_km": 586.6,
+        "est_drive_hours": 13.0
+      },
+      "rangamati-kaptai": {
+        "road_km": 538.2,
+        "est_drive_hours": 12.0
+      },
+      "kuakata": {
+        "road_km": 488.2,
+        "est_drive_hours": 10.8
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 11.1,
+        "est_drive_hours": 0.2
+      },
+      "sixty-dome-mosque": {
+        "road_km": 357.3,
+        "est_drive_hours": 7.9
+      },
+      "sonargaon-panam-city": {
+        "road_km": 290.7,
+        "est_drive_hours": 6.5
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 264.2,
+        "est_drive_hours": 5.9
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 108.7,
+        "est_drive_hours": 2.4
+      },
+      "tetulia-panchagarh": {
+        "road_km": 215.3,
+        "est_drive_hours": 4.8
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 270.8,
+        "est_drive_hours": 6.0
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 171.7,
+        "est_drive_hours": 3.8
+      }
+    }
+  },
+  "Naogaon": {
+    "district_id": 27,
+    "name_en": "Naogaon",
+    "name_bn": "নওগাঁ",
+    "division": "Rajshahi",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 622.7,
+        "est_drive_hours": 13.8
+      },
+      "sundarbans": {
+        "road_km": 402.4,
+        "est_drive_hours": 8.9
+      },
+      "sajek-valley": {
+        "road_km": 480.8,
+        "est_drive_hours": 10.7
+      },
+      "saint-martins-island": {
+        "road_km": 741.5,
+        "est_drive_hours": 16.5
+      },
+      "srimangal": {
+        "road_km": 368.8,
+        "est_drive_hours": 8.2
+      },
+      "tanguar-haor": {
+        "road_km": 281.4,
+        "est_drive_hours": 6.3
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 401.6,
+        "est_drive_hours": 8.9
+      },
+      "bandarban": {
+        "road_km": 566.3,
+        "est_drive_hours": 12.6
+      },
+      "rangamati-kaptai": {
+        "road_km": 521.3,
+        "est_drive_hours": 11.6
+      },
+      "kuakata": {
+        "road_km": 451.1,
+        "est_drive_hours": 10.0
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 34.3,
+        "est_drive_hours": 0.8
+      },
+      "sixty-dome-mosque": {
+        "road_km": 319.6,
+        "est_drive_hours": 7.1
+      },
+      "sonargaon-panam-city": {
+        "road_km": 271.2,
+        "est_drive_hours": 6.0
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 243.1,
+        "est_drive_hours": 5.4
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 145.8,
+        "est_drive_hours": 3.2
+      },
+      "tetulia-panchagarh": {
+        "road_km": 251.8,
+        "est_drive_hours": 5.6
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 267.8,
+        "est_drive_hours": 6.0
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 130.9,
+        "est_drive_hours": 2.9
+      }
+    }
+  },
+  "Natore": {
+    "district_id": 28,
+    "name_en": "Natore",
+    "name_bn": "নাটোর",
+    "division": "Rajshahi",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 577.1,
+        "est_drive_hours": 12.8
+      },
+      "sundarbans": {
+        "road_km": 348.6,
+        "est_drive_hours": 7.7
+      },
+      "sajek-valley": {
+        "road_km": 453.3,
+        "est_drive_hours": 10.1
+      },
+      "saint-martins-island": {
+        "road_km": 694.4,
+        "est_drive_hours": 15.4
+      },
+      "srimangal": {
+        "road_km": 354.2,
+        "est_drive_hours": 7.9
+      },
+      "tanguar-haor": {
+        "road_km": 287.8,
+        "est_drive_hours": 6.4
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 403.9,
+        "est_drive_hours": 9.0
+      },
+      "bandarban": {
+        "road_km": 526.5,
+        "est_drive_hours": 11.7
+      },
+      "rangamati-kaptai": {
+        "road_km": 485.1,
+        "est_drive_hours": 10.8
+      },
+      "kuakata": {
+        "road_km": 398.4,
+        "est_drive_hours": 8.9
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 86.9,
+        "est_drive_hours": 1.9
+      },
+      "sixty-dome-mosque": {
+        "road_km": 266.7,
+        "est_drive_hours": 5.9
+      },
+      "sonargaon-panam-city": {
+        "road_km": 235.3,
+        "est_drive_hours": 5.2
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 206.2,
+        "est_drive_hours": 4.6
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 199.5,
+        "est_drive_hours": 4.4
+      },
+      "tetulia-panchagarh": {
+        "road_km": 305.2,
+        "est_drive_hours": 6.8
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 251.0,
+        "est_drive_hours": 5.6
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 77.2,
+        "est_drive_hours": 1.7
+      }
+    }
+  },
+  "Chapainawabganj": {
+    "district_id": 29,
+    "name_en": "Chapainawabganj",
+    "name_bn": "চাঁপাইনবাবগঞ্জ",
+    "division": "Rajshahi",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 661.4,
+        "est_drive_hours": 14.7
+      },
+      "sundarbans": {
+        "road_km": 401.6,
+        "est_drive_hours": 8.9
+      },
+      "sajek-valley": {
+        "road_km": 550.1,
+        "est_drive_hours": 12.2
+      },
+      "saint-martins-island": {
+        "road_km": 775.6,
+        "est_drive_hours": 17.2
+      },
+      "srimangal": {
+        "road_km": 449.2,
+        "est_drive_hours": 10.0
+      },
+      "tanguar-haor": {
+        "road_km": 370.0,
+        "est_drive_hours": 8.2
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 489.6,
+        "est_drive_hours": 10.9
+      },
+      "bandarban": {
+        "road_km": 617.8,
+        "est_drive_hours": 13.7
+      },
+      "rangamati-kaptai": {
+        "road_km": 579.0,
+        "est_drive_hours": 12.9
+      },
+      "kuakata": {
+        "road_km": 463.0,
+        "est_drive_hours": 10.3
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 109.5,
+        "est_drive_hours": 2.4
+      },
+      "sixty-dome-mosque": {
+        "road_km": 333.6,
+        "est_drive_hours": 7.4
+      },
+      "sonargaon-panam-city": {
+        "road_km": 330.6,
+        "est_drive_hours": 7.3
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 301.2,
+        "est_drive_hours": 6.7
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 176.9,
+        "est_drive_hours": 3.9
+      },
+      "tetulia-panchagarh": {
+        "road_km": 268.7,
+        "est_drive_hours": 6.0
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 346.4,
+        "est_drive_hours": 7.7
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 151.0,
+        "est_drive_hours": 3.4
+      }
+    }
+  },
+  "Pabna": {
+    "district_id": 30,
+    "name_en": "Pabna",
+    "name_bn": "পাবনা",
+    "division": "Rajshahi",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 513.3,
+        "est_drive_hours": 11.4
+      },
+      "sundarbans": {
+        "road_km": 285.3,
+        "est_drive_hours": 6.3
+      },
+      "sajek-valley": {
+        "road_km": 408.2,
+        "est_drive_hours": 9.1
+      },
+      "saint-martins-island": {
+        "road_km": 629.6,
+        "est_drive_hours": 14.0
+      },
+      "srimangal": {
+        "road_km": 326.5,
+        "est_drive_hours": 7.3
+      },
+      "tanguar-haor": {
+        "road_km": 288.5,
+        "est_drive_hours": 6.4
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 395.7,
+        "est_drive_hours": 8.8
+      },
+      "bandarban": {
+        "road_km": 467.7,
+        "est_drive_hours": 10.4
+      },
+      "rangamati-kaptai": {
+        "road_km": 430.0,
+        "est_drive_hours": 9.6
+      },
+      "kuakata": {
+        "road_km": 332.3,
+        "est_drive_hours": 7.4
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 149.7,
+        "est_drive_hours": 3.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 200.7,
+        "est_drive_hours": 4.5
+      },
+      "sonargaon-panam-city": {
+        "road_km": 184.6,
+        "est_drive_hours": 4.1
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 155.3,
+        "est_drive_hours": 3.5
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 264.2,
+        "est_drive_hours": 5.9
+      },
+      "tetulia-panchagarh": {
+        "road_km": 370.6,
+        "est_drive_hours": 8.2
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 224.6,
+        "est_drive_hours": 5.0
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 19.2,
+        "est_drive_hours": 0.4
+      }
+    }
+  },
+  "Rajshahi": {
+    "district_id": 31,
+    "name_en": "Rajshahi",
+    "name_bn": "রাজশাহী",
+    "division": "Rajshahi",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 605.9,
+        "est_drive_hours": 13.5
+      },
+      "sundarbans": {
+        "road_km": 354.0,
+        "est_drive_hours": 7.9
+      },
+      "sajek-valley": {
+        "road_km": 497.6,
+        "est_drive_hours": 11.1
+      },
+      "saint-martins-island": {
+        "road_km": 720.6,
+        "est_drive_hours": 16.0
+      },
+      "srimangal": {
+        "road_km": 402.8,
+        "est_drive_hours": 9.0
+      },
+      "tanguar-haor": {
+        "road_km": 336.3,
+        "est_drive_hours": 7.5
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 453.1,
+        "est_drive_hours": 10.1
+      },
+      "bandarban": {
+        "road_km": 562.2,
+        "est_drive_hours": 12.5
+      },
+      "rangamati-kaptai": {
+        "road_km": 523.9,
+        "est_drive_hours": 11.6
+      },
+      "kuakata": {
+        "road_km": 411.8,
+        "est_drive_hours": 9.2
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 105.4,
+        "est_drive_hours": 2.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 281.2,
+        "est_drive_hours": 6.2
+      },
+      "sonargaon-panam-city": {
+        "road_km": 276.4,
+        "est_drive_hours": 6.1
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 247.0,
+        "est_drive_hours": 5.5
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 202.9,
+        "est_drive_hours": 4.5
+      },
+      "tetulia-panchagarh": {
+        "road_km": 303.7,
+        "est_drive_hours": 6.7
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 299.5,
+        "est_drive_hours": 6.7
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 95.5,
+        "est_drive_hours": 2.1
+      }
+    }
+  },
+  "Sirajganj": {
+    "district_id": 32,
+    "name_en": "Sirajganj",
+    "name_bn": "সিরাজগঞ্জ",
+    "division": "Rajshahi",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 523.4,
+        "est_drive_hours": 11.6
+      },
+      "sundarbans": {
+        "road_km": 347.1,
+        "est_drive_hours": 7.7
+      },
+      "sajek-valley": {
+        "road_km": 370.2,
+        "est_drive_hours": 8.2
+      },
+      "saint-martins-island": {
+        "road_km": 644.5,
+        "est_drive_hours": 14.3
+      },
+      "srimangal": {
+        "road_km": 263.8,
+        "est_drive_hours": 5.9
+      },
+      "tanguar-haor": {
+        "road_km": 203.7,
+        "est_drive_hours": 4.5
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 315.9,
+        "est_drive_hours": 7.0
+      },
+      "bandarban": {
+        "road_km": 459.9,
+        "est_drive_hours": 10.2
+      },
+      "rangamati-kaptai": {
+        "road_km": 412.5,
+        "est_drive_hours": 9.2
+      },
+      "kuakata": {
+        "road_km": 379.2,
+        "est_drive_hours": 8.4
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 124.6,
+        "est_drive_hours": 2.8
+      },
+      "sixty-dome-mosque": {
+        "road_km": 253.3,
+        "est_drive_hours": 5.6
+      },
+      "sonargaon-panam-city": {
+        "road_km": 164.0,
+        "est_drive_hours": 3.6
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 137.5,
+        "est_drive_hours": 3.1
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 232.2,
+        "est_drive_hours": 5.2
+      },
+      "tetulia-panchagarh": {
+        "road_km": 337.0,
+        "est_drive_hours": 7.5
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 161.0,
+        "est_drive_hours": 3.6
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 106.6,
+        "est_drive_hours": 2.4
+      }
+    }
+  },
+  "Bagerhat": {
+    "district_id": 33,
+    "name_en": "Bagerhat",
+    "name_bn": "বাগেরহাট",
+    "division": "Khulna",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 336.8,
+        "est_drive_hours": 7.5
+      },
+      "sundarbans": {
+        "road_km": 96.0,
+        "est_drive_hours": 2.1
+      },
+      "sajek-valley": {
+        "road_km": 344.6,
+        "est_drive_hours": 7.7
+      },
+      "saint-martins-island": {
+        "road_km": 442.4,
+        "est_drive_hours": 9.8
+      },
+      "srimangal": {
+        "road_km": 346.2,
+        "est_drive_hours": 7.7
+      },
+      "tanguar-haor": {
+        "road_km": 393.4,
+        "est_drive_hours": 8.7
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 460.5,
+        "est_drive_hours": 10.2
+      },
+      "bandarban": {
+        "road_km": 326.6,
+        "est_drive_hours": 7.3
+      },
+      "rangamati-kaptai": {
+        "road_km": 314.3,
+        "est_drive_hours": 7.0
+      },
+      "kuakata": {
+        "road_km": 126.6,
+        "est_drive_hours": 2.8
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 354.7,
+        "est_drive_hours": 7.9
+      },
+      "sixty-dome-mosque": {
+        "road_km": 6.6,
+        "est_drive_hours": 0.1
+      },
+      "sonargaon-panam-city": {
+        "road_km": 176.8,
+        "est_drive_hours": 3.9
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 171.1,
+        "est_drive_hours": 3.8
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 469.6,
+        "est_drive_hours": 10.4
+      },
+      "tetulia-panchagarh": {
+        "road_km": 576.1,
+        "est_drive_hours": 12.8
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 280.4,
+        "est_drive_hours": 6.2
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 195.6,
+        "est_drive_hours": 4.3
+      }
+    }
+  },
+  "Chuadanga": {
+    "district_id": 34,
+    "name_en": "Chuadanga",
+    "name_bn": "চুয়াডাঙ্গা",
+    "division": "Khulna",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 518.0,
+        "est_drive_hours": 11.5
+      },
+      "sundarbans": {
+        "road_km": 247.6,
+        "est_drive_hours": 5.5
+      },
+      "sajek-valley": {
+        "road_km": 452.0,
+        "est_drive_hours": 10.0
+      },
+      "saint-martins-island": {
+        "road_km": 628.1,
+        "est_drive_hours": 14.0
+      },
+      "srimangal": {
+        "road_km": 387.3,
+        "est_drive_hours": 8.6
+      },
+      "tanguar-haor": {
+        "road_km": 360.8,
+        "est_drive_hours": 8.0
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 465.2,
+        "est_drive_hours": 10.3
+      },
+      "bandarban": {
+        "road_km": 488.1,
+        "est_drive_hours": 10.8
+      },
+      "rangamati-kaptai": {
+        "road_km": 458.7,
+        "est_drive_hours": 10.2
+      },
+      "kuakata": {
+        "road_km": 308.8,
+        "est_drive_hours": 6.9
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 198.7,
+        "est_drive_hours": 4.4
+      },
+      "sixty-dome-mosque": {
+        "road_km": 181.0,
+        "est_drive_hours": 4.0
+      },
+      "sonargaon-panam-city": {
+        "road_km": 229.1,
+        "est_drive_hours": 5.1
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 201.9,
+        "est_drive_hours": 4.5
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 306.7,
+        "est_drive_hours": 6.8
+      },
+      "tetulia-panchagarh": {
+        "road_km": 409.6,
+        "est_drive_hours": 9.1
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 288.5,
+        "est_drive_hours": 6.4
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 54.4,
+        "est_drive_hours": 1.2
+      }
+    }
+  },
+  "Jashore": {
+    "district_id": 35,
+    "name_en": "Jashore",
+    "name_bn": "যশোর",
+    "division": "Khulna",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 438.6,
+        "est_drive_hours": 9.7
+      },
+      "sundarbans": {
+        "road_km": 167.8,
+        "est_drive_hours": 3.7
+      },
+      "sajek-valley": {
+        "road_km": 403.3,
+        "est_drive_hours": 9.0
+      },
+      "saint-martins-island": {
+        "road_km": 546.3,
+        "est_drive_hours": 12.1
+      },
+      "srimangal": {
+        "road_km": 365.4,
+        "est_drive_hours": 8.1
+      },
+      "tanguar-haor": {
+        "road_km": 371.9,
+        "est_drive_hours": 8.3
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 461.7,
+        "est_drive_hours": 10.3
+      },
+      "bandarban": {
+        "road_km": 417.4,
+        "est_drive_hours": 9.3
+      },
+      "rangamati-kaptai": {
+        "road_km": 394.9,
+        "est_drive_hours": 8.8
+      },
+      "kuakata": {
+        "road_km": 225.2,
+        "est_drive_hours": 5.0
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 267.7,
+        "est_drive_hours": 5.9
+      },
+      "sixty-dome-mosque": {
+        "road_km": 97.8,
+        "est_drive_hours": 2.2
+      },
+      "sonargaon-panam-city": {
+        "road_km": 192.9,
+        "est_drive_hours": 4.3
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 172.0,
+        "est_drive_hours": 3.8
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 380.5,
+        "est_drive_hours": 8.5
+      },
+      "tetulia-panchagarh": {
+        "road_km": 485.6,
+        "est_drive_hours": 10.8
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 277.3,
+        "est_drive_hours": 6.2
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 104.6,
+        "est_drive_hours": 2.3
+      }
+    }
+  },
+  "Jhenaidah": {
+    "district_id": 36,
+    "name_en": "Jhenaidah",
+    "name_bn": "ঝিনাইদহ",
+    "division": "Khulna",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 475.6,
+        "est_drive_hours": 10.6
+      },
+      "sundarbans": {
+        "road_km": 222.1,
+        "est_drive_hours": 4.9
+      },
+      "sajek-valley": {
+        "road_km": 408.2,
+        "est_drive_hours": 9.1
+      },
+      "saint-martins-island": {
+        "road_km": 587.4,
+        "est_drive_hours": 13.1
+      },
+      "srimangal": {
+        "road_km": 349.9,
+        "est_drive_hours": 7.8
+      },
+      "tanguar-haor": {
+        "road_km": 336.5,
+        "est_drive_hours": 7.5
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 434.9,
+        "est_drive_hours": 9.7
+      },
+      "bandarban": {
+        "road_km": 443.2,
+        "est_drive_hours": 9.8
+      },
+      "rangamati-kaptai": {
+        "road_km": 413.5,
+        "est_drive_hours": 9.2
+      },
+      "kuakata": {
+        "road_km": 275.5,
+        "est_drive_hours": 6.1
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 213.0,
+        "est_drive_hours": 4.7
+      },
+      "sixty-dome-mosque": {
+        "road_km": 144.6,
+        "est_drive_hours": 3.2
+      },
+      "sonargaon-panam-city": {
+        "road_km": 186.5,
+        "est_drive_hours": 4.1
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 160.4,
+        "est_drive_hours": 3.6
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 326.0,
+        "est_drive_hours": 7.2
+      },
+      "tetulia-panchagarh": {
+        "road_km": 431.5,
+        "est_drive_hours": 9.6
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 254.0,
+        "est_drive_hours": 5.6
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 50.0,
+        "est_drive_hours": 1.1
+      }
+    }
+  },
+  "Khulna": {
+    "district_id": 37,
+    "name_en": "Khulna",
+    "name_bn": "খুলনা",
+    "division": "Khulna",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 378.6,
+        "est_drive_hours": 8.4
+      },
+      "sundarbans": {
+        "road_km": 117.5,
+        "est_drive_hours": 2.6
+      },
+      "sajek-valley": {
+        "road_km": 368.4,
+        "est_drive_hours": 8.2
+      },
+      "saint-martins-island": {
+        "road_km": 484.8,
+        "est_drive_hours": 10.8
+      },
+      "srimangal": {
+        "road_km": 353.3,
+        "est_drive_hours": 7.9
+      },
+      "tanguar-haor": {
+        "road_km": 384.2,
+        "est_drive_hours": 8.5
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 461.0,
+        "est_drive_hours": 10.2
+      },
+      "bandarban": {
+        "road_km": 364.1,
+        "est_drive_hours": 8.1
+      },
+      "rangamati-kaptai": {
+        "road_km": 347.4,
+        "est_drive_hours": 7.7
+      },
+      "kuakata": {
+        "road_km": 164.9,
+        "est_drive_hours": 3.7
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 319.6,
+        "est_drive_hours": 7.1
+      },
+      "sixty-dome-mosque": {
+        "road_km": 36.0,
+        "est_drive_hours": 0.8
+      },
+      "sonargaon-panam-city": {
+        "road_km": 179.1,
+        "est_drive_hours": 4.0
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 166.5,
+        "est_drive_hours": 3.7
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 434.0,
+        "est_drive_hours": 9.6
+      },
+      "tetulia-panchagarh": {
+        "road_km": 540.1,
+        "est_drive_hours": 12.0
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 277.2,
+        "est_drive_hours": 6.2
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 157.9,
+        "est_drive_hours": 3.5
+      }
+    }
+  },
+  "Kushtia": {
+    "district_id": 38,
+    "name_en": "Kushtia",
+    "name_bn": "কুষ্টিয়া",
+    "division": "Khulna",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 513.9,
+        "est_drive_hours": 11.4
+      },
+      "sundarbans": {
+        "road_km": 273.1,
+        "est_drive_hours": 6.1
+      },
+      "sajek-valley": {
+        "road_km": 420.3,
+        "est_drive_hours": 9.3
+      },
+      "saint-martins-island": {
+        "road_km": 628.5,
+        "est_drive_hours": 14.0
+      },
+      "srimangal": {
+        "road_km": 343.8,
+        "est_drive_hours": 7.6
+      },
+      "tanguar-haor": {
+        "road_km": 309.6,
+        "est_drive_hours": 6.9
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 415.9,
+        "est_drive_hours": 9.2
+      },
+      "bandarban": {
+        "road_km": 472.8,
+        "est_drive_hours": 10.5
+      },
+      "rangamati-kaptai": {
+        "road_km": 437.5,
+        "est_drive_hours": 9.7
+      },
+      "kuakata": {
+        "road_km": 324.2,
+        "est_drive_hours": 7.2
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 161.9,
+        "est_drive_hours": 3.6
+      },
+      "sixty-dome-mosque": {
+        "road_km": 192.6,
+        "est_drive_hours": 4.3
+      },
+      "sonargaon-panam-city": {
+        "road_km": 196.0,
+        "est_drive_hours": 4.4
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 167.1,
+        "est_drive_hours": 3.7
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 275.0,
+        "est_drive_hours": 6.1
+      },
+      "tetulia-panchagarh": {
+        "road_km": 380.7,
+        "est_drive_hours": 8.5
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 242.8,
+        "est_drive_hours": 5.4
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 4.2,
+        "est_drive_hours": 0.1
+      }
+    }
+  },
+  "Magura": {
+    "district_id": 39,
+    "name_en": "Magura",
+    "name_bn": "মাগুরা",
+    "division": "Khulna",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 445.5,
+        "est_drive_hours": 9.9
+      },
+      "sundarbans": {
+        "road_km": 209.3,
+        "est_drive_hours": 4.7
+      },
+      "sajek-valley": {
+        "road_km": 375.6,
+        "est_drive_hours": 8.3
+      },
+      "saint-martins-island": {
+        "road_km": 558.9,
+        "est_drive_hours": 12.4
+      },
+      "srimangal": {
+        "road_km": 322.4,
+        "est_drive_hours": 7.2
+      },
+      "tanguar-haor": {
+        "road_km": 319.8,
+        "est_drive_hours": 7.1
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 412.8,
+        "est_drive_hours": 9.2
+      },
+      "bandarban": {
+        "road_km": 410.5,
+        "est_drive_hours": 9.1
+      },
+      "rangamati-kaptai": {
+        "road_km": 380.3,
+        "est_drive_hours": 8.5
+      },
+      "kuakata": {
+        "road_km": 254.8,
+        "est_drive_hours": 5.7
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 227.1,
+        "est_drive_hours": 5.0
+      },
+      "sixty-dome-mosque": {
+        "road_km": 123.1,
+        "est_drive_hours": 2.7
+      },
+      "sonargaon-panam-city": {
+        "road_km": 155.4,
+        "est_drive_hours": 3.5
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 130.5,
+        "est_drive_hours": 2.9
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 341.8,
+        "est_drive_hours": 7.6
+      },
+      "tetulia-panchagarh": {
+        "road_km": 448.2,
+        "est_drive_hours": 10.0
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 229.6,
+        "est_drive_hours": 5.1
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 67.9,
+        "est_drive_hours": 1.5
+      }
+    }
+  },
+  "Meherpur": {
+    "district_id": 40,
+    "name_en": "Meherpur",
+    "name_bn": "মেহেরপুর",
+    "division": "Khulna",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 550.3,
+        "est_drive_hours": 12.2
+      },
+      "sundarbans": {
+        "road_km": 274.5,
+        "est_drive_hours": 6.1
+      },
+      "sajek-valley": {
+        "road_km": 480.8,
+        "est_drive_hours": 10.7
+      },
+      "saint-martins-island": {
+        "road_km": 660.0,
+        "est_drive_hours": 14.7
+      },
+      "srimangal": {
+        "road_km": 410.1,
+        "est_drive_hours": 9.1
+      },
+      "tanguar-haor": {
+        "road_km": 373.4,
+        "est_drive_hours": 8.3
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 481.8,
+        "est_drive_hours": 10.7
+      },
+      "bandarban": {
+        "road_km": 520.2,
+        "est_drive_hours": 11.6
+      },
+      "rangamati-kaptai": {
+        "road_km": 490.1,
+        "est_drive_hours": 10.9
+      },
+      "kuakata": {
+        "road_km": 338.6,
+        "est_drive_hours": 7.5
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 186.1,
+        "est_drive_hours": 4.1
+      },
+      "sixty-dome-mosque": {
+        "road_km": 212.3,
+        "est_drive_hours": 4.7
+      },
+      "sonargaon-panam-city": {
+        "road_km": 256.9,
+        "est_drive_hours": 5.7
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 228.9,
+        "est_drive_hours": 5.1
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 288.5,
+        "est_drive_hours": 6.4
+      },
+      "tetulia-panchagarh": {
+        "road_km": 389.0,
+        "est_drive_hours": 8.6
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 309.4,
+        "est_drive_hours": 6.9
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 70.3,
+        "est_drive_hours": 1.6
+      }
+    }
+  },
+  "Narail": {
+    "district_id": 41,
+    "name_en": "Narail",
+    "name_bn": "নড়াইল",
+    "division": "Khulna",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 407.9,
+        "est_drive_hours": 9.1
+      },
+      "sundarbans": {
+        "road_km": 164.1,
+        "est_drive_hours": 3.6
+      },
+      "sajek-valley": {
+        "road_km": 364.8,
+        "est_drive_hours": 8.1
+      },
+      "saint-martins-island": {
+        "road_km": 518.6,
+        "est_drive_hours": 11.5
+      },
+      "srimangal": {
+        "road_km": 330.9,
+        "est_drive_hours": 7.4
+      },
+      "tanguar-haor": {
+        "road_km": 347.2,
+        "est_drive_hours": 7.7
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 431.4,
+        "est_drive_hours": 9.6
+      },
+      "bandarban": {
+        "road_km": 381.6,
+        "est_drive_hours": 8.5
+      },
+      "rangamati-kaptai": {
+        "road_km": 357.3,
+        "est_drive_hours": 7.9
+      },
+      "kuakata": {
+        "road_km": 208.7,
+        "est_drive_hours": 4.6
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 273.5,
+        "est_drive_hours": 6.1
+      },
+      "sixty-dome-mosque": {
+        "road_km": 77.0,
+        "est_drive_hours": 1.7
+      },
+      "sonargaon-panam-city": {
+        "road_km": 156.9,
+        "est_drive_hours": 3.5
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 138.3,
+        "est_drive_hours": 3.1
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 388.2,
+        "est_drive_hours": 8.6
+      },
+      "tetulia-panchagarh": {
+        "road_km": 494.6,
+        "est_drive_hours": 11.0
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 246.5,
+        "est_drive_hours": 5.5
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 113.2,
+        "est_drive_hours": 2.5
+      }
+    }
+  },
+  "Satkhira": {
+    "district_id": 42,
+    "name_en": "Satkhira",
+    "name_bn": "সাতক্ষীরা",
+    "division": "Khulna",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 424.3,
+        "est_drive_hours": 9.4
+      },
+      "sundarbans": {
+        "road_km": 116.4,
+        "est_drive_hours": 2.6
+      },
+      "sajek-valley": {
+        "road_km": 432.6,
+        "est_drive_hours": 9.6
+      },
+      "saint-martins-island": {
+        "road_km": 523.1,
+        "est_drive_hours": 11.6
+      },
+      "srimangal": {
+        "road_km": 414.1,
+        "est_drive_hours": 9.2
+      },
+      "tanguar-haor": {
+        "road_km": 433.6,
+        "est_drive_hours": 9.6
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 517.7,
+        "est_drive_hours": 11.5
+      },
+      "bandarban": {
+        "road_km": 420.7,
+        "est_drive_hours": 9.3
+      },
+      "rangamati-kaptai": {
+        "road_km": 408.3,
+        "est_drive_hours": 9.1
+      },
+      "kuakata": {
+        "road_km": 188.3,
+        "est_drive_hours": 4.2
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 329.4,
+        "est_drive_hours": 7.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 88.4,
+        "est_drive_hours": 2.0
+      },
+      "sonargaon-panam-city": {
+        "road_km": 239.4,
+        "est_drive_hours": 5.3
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 223.6,
+        "est_drive_hours": 5.0
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 440.2,
+        "est_drive_hours": 9.8
+      },
+      "tetulia-panchagarh": {
+        "road_km": 543.9,
+        "est_drive_hours": 12.1
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 332.9,
+        "est_drive_hours": 7.4
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 167.9,
+        "est_drive_hours": 3.7
+      }
+    }
+  },
+  "Barguna": {
+    "district_id": 43,
+    "name_en": "Barguna",
+    "name_bn": "বরগুনা",
+    "division": "Barishal",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 265.1,
+        "est_drive_hours": 5.9
+      },
+      "sundarbans": {
+        "road_km": 81.0,
+        "est_drive_hours": 1.8
+      },
+      "sajek-valley": {
+        "road_km": 333.5,
+        "est_drive_hours": 7.4
+      },
+      "saint-martins-island": {
+        "road_km": 363.8,
+        "est_drive_hours": 8.1
+      },
+      "srimangal": {
+        "road_km": 370.7,
+        "est_drive_hours": 8.2
+      },
+      "tanguar-haor": {
+        "road_km": 443.6,
+        "est_drive_hours": 9.9
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 493.6,
+        "est_drive_hours": 11.0
+      },
+      "bandarban": {
+        "road_km": 275.9,
+        "est_drive_hours": 6.1
+      },
+      "rangamati-kaptai": {
+        "road_km": 279.2,
+        "est_drive_hours": 6.2
+      },
+      "kuakata": {
+        "road_km": 48.7,
+        "est_drive_hours": 1.1
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 435.3,
+        "est_drive_hours": 9.7
+      },
+      "sixty-dome-mosque": {
+        "road_km": 89.0,
+        "est_drive_hours": 2.0
+      },
+      "sonargaon-panam-city": {
+        "road_km": 220.3,
+        "est_drive_hours": 4.9
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 224.7,
+        "est_drive_hours": 5.0
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 550.4,
+        "est_drive_hours": 12.2
+      },
+      "tetulia-panchagarh": {
+        "road_km": 657.1,
+        "est_drive_hours": 14.6
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 324.8,
+        "est_drive_hours": 7.2
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 278.2,
+        "est_drive_hours": 6.2
+      }
+    }
+  },
+  "Barishal": {
+    "district_id": 44,
+    "name_en": "Barishal",
+    "name_bn": "বরিশাল",
+    "division": "Barishal",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 279.9,
+        "est_drive_hours": 6.2
+      },
+      "sundarbans": {
+        "road_km": 145.4,
+        "est_drive_hours": 3.2
+      },
+      "sajek-valley": {
+        "road_km": 272.0,
+        "est_drive_hours": 6.0
+      },
+      "saint-martins-island": {
+        "road_km": 393.7,
+        "est_drive_hours": 8.7
+      },
+      "srimangal": {
+        "road_km": 290.6,
+        "est_drive_hours": 6.5
+      },
+      "tanguar-haor": {
+        "road_km": 361.2,
+        "est_drive_hours": 8.0
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 411.9,
+        "est_drive_hours": 9.2
+      },
+      "bandarban": {
+        "road_km": 255.7,
+        "est_drive_hours": 5.7
+      },
+      "rangamati-kaptai": {
+        "road_km": 239.8,
+        "est_drive_hours": 5.3
+      },
+      "kuakata": {
+        "road_km": 129.7,
+        "est_drive_hours": 2.9
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 376.9,
+        "est_drive_hours": 8.4
+      },
+      "sixty-dome-mosque": {
+        "road_km": 80.4,
+        "est_drive_hours": 1.8
+      },
+      "sonargaon-panam-city": {
+        "road_km": 138.0,
+        "est_drive_hours": 3.1
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 144.9,
+        "est_drive_hours": 3.2
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 491.1,
+        "est_drive_hours": 10.9
+      },
+      "tetulia-panchagarh": {
+        "road_km": 597.5,
+        "est_drive_hours": 13.3
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 242.1,
+        "est_drive_hours": 5.4
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 231.5,
+        "est_drive_hours": 5.1
+      }
+    }
+  },
+  "Bhola": {
+    "district_id": 45,
+    "name_en": "Bhola",
+    "name_bn": "ভোলা",
+    "division": "Barishal",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 250.0,
+        "est_drive_hours": 5.6
+      },
+      "sundarbans": {
+        "road_km": 175.1,
+        "est_drive_hours": 3.9
+      },
+      "sajek-valley": {
+        "road_km": 237.2,
+        "est_drive_hours": 5.3
+      },
+      "saint-martins-island": {
+        "road_km": 367.4,
+        "est_drive_hours": 8.2
+      },
+      "srimangal": {
+        "road_km": 270.4,
+        "est_drive_hours": 6.0
+      },
+      "tanguar-haor": {
+        "road_km": 355.3,
+        "est_drive_hours": 7.9
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 395.1,
+        "est_drive_hours": 8.8
+      },
+      "bandarban": {
+        "road_km": 218.0,
+        "est_drive_hours": 4.8
+      },
+      "rangamati-kaptai": {
+        "road_km": 201.1,
+        "est_drive_hours": 4.5
+      },
+      "kuakata": {
+        "road_km": 142.2,
+        "est_drive_hours": 3.2
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 398.4,
+        "est_drive_hours": 8.9
+      },
+      "sixty-dome-mosque": {
+        "road_km": 119.0,
+        "est_drive_hours": 2.6
+      },
+      "sonargaon-panam-city": {
+        "road_km": 136.5,
+        "est_drive_hours": 3.0
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 150.9,
+        "est_drive_hours": 3.4
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 511.1,
+        "est_drive_hours": 11.4
+      },
+      "tetulia-panchagarh": {
+        "road_km": 616.9,
+        "est_drive_hours": 13.7
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 235.1,
+        "est_drive_hours": 5.2
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 260.6,
+        "est_drive_hours": 5.8
+      }
+    }
+  },
+  "Jhalokati": {
+    "district_id": 46,
+    "name_en": "Jhalokati",
+    "name_bn": "ঝালকাঠি",
+    "division": "Barishal",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 290.6,
+        "est_drive_hours": 6.5
+      },
+      "sundarbans": {
+        "road_km": 124.7,
+        "est_drive_hours": 2.8
+      },
+      "sajek-valley": {
+        "road_km": 294.0,
+        "est_drive_hours": 6.5
+      },
+      "saint-martins-island": {
+        "road_km": 401.4,
+        "est_drive_hours": 8.9
+      },
+      "srimangal": {
+        "road_km": 310.1,
+        "est_drive_hours": 6.9
+      },
+      "tanguar-haor": {
+        "road_km": 375.2,
+        "est_drive_hours": 8.3
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 430.0,
+        "est_drive_hours": 9.6
+      },
+      "bandarban": {
+        "road_km": 273.2,
+        "est_drive_hours": 6.1
+      },
+      "rangamati-kaptai": {
+        "road_km": 260.1,
+        "est_drive_hours": 5.8
+      },
+      "kuakata": {
+        "road_km": 117.8,
+        "est_drive_hours": 2.6
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 375.6,
+        "est_drive_hours": 8.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 60.2,
+        "est_drive_hours": 1.3
+      },
+      "sonargaon-panam-city": {
+        "road_km": 152.1,
+        "est_drive_hours": 3.4
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 155.5,
+        "est_drive_hours": 3.5
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 490.3,
+        "est_drive_hours": 10.9
+      },
+      "tetulia-panchagarh": {
+        "road_km": 597.0,
+        "est_drive_hours": 13.3
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 257.1,
+        "est_drive_hours": 5.7
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 225.1,
+        "est_drive_hours": 5.0
+      }
+    }
+  },
+  "Patuakhali": {
+    "district_id": 47,
+    "name_en": "Patuakhali",
+    "name_bn": "পটুয়াখালী",
+    "division": "Barishal",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 254.0,
+        "est_drive_hours": 5.6
+      },
+      "sundarbans": {
+        "road_km": 116.0,
+        "est_drive_hours": 2.6
+      },
+      "sajek-valley": {
+        "road_km": 295.8,
+        "est_drive_hours": 6.6
+      },
+      "saint-martins-island": {
+        "road_km": 361.2,
+        "est_drive_hours": 8.0
+      },
+      "srimangal": {
+        "road_km": 332.0,
+        "est_drive_hours": 7.4
+      },
+      "tanguar-haor": {
+        "road_km": 409.1,
+        "est_drive_hours": 9.1
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 455.6,
+        "est_drive_hours": 10.1
+      },
+      "bandarban": {
+        "road_km": 249.8,
+        "est_drive_hours": 5.6
+      },
+      "rangamati-kaptai": {
+        "road_km": 246.7,
+        "est_drive_hours": 5.5
+      },
+      "kuakata": {
+        "road_km": 82.2,
+        "est_drive_hours": 1.8
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 419.1,
+        "est_drive_hours": 9.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 89.4,
+        "est_drive_hours": 2.0
+      },
+      "sonargaon-panam-city": {
+        "road_km": 186.2,
+        "est_drive_hours": 4.1
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 193.6,
+        "est_drive_hours": 4.3
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 533.9,
+        "est_drive_hours": 11.9
+      },
+      "tetulia-panchagarh": {
+        "road_km": 640.5,
+        "est_drive_hours": 14.2
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 289.5,
+        "est_drive_hours": 6.4
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 267.6,
+        "est_drive_hours": 5.9
+      }
+    }
+  },
+  "Pirojpur": {
+    "district_id": 48,
+    "name_en": "Pirojpur",
+    "name_bn": "পিরোজপুর",
+    "division": "Barishal",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 310.9,
+        "est_drive_hours": 6.9
+      },
+      "sundarbans": {
+        "road_km": 99.2,
+        "est_drive_hours": 2.2
+      },
+      "sajek-valley": {
+        "road_km": 324.7,
+        "est_drive_hours": 7.2
+      },
+      "saint-martins-island": {
+        "road_km": 417.6,
+        "est_drive_hours": 9.3
+      },
+      "srimangal": {
+        "road_km": 335.8,
+        "est_drive_hours": 7.5
+      },
+      "tanguar-haor": {
+        "road_km": 392.7,
+        "est_drive_hours": 8.7
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 453.5,
+        "est_drive_hours": 10.1
+      },
+      "bandarban": {
+        "road_km": 300.8,
+        "est_drive_hours": 6.7
+      },
+      "rangamati-kaptai": {
+        "road_km": 290.1,
+        "est_drive_hours": 6.4
+      },
+      "kuakata": {
+        "road_km": 110.9,
+        "est_drive_hours": 2.5
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 371.6,
+        "est_drive_hours": 8.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 32.8,
+        "est_drive_hours": 0.7
+      },
+      "sonargaon-panam-city": {
+        "road_km": 171.7,
+        "est_drive_hours": 3.8
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 170.4,
+        "est_drive_hours": 3.8
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 486.7,
+        "est_drive_hours": 10.8
+      },
+      "tetulia-panchagarh": {
+        "road_km": 593.4,
+        "est_drive_hours": 13.2
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 276.7,
+        "est_drive_hours": 6.1
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 215.3,
+        "est_drive_hours": 4.8
+      }
+    }
+  },
+  "Habiganj": {
+    "district_id": 49,
+    "name_en": "Habiganj",
+    "name_bn": "হবিগঞ্জ",
+    "division": "Sylhet",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 425.8,
+        "est_drive_hours": 9.5
+      },
+      "sundarbans": {
+        "road_km": 416.1,
+        "est_drive_hours": 9.2
+      },
+      "sajek-valley": {
+        "road_km": 181.8,
+        "est_drive_hours": 4.0
+      },
+      "saint-martins-island": {
+        "road_km": 546.6,
+        "est_drive_hours": 12.1
+      },
+      "srimangal": {
+        "road_km": 41.9,
+        "est_drive_hours": 0.9
+      },
+      "tanguar-haor": {
+        "road_km": 118.8,
+        "est_drive_hours": 2.6
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 136.6,
+        "est_drive_hours": 3.0
+      },
+      "bandarban": {
+        "road_km": 327.5,
+        "est_drive_hours": 7.3
+      },
+      "rangamati-kaptai": {
+        "road_km": 264.5,
+        "est_drive_hours": 5.9
+      },
+      "kuakata": {
+        "road_km": 401.8,
+        "est_drive_hours": 8.9
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 328.9,
+        "est_drive_hours": 7.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 326.0,
+        "est_drive_hours": 7.2
+      },
+      "sonargaon-panam-city": {
+        "road_km": 148.6,
+        "est_drive_hours": 3.3
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 162.9,
+        "est_drive_hours": 3.6
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 407.6,
+        "est_drive_hours": 9.1
+      },
+      "tetulia-panchagarh": {
+        "road_km": 495.3,
+        "est_drive_hours": 11.0
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 63.1,
+        "est_drive_hours": 1.4
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 301.8,
+        "est_drive_hours": 6.7
+      }
+    }
+  },
+  "Moulvibazar": {
+    "district_id": 50,
+    "name_en": "Moulvibazar",
+    "name_bn": "মৌলভীবাজার",
+    "division": "Sylhet",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 435.6,
+        "est_drive_hours": 9.7
+      },
+      "sundarbans": {
+        "road_km": 457.4,
+        "est_drive_hours": 10.2
+      },
+      "sajek-valley": {
+        "road_km": 170.5,
+        "est_drive_hours": 3.8
+      },
+      "saint-martins-island": {
+        "road_km": 553.5,
+        "est_drive_hours": 12.3
+      },
+      "srimangal": {
+        "road_km": 25.9,
+        "est_drive_hours": 0.6
+      },
+      "tanguar-haor": {
+        "road_km": 131.3,
+        "est_drive_hours": 2.9
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 101.7,
+        "est_drive_hours": 2.3
+      },
+      "bandarban": {
+        "road_km": 330.7,
+        "est_drive_hours": 7.3
+      },
+      "rangamati-kaptai": {
+        "road_km": 265.6,
+        "est_drive_hours": 5.9
+      },
+      "kuakata": {
+        "road_km": 437.3,
+        "est_drive_hours": 9.7
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 370.3,
+        "est_drive_hours": 8.2
+      },
+      "sixty-dome-mosque": {
+        "road_km": 369.8,
+        "est_drive_hours": 8.2
+      },
+      "sonargaon-panam-city": {
+        "road_km": 194.2,
+        "est_drive_hours": 4.3
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 210.7,
+        "est_drive_hours": 4.7
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 442.0,
+        "est_drive_hours": 9.8
+      },
+      "tetulia-panchagarh": {
+        "road_km": 524.3,
+        "est_drive_hours": 11.7
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 111.9,
+        "est_drive_hours": 2.5
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 351.0,
+        "est_drive_hours": 7.8
+      }
+    }
+  },
+  "Sunamganj": {
+    "district_id": 51,
+    "name_en": "Sunamganj",
+    "name_bn": "সুনামগঞ্জ",
+    "division": "Sylhet",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 523.3,
+        "est_drive_hours": 11.6
+      },
+      "sundarbans": {
+        "road_km": 497.1,
+        "est_drive_hours": 11.0
+      },
+      "sajek-valley": {
+        "road_km": 266.6,
+        "est_drive_hours": 5.9
+      },
+      "saint-martins-island": {
+        "road_km": 643.4,
+        "est_drive_hours": 14.3
+      },
+      "srimangal": {
+        "road_km": 116.4,
+        "est_drive_hours": 2.6
+      },
+      "tanguar-haor": {
+        "road_km": 42.7,
+        "est_drive_hours": 0.9
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 81.4,
+        "est_drive_hours": 1.8
+      },
+      "bandarban": {
+        "road_km": 422.4,
+        "est_drive_hours": 9.4
+      },
+      "rangamati-kaptai": {
+        "road_km": 358.2,
+        "est_drive_hours": 8.0
+      },
+      "kuakata": {
+        "road_km": 491.6,
+        "est_drive_hours": 10.9
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 311.8,
+        "est_drive_hours": 6.9
+      },
+      "sixty-dome-mosque": {
+        "road_km": 402.7,
+        "est_drive_hours": 8.9
+      },
+      "sonargaon-panam-city": {
+        "road_km": 227.2,
+        "est_drive_hours": 5.0
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 231.9,
+        "est_drive_hours": 5.2
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 365.7,
+        "est_drive_hours": 8.1
+      },
+      "tetulia-panchagarh": {
+        "road_km": 439.3,
+        "est_drive_hours": 9.8
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 122.2,
+        "est_drive_hours": 2.7
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 334.9,
+        "est_drive_hours": 7.4
+      }
+    }
+  },
+  "Sylhet": {
+    "district_id": 52,
+    "name_en": "Sylhet",
+    "name_bn": "সিলেট",
+    "division": "Sylhet",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 493.7,
+        "est_drive_hours": 11.0
+      },
+      "sundarbans": {
+        "road_km": 510.5,
+        "est_drive_hours": 11.3
+      },
+      "sajek-valley": {
+        "road_km": 222.3,
+        "est_drive_hours": 4.9
+      },
+      "saint-martins-island": {
+        "road_km": 610.4,
+        "est_drive_hours": 13.6
+      },
+      "srimangal": {
+        "road_km": 85.7,
+        "est_drive_hours": 1.9
+      },
+      "tanguar-haor": {
+        "road_km": 108.4,
+        "est_drive_hours": 2.4
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 42.8,
+        "est_drive_hours": 1.0
+      },
+      "bandarban": {
+        "road_km": 386.9,
+        "est_drive_hours": 8.6
+      },
+      "rangamati-kaptai": {
+        "road_km": 321.6,
+        "est_drive_hours": 7.1
+      },
+      "kuakata": {
+        "road_km": 494.3,
+        "est_drive_hours": 11.0
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 373.6,
+        "est_drive_hours": 8.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 420.2,
+        "est_drive_hours": 9.3
+      },
+      "sonargaon-panam-city": {
+        "road_km": 242.6,
+        "est_drive_hours": 5.4
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 254.8,
+        "est_drive_hours": 5.7
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 431.2,
+        "est_drive_hours": 9.6
+      },
+      "tetulia-panchagarh": {
+        "road_km": 504.7,
+        "est_drive_hours": 11.2
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 146.4,
+        "est_drive_hours": 3.3
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 379.8,
+        "est_drive_hours": 8.4
+      }
+    }
+  },
+  "Dinajpur": {
+    "district_id": 53,
+    "name_en": "Dinajpur",
+    "name_bn": "দিনাজপুর",
+    "division": "Rangpur",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 738.7,
+        "est_drive_hours": 16.4
+      },
+      "sundarbans": {
+        "road_km": 525.7,
+        "est_drive_hours": 11.7
+      },
+      "sajek-valley": {
+        "road_km": 571.0,
+        "est_drive_hours": 12.7
+      },
+      "saint-martins-island": {
+        "road_km": 859.1,
+        "est_drive_hours": 19.1
+      },
+      "srimangal": {
+        "road_km": 440.9,
+        "est_drive_hours": 9.8
+      },
+      "tanguar-haor": {
+        "road_km": 321.0,
+        "est_drive_hours": 7.1
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 439.7,
+        "est_drive_hours": 9.8
+      },
+      "bandarban": {
+        "road_km": 674.6,
+        "est_drive_hours": 15.0
+      },
+      "rangamati-kaptai": {
+        "road_km": 624.7,
+        "est_drive_hours": 13.9
+      },
+      "kuakata": {
+        "road_km": 574.9,
+        "est_drive_hours": 12.8
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 94.8,
+        "est_drive_hours": 2.1
+      },
+      "sixty-dome-mosque": {
+        "road_km": 443.4,
+        "est_drive_hours": 9.9
+      },
+      "sonargaon-panam-city": {
+        "road_km": 379.1,
+        "est_drive_hours": 8.4
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 353.2,
+        "est_drive_hours": 7.8
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 24.1,
+        "est_drive_hours": 0.5
+      },
+      "tetulia-panchagarh": {
+        "road_km": 127.9,
+        "est_drive_hours": 2.8
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 349.9,
+        "est_drive_hours": 7.8
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 254.5,
+        "est_drive_hours": 5.7
+      }
+    }
+  },
+  "Gaibandha": {
+    "district_id": 54,
+    "name_en": "Gaibandha",
+    "name_bn": "গাইবান্ধা",
+    "division": "Rangpur",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 640.4,
+        "est_drive_hours": 14.2
+      },
+      "sundarbans": {
+        "road_km": 470.9,
+        "est_drive_hours": 10.5
+      },
+      "sajek-valley": {
+        "road_km": 453.2,
+        "est_drive_hours": 10.1
+      },
+      "saint-martins-island": {
+        "road_km": 762.8,
+        "est_drive_hours": 17.0
+      },
+      "srimangal": {
+        "road_km": 319.5,
+        "est_drive_hours": 7.1
+      },
+      "tanguar-haor": {
+        "road_km": 201.0,
+        "est_drive_hours": 4.5
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 321.3,
+        "est_drive_hours": 7.1
+      },
+      "bandarban": {
+        "road_km": 567.2,
+        "est_drive_hours": 12.6
+      },
+      "rangamati-kaptai": {
+        "road_km": 513.6,
+        "est_drive_hours": 11.4
+      },
+      "kuakata": {
+        "road_km": 505.7,
+        "est_drive_hours": 11.2
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 82.7,
+        "est_drive_hours": 1.8
+      },
+      "sixty-dome-mosque": {
+        "road_km": 378.8,
+        "est_drive_hours": 8.4
+      },
+      "sonargaon-panam-city": {
+        "road_km": 277.0,
+        "est_drive_hours": 6.2
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 254.8,
+        "est_drive_hours": 5.7
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 128.7,
+        "est_drive_hours": 2.9
+      },
+      "tetulia-panchagarh": {
+        "road_km": 223.0,
+        "est_drive_hours": 5.0
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 231.7,
+        "est_drive_hours": 5.1
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 209.6,
+        "est_drive_hours": 4.7
+      }
+    }
+  },
+  "Kurigram": {
+    "district_id": 55,
+    "name_en": "Kurigram",
+    "name_bn": "কুড়িগ্রাম",
+    "division": "Rangpur",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 693.5,
+        "est_drive_hours": 15.4
+      },
+      "sundarbans": {
+        "road_km": 539.0,
+        "est_drive_hours": 12.0
+      },
+      "sajek-valley": {
+        "road_km": 487.1,
+        "est_drive_hours": 10.8
+      },
+      "saint-martins-island": {
+        "road_km": 816.5,
+        "est_drive_hours": 18.1
+      },
+      "srimangal": {
+        "road_km": 344.0,
+        "est_drive_hours": 7.6
+      },
+      "tanguar-haor": {
+        "road_km": 207.2,
+        "est_drive_hours": 4.6
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 319.3,
+        "est_drive_hours": 7.1
+      },
+      "bandarban": {
+        "road_km": 613.7,
+        "est_drive_hours": 13.6
+      },
+      "rangamati-kaptai": {
+        "road_km": 556.9,
+        "est_drive_hours": 12.4
+      },
+      "kuakata": {
+        "road_km": 571.1,
+        "est_drive_hours": 12.7
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 139.0,
+        "est_drive_hours": 3.1
+      },
+      "sixty-dome-mosque": {
+        "road_km": 445.8,
+        "est_drive_hours": 9.9
+      },
+      "sonargaon-panam-city": {
+        "road_km": 331.8,
+        "est_drive_hours": 7.4
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 312.5,
+        "est_drive_hours": 6.9
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 124.4,
+        "est_drive_hours": 2.8
+      },
+      "tetulia-panchagarh": {
+        "road_km": 190.6,
+        "est_drive_hours": 4.2
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 269.9,
+        "est_drive_hours": 6.0
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 278.9,
+        "est_drive_hours": 6.2
+      }
+    }
+  },
+  "Lalmonirhat": {
+    "district_id": 56,
+    "name_en": "Lalmonirhat",
+    "name_bn": "লালমনিরহাট",
+    "division": "Rangpur",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 737.9,
+        "est_drive_hours": 16.4
+      },
+      "sundarbans": {
+        "road_km": 566.3,
+        "est_drive_hours": 12.6
+      },
+      "sajek-valley": {
+        "road_km": 538.0,
+        "est_drive_hours": 12.0
+      },
+      "saint-martins-island": {
+        "road_km": 860.6,
+        "est_drive_hours": 19.1
+      },
+      "srimangal": {
+        "road_km": 396.0,
+        "est_drive_hours": 8.8
+      },
+      "tanguar-haor": {
+        "road_km": 259.4,
+        "est_drive_hours": 5.8
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 370.1,
+        "est_drive_hours": 8.2
+      },
+      "bandarban": {
+        "road_km": 661.3,
+        "est_drive_hours": 14.7
+      },
+      "rangamati-kaptai": {
+        "road_km": 605.5,
+        "est_drive_hours": 13.5
+      },
+      "kuakata": {
+        "road_km": 604.1,
+        "est_drive_hours": 13.4
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 142.4,
+        "est_drive_hours": 3.2
+      },
+      "sixty-dome-mosque": {
+        "road_km": 475.9,
+        "est_drive_hours": 10.6
+      },
+      "sonargaon-panam-city": {
+        "road_km": 374.8,
+        "est_drive_hours": 8.3
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 353.6,
+        "est_drive_hours": 7.9
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 84.4,
+        "est_drive_hours": 1.9
+      },
+      "tetulia-panchagarh": {
+        "road_km": 138.3,
+        "est_drive_hours": 3.1
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 319.3,
+        "est_drive_hours": 7.1
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 298.8,
+        "est_drive_hours": 6.6
+      }
+    }
+  },
+  "Nilphamari": {
+    "district_id": 57,
+    "name_en": "Nilphamari",
+    "name_bn": "নীলফামারী",
+    "division": "Rangpur",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 758.7,
+        "est_drive_hours": 16.9
+      },
+      "sundarbans": {
+        "road_km": 563.6,
+        "est_drive_hours": 12.5
+      },
+      "sajek-valley": {
+        "road_km": 573.9,
+        "est_drive_hours": 12.8
+      },
+      "saint-martins-island": {
+        "road_km": 880.5,
+        "est_drive_hours": 19.6
+      },
+      "srimangal": {
+        "road_km": 436.6,
+        "est_drive_hours": 9.7
+      },
+      "tanguar-haor": {
+        "road_km": 306.1,
+        "est_drive_hours": 6.8
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 420.4,
+        "est_drive_hours": 9.3
+      },
+      "bandarban": {
+        "road_km": 688.2,
+        "est_drive_hours": 15.3
+      },
+      "rangamati-kaptai": {
+        "road_km": 635.2,
+        "est_drive_hours": 14.1
+      },
+      "kuakata": {
+        "road_km": 608.2,
+        "est_drive_hours": 13.5
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 129.1,
+        "est_drive_hours": 2.9
+      },
+      "sixty-dome-mosque": {
+        "road_km": 477.6,
+        "est_drive_hours": 10.6
+      },
+      "sonargaon-panam-city": {
+        "road_km": 395.9,
+        "est_drive_hours": 8.8
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 372.0,
+        "est_drive_hours": 8.3
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 31.8,
+        "est_drive_hours": 0.7
+      },
+      "tetulia-panchagarh": {
+        "road_km": 101.7,
+        "est_drive_hours": 2.3
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 352.8,
+        "est_drive_hours": 7.8
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 292.2,
+        "est_drive_hours": 6.5
+      }
+    }
+  },
+  "Panchagarh": {
+    "district_id": 58,
+    "name_en": "Panchagarh",
+    "name_bn": "পঞ্চগড়",
+    "division": "Rangpur",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 828.6,
+        "est_drive_hours": 18.4
+      },
+      "sundarbans": {
+        "road_km": 627.9,
+        "est_drive_hours": 14.0
+      },
+      "sajek-valley": {
+        "road_km": 640.7,
+        "est_drive_hours": 14.2
+      },
+      "saint-martins-island": {
+        "road_km": 950.3,
+        "est_drive_hours": 21.1
+      },
+      "srimangal": {
+        "road_km": 500.7,
+        "est_drive_hours": 11.1
+      },
+      "tanguar-haor": {
+        "road_km": 365.1,
+        "est_drive_hours": 8.1
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 474.5,
+        "est_drive_hours": 10.5
+      },
+      "bandarban": {
+        "road_km": 757.7,
+        "est_drive_hours": 16.8
+      },
+      "rangamati-kaptai": {
+        "road_km": 704.1,
+        "est_drive_hours": 15.6
+      },
+      "kuakata": {
+        "road_km": 675.2,
+        "est_drive_hours": 15.0
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 194.2,
+        "est_drive_hours": 4.3
+      },
+      "sixty-dome-mosque": {
+        "road_km": 544.1,
+        "est_drive_hours": 12.1
+      },
+      "sonargaon-panam-city": {
+        "road_km": 465.7,
+        "est_drive_hours": 10.3
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 441.8,
+        "est_drive_hours": 9.8
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 79.9,
+        "est_drive_hours": 1.8
+      },
+      "tetulia-panchagarh": {
+        "road_km": 33.0,
+        "est_drive_hours": 0.7
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 420.3,
+        "est_drive_hours": 9.3
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 356.4,
+        "est_drive_hours": 7.9
+      }
+    }
+  },
+  "Rangpur": {
+    "district_id": 59,
+    "name_en": "Rangpur",
+    "name_bn": "রংপুর",
+    "division": "Rangpur",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 707.8,
+        "est_drive_hours": 15.7
+      },
+      "sundarbans": {
+        "road_km": 531.1,
+        "est_drive_hours": 11.8
+      },
+      "sajek-valley": {
+        "road_km": 515.4,
+        "est_drive_hours": 11.5
+      },
+      "saint-martins-island": {
+        "road_km": 830.2,
+        "est_drive_hours": 18.4
+      },
+      "srimangal": {
+        "road_km": 376.9,
+        "est_drive_hours": 8.4
+      },
+      "tanguar-haor": {
+        "road_km": 246.5,
+        "est_drive_hours": 5.5
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 362.0,
+        "est_drive_hours": 8.0
+      },
+      "bandarban": {
+        "road_km": 633.7,
+        "est_drive_hours": 14.1
+      },
+      "rangamati-kaptai": {
+        "road_km": 579.3,
+        "est_drive_hours": 12.9
+      },
+      "kuakata": {
+        "road_km": 569.6,
+        "est_drive_hours": 12.7
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 108.5,
+        "est_drive_hours": 2.4
+      },
+      "sixty-dome-mosque": {
+        "road_km": 441.1,
+        "est_drive_hours": 9.8
+      },
+      "sonargaon-panam-city": {
+        "road_km": 344.4,
+        "est_drive_hours": 7.7
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 322.1,
+        "est_drive_hours": 7.2
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 78.4,
+        "est_drive_hours": 1.7
+      },
+      "tetulia-panchagarh": {
+        "road_km": 158.3,
+        "est_drive_hours": 3.5
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 294.9,
+        "est_drive_hours": 6.6
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 263.5,
+        "est_drive_hours": 5.9
+      }
+    }
+  },
+  "Thakurgaon": {
+    "district_id": 60,
+    "name_en": "Thakurgaon",
+    "name_bn": "ঠাকুরগাঁও",
+    "division": "Rangpur",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 799.2,
+        "est_drive_hours": 17.8
+      },
+      "sundarbans": {
+        "road_km": 587.9,
+        "est_drive_hours": 13.1
+      },
+      "sajek-valley": {
+        "road_km": 622.8,
+        "est_drive_hours": 13.8
+      },
+      "saint-martins-island": {
+        "road_km": 920.1,
+        "est_drive_hours": 20.4
+      },
+      "srimangal": {
+        "road_km": 487.4,
+        "est_drive_hours": 10.8
+      },
+      "tanguar-haor": {
+        "road_km": 358.5,
+        "est_drive_hours": 8.0
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 472.9,
+        "est_drive_hours": 10.5
+      },
+      "bandarban": {
+        "road_km": 732.4,
+        "est_drive_hours": 16.3
+      },
+      "rangamati-kaptai": {
+        "road_km": 681.0,
+        "est_drive_hours": 15.1
+      },
+      "kuakata": {
+        "road_km": 637.6,
+        "est_drive_hours": 14.2
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 157.3,
+        "est_drive_hours": 3.5
+      },
+      "sixty-dome-mosque": {
+        "road_km": 506.1,
+        "est_drive_hours": 11.2
+      },
+      "sonargaon-panam-city": {
+        "road_km": 438.0,
+        "est_drive_hours": 9.7
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 412.8,
+        "est_drive_hours": 9.2
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 43.5,
+        "est_drive_hours": 1.0
+      },
+      "tetulia-panchagarh": {
+        "road_km": 65.6,
+        "est_drive_hours": 1.5
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 401.3,
+        "est_drive_hours": 8.9
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 317.0,
+        "est_drive_hours": 7.0
+      }
+    }
+  },
+  "Jamalpur": {
+    "district_id": 61,
+    "name_en": "Jamalpur",
+    "name_bn": "জামালপুর",
+    "division": "Mymensingh",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 565.9,
+        "est_drive_hours": 12.6
+      },
+      "sundarbans": {
+        "road_km": 418.6,
+        "est_drive_hours": 9.3
+      },
+      "sajek-valley": {
+        "road_km": 377.7,
+        "est_drive_hours": 8.4
+      },
+      "saint-martins-island": {
+        "road_km": 688.7,
+        "est_drive_hours": 15.3
+      },
+      "srimangal": {
+        "road_km": 248.6,
+        "est_drive_hours": 5.5
+      },
+      "tanguar-haor": {
+        "road_km": 150.0,
+        "est_drive_hours": 3.3
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 270.1,
+        "est_drive_hours": 6.0
+      },
+      "bandarban": {
+        "road_km": 490.7,
+        "est_drive_hours": 10.9
+      },
+      "rangamati-kaptai": {
+        "road_km": 436.9,
+        "est_drive_hours": 9.7
+      },
+      "kuakata": {
+        "road_km": 444.8,
+        "est_drive_hours": 9.9
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 124.7,
+        "est_drive_hours": 2.8
+      },
+      "sixty-dome-mosque": {
+        "road_km": 323.1,
+        "est_drive_hours": 7.2
+      },
+      "sonargaon-panam-city": {
+        "road_km": 203.1,
+        "est_drive_hours": 4.5
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 183.0,
+        "est_drive_hours": 4.1
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 203.6,
+        "est_drive_hours": 4.5
+      },
+      "tetulia-panchagarh": {
+        "road_km": 299.8,
+        "est_drive_hours": 6.7
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 156.2,
+        "est_drive_hours": 3.5
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 179.8,
+        "est_drive_hours": 4.0
+      }
+    }
+  },
+  "Mymensingh": {
+    "district_id": 62,
+    "name_en": "Mymensingh",
+    "name_bn": "ময়মনসিংহ",
+    "division": "Mymensingh",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 514.2,
+        "est_drive_hours": 11.4
+      },
+      "sundarbans": {
+        "road_km": 405.2,
+        "est_drive_hours": 9.0
+      },
+      "sajek-valley": {
+        "road_km": 311.5,
+        "est_drive_hours": 6.9
+      },
+      "saint-martins-island": {
+        "road_km": 637.4,
+        "est_drive_hours": 14.2
+      },
+      "srimangal": {
+        "road_km": 180.8,
+        "est_drive_hours": 4.0
+      },
+      "tanguar-haor": {
+        "road_km": 102.4,
+        "est_drive_hours": 2.3
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 214.5,
+        "est_drive_hours": 4.8
+      },
+      "bandarban": {
+        "road_km": 432.4,
+        "est_drive_hours": 9.6
+      },
+      "rangamati-kaptai": {
+        "road_km": 375.9,
+        "est_drive_hours": 8.4
+      },
+      "kuakata": {
+        "road_km": 419.0,
+        "est_drive_hours": 9.3
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 190.7,
+        "est_drive_hours": 4.2
+      },
+      "sixty-dome-mosque": {
+        "road_km": 308.0,
+        "est_drive_hours": 6.8
+      },
+      "sonargaon-panam-city": {
+        "road_km": 158.7,
+        "est_drive_hours": 3.5
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 146.4,
+        "est_drive_hours": 3.3
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 270.2,
+        "est_drive_hours": 6.0
+      },
+      "tetulia-panchagarh": {
+        "road_km": 362.8,
+        "est_drive_hours": 8.1
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 90.4,
+        "est_drive_hours": 2.0
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 204.3,
+        "est_drive_hours": 4.5
+      }
+    }
+  },
+  "Netrokona": {
+    "district_id": 63,
+    "name_en": "Netrokona",
+    "name_bn": "নেত্রকোনা",
+    "division": "Mymensingh",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 516.4,
+        "est_drive_hours": 11.5
+      },
+      "sundarbans": {
+        "road_km": 434.9,
+        "est_drive_hours": 9.7
+      },
+      "sajek-valley": {
+        "road_km": 293.8,
+        "est_drive_hours": 6.5
+      },
+      "saint-martins-island": {
+        "road_km": 639.3,
+        "est_drive_hours": 14.2
+      },
+      "srimangal": {
+        "road_km": 152.5,
+        "est_drive_hours": 3.4
+      },
+      "tanguar-haor": {
+        "road_km": 60.2,
+        "est_drive_hours": 1.3
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 171.5,
+        "est_drive_hours": 3.8
+      },
+      "bandarban": {
+        "road_km": 427.6,
+        "est_drive_hours": 9.5
+      },
+      "rangamati-kaptai": {
+        "road_km": 367.9,
+        "est_drive_hours": 8.2
+      },
+      "kuakata": {
+        "road_km": 442.0,
+        "est_drive_hours": 9.8
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 227.1,
+        "est_drive_hours": 5.0
+      },
+      "sixty-dome-mosque": {
+        "road_km": 338.0,
+        "est_drive_hours": 7.5
+      },
+      "sonargaon-panam-city": {
+        "road_km": 175.4,
+        "est_drive_hours": 3.9
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 169.8,
+        "est_drive_hours": 3.8
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 295.8,
+        "est_drive_hours": 6.6
+      },
+      "tetulia-panchagarh": {
+        "road_km": 381.7,
+        "est_drive_hours": 8.5
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 83.2,
+        "est_drive_hours": 1.8
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 247.0,
+        "est_drive_hours": 5.5
+      }
+    }
+  },
+  "Sherpur": {
+    "district_id": 64,
+    "name_en": "Sherpur",
+    "name_bn": "শেরপুর",
+    "division": "Mymensingh",
+    "distances_km": {
+      "coxs-bazar": {
+        "road_km": 571.8,
+        "est_drive_hours": 12.7
+      },
+      "sundarbans": {
+        "road_km": 431.7,
+        "est_drive_hours": 9.6
+      },
+      "sajek-valley": {
+        "road_km": 376.7,
+        "est_drive_hours": 8.4
+      },
+      "saint-martins-island": {
+        "road_km": 694.7,
+        "est_drive_hours": 15.4
+      },
+      "srimangal": {
+        "road_km": 243.9,
+        "est_drive_hours": 5.4
+      },
+      "tanguar-haor": {
+        "road_km": 138.1,
+        "est_drive_hours": 3.1
+      },
+      "sylhet-jaflong-ratargul": {
+        "road_km": 258.9,
+        "est_drive_hours": 5.8
+      },
+      "bandarban": {
+        "road_km": 494.2,
+        "est_drive_hours": 11.0
+      },
+      "rangamati-kaptai": {
+        "road_km": 439.1,
+        "est_drive_hours": 9.8
+      },
+      "kuakata": {
+        "road_km": 456.2,
+        "est_drive_hours": 10.1
+      },
+      "paharpur-mahasthangarh": {
+        "road_km": 133.9,
+        "est_drive_hours": 3.0
+      },
+      "sixty-dome-mosque": {
+        "road_km": 335.8,
+        "est_drive_hours": 7.5
+      },
+      "sonargaon-panam-city": {
+        "road_km": 210.0,
+        "est_drive_hours": 4.7
+      },
+      "lalbagh-fort-ahsan-manzil": {
+        "road_km": 191.5,
+        "est_drive_hours": 4.3
+      },
+      "kantajew-temple-ramsagar": {
+        "road_km": 205.1,
+        "est_drive_hours": 4.6
+      },
+      "tetulia-panchagarh": {
+        "road_km": 298.2,
+        "est_drive_hours": 6.6
+      },
+      "nikli-haor-kishoreganj": {
+        "road_km": 155.3,
+        "est_drive_hours": 3.5
+      },
+      "lalon-shah-mazar-kushtia": {
+        "road_km": 195.3,
+        "est_drive_hours": 4.3
+      }
+    }
+  }
+}
